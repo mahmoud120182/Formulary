@@ -1591,7 +1591,7 @@ const medicationData = [
     name: "NEURAZINE 100mg Tab.",
     active: "Chlorpromazine",
     category: "Typical Antipsychotic (1st Gen, Phenothiazine)",
-    available: false,
+    available: true,
     package: "20 TAB",
     halfLife: "8-30 hours",
     sideEffects: [
@@ -1746,7 +1746,7 @@ const medicationData = [
     name: "ANAPRAMINE SR 75mg Tab.",
     active: "Clomipramine",
     category: "Tricyclic Antidepressant (TCA)",
-    available: false,
+    available: true,
     package: "20 TAB",
     halfLife: "30-60 hours",
     sideEffects: [
