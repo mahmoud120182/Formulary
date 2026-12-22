@@ -14,12 +14,21 @@ window.onload = function() {
     //notifyClopixolAvailable();  // This calls the function from popup.js
 };
 
+// Attach the Excel clinical data to catalog rows by active ingredient.
+// Brand-specific fields (package, available) are deliberately not copied.
+function applyClinicalData(med) {
+    const key = (med.active || "").trim().toUpperCase();
+    const clinical = clinicalData[key];
+    return clinical ? Object.assign({}, med, clinical) : med;
+}
+
 // Function to load medication data
 function loadMedicationData() {
-    medications = medicationData;
+    medications = medicationData.concat(csvDrugs.map(applyClinicalData));
+    Object.assign(dosingData, csvDosing);
 
     // Update placeholder after loading
-    document.getElementById('search-input').placeholder = "medication name or active ingredient";
+    document.getElementById('search-input').placeholder = "medication name, active ingredient or category";
 
     // Show initial state
     const resultsList = document.getElementById('results-list');
@@ -64,8 +73,8 @@ function showMedicationDetails(medName) {
     availabilityEl.className = medication.available ? 'available-badge' : 'not-available-badge';
     
     // Populate dosing information
-    const dosingInfo = getDosingInfo(medication.active);
-    const dosingEl = document.getElementById('detail-dosing');
+        const dosingInfo = getDosingInfoFromTopLevel(medication.active);
+        const dosingEl = document.getElementById('detail-dosing');
     dosingEl.innerHTML = '';
 
     if (dosingInfo !== "Dosing information not available.") {

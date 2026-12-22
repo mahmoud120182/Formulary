@@ -29,9 +29,25 @@ function handleMobileKeyboard() {
 function initEventListeners() {
     const searchInput = document.getElementById('search-input');
 
-    searchInput.addEventListener('input', () => {
-        filterMedications(searchInput.value);
-    });
+        // Debounce typing so the catalog is searched once the user pauses,
+        // not on every keystroke.
+        let searchDebounce;
+        searchInput.addEventListener('input', () => {
+            clearTimeout(searchDebounce);
+            searchDebounce = setTimeout(() => filterMedications(searchInput.value), 120);
+        });
+
+        // Selecting the current text makes the next keystroke start a new query
+            // instead of appending to the previous category search.
+            searchInput.addEventListener('focus', () => {
+                searchInput.select();
+            });
+
+            // Also on click: the input may already be focused after a search,
+            // and clicking it then typing would otherwise append to the old term.
+            searchInput.addEventListener('click', () => {
+                if (searchInput.value) searchInput.select();
+            });
 
     searchInput.addEventListener('keydown', preventLeadingSpace);
 

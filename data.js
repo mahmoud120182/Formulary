@@ -1,1971 +1,2073 @@
 // Medication data and related functions
 const medicationData = [
   {
-    name: "INSPAGO 25mg Tab.",
-    active: "Agomelatine",
-    category: "Melatonin Receptor Agonist (Antidepressant)",
-    available: false,
-    package: "14 TAB",
-    halfLife: "1-2 hours",
-    sideEffects: [
+    "name": "INSPAGO 25mg Tab.",
+    "active": "Agomelatine",
+    "category": "Melatonin Receptor Agonist (Antidepressant)",
+    "available": false,
+    "package": "14 TAB",
+    "halfLife": "1-2 hours",
+    "sideEffects": [
       "Nausea",
       "dizziness",
       "insomnia",
       "headache",
       "anxiety",
-      "liver enzyme increases",
+      "liver enzyme increases"
     ],
-    interactions: ["Strong CYP1A2 inhibitors (e.g., Fluvoxamine)", "Alcohol"],
-    monitor: ["Liver function", "mood changes", "sleep patterns"],
-    importantInvestigations: [
-      "Liver Function Tests (LFTs) - Baseline and periodic",
+    "interactions": [
+      "Strong CYP1A2 inhibitors (e.g., Fluvoxamine)",
+      "Alcohol"
     ],
+    "monitor": [
+      "Liver function",
+      "mood changes",
+      "sleep patterns"
+    ],
+    "importantInvestigations": [
+      "Liver Function Tests (LFTs) - Baseline and periodic"
+    ]
   },
   {
-    name: "AGOVALD 25mg Tab.",
-    active: "Agomelatine",
-    category: "Melatonin Receptor Agonist (Antidepressant)",
-    available: true,
-    package: "21 TAB",
-    halfLife: "1-2 hours",
-    sideEffects: [
+    "name": "AGOVALD 25 MG 21 F.C.TABS.",
+    "active": "Agomelatine",
+    "category": "Melatonin Receptor Agonist (Antidepressant)",
+    "available": true,
+    "package": "21 TAB",
+    "halfLife": "1-2 hours",
+    "sideEffects": [
       "Nausea",
       "dizziness",
       "insomnia",
       "headache",
       "anxiety",
-      "liver enzyme increases",
+      "liver enzyme increases"
     ],
-    interactions: ["Strong CYP1A2 inhibitors (e.g., Fluvoxamine)", "Alcohol"],
-    monitor: ["Liver function", "mood changes", "sleep patterns"],
-    importantInvestigations: [
-      "Liver Function Tests (LFTs) - Baseline and periodic",
+    "interactions": [
+      "Strong CYP1A2 inhibitors (e.g., Fluvoxamine)",
+      "Alcohol"
     ],
+    "monitor": [
+      "Liver function",
+      "mood changes",
+      "sleep patterns"
+    ],
+    "importantInvestigations": [
+      "Liver Function Tests (LFTs) - Baseline and periodic"
+    ]
   },
   {
-    name: "VALDOXANE 25mg Tab.",
-    active: "Agomelatine",
-    category: "Melatonin Receptor Agonist (Antidepressant)",
-    available: false,
-    package: "14 TAB",
-    halfLife: "1-2 hours",
-    sideEffects: [
+    "name": "VALDOXANE 25mg Tab.",
+    "active": "Agomelatine",
+    "category": "Melatonin Receptor Agonist (Antidepressant)",
+    "available": false,
+    "package": "14 TAB",
+    "halfLife": "1-2 hours",
+    "sideEffects": [
       "Nausea",
       "dizziness",
       "insomnia",
       "headache",
       "anxiety",
-      "liver enzyme increases",
+      "liver enzyme increases"
     ],
-    interactions: ["Strong CYP1A2 inhibitors (e.g., Fluvoxamine)", "Alcohol"],
-    monitor: ["Liver function", "mood changes", "sleep patterns"],
-    importantInvestigations: [
-      "Liver Function Tests (LFTs) - Baseline and periodic",
+    "interactions": [
+      "Strong CYP1A2 inhibitors (e.g., Fluvoxamine)",
+      "Alcohol"
     ],
+    "monitor": [
+      "Liver function",
+      "mood changes",
+      "sleep patterns"
+    ],
+    "importantInvestigations": [
+      "Liver Function Tests (LFTs) - Baseline and periodic"
+    ]
   },
   {
-    name: "ZOLAM 0.25mg Tab.",
-    active: "Alprazolam",
-    category: "Benzodiazepine (Anxiolytic)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6-12 hours",
-    sideEffects: [
+    "name": "ZOLAM 0.25mg Tab.",
+    "active": "Alprazolam",
+    "category": "Benzodiazepine (Anxiolytic)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6-12 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "fatigue",
       "ataxia",
       "memory impairment",
-      "dependence",
+      "dependence"
     ],
-    interactions: [
+    "interactions": [
       "Alcohol",
       "Opioids",
       "Other CNS depressants",
-      "CYP3A4 inhibitors (e.g., Ketoconazole)",
+      "CYP3A4 inhibitors (e.g., Ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "dizziness",
       "cognitive impairment",
       "risk of dependence",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["None routine; caution in hepatic impairment"],
+    "importantInvestigations": [
+      "None routine; caution in hepatic impairment"
+    ]
   },
   {
-    name: "ZOLAM 0.5mg Tab.",
-    active: "Alprazolam",
-    category: "Benzodiazepine (Anxiolytic)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6-12 hours",
-    sideEffects: [
+    "name": "ZOLAM 0.5mg Tab.",
+    "active": "Alprazolam",
+    "category": "Benzodiazepine (Anxiolytic)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6-12 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "fatigue",
       "ataxia",
       "memory impairment",
-      "dependence",
+      "dependence"
     ],
-    interactions: [
+    "interactions": [
       "Alcohol",
       "Opioids",
       "Other CNS depressants",
-      "CYP3A4 inhibitors (e.g., Ketoconazole)",
+      "CYP3A4 inhibitors (e.g., Ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "dizziness",
       "cognitive impairment",
       "risk of dependence",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["None routine; caution in hepatic impairment"],
+    "importantInvestigations": [
+      "None routine; caution in hepatic impairment"
+    ]
   },
   {
-    name: "XANAX 0.5mg Tab.",
-    active: "Alprazolam",
-    category: "Benzodiazepine (Anxiolytic)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "6-12 hours",
-    sideEffects: [
+    "name": "XANAX 0.5mg Tab.",
+    "active": "Alprazolam",
+    "category": "Benzodiazepine (Anxiolytic)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "6-12 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "fatigue",
       "ataxia",
       "memory impairment",
-      "dependence",
+      "dependence"
     ],
-    interactions: [
+    "interactions": [
       "Alcohol",
       "Opioids",
       "Other CNS depressants",
-      "CYP3A4 inhibitors (e.g., Ketoconazole)",
+      "CYP3A4 inhibitors (e.g., Ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "dizziness",
       "cognitive impairment",
       "risk of dependence",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["None routine; caution in hepatic impairment"],
+    "importantInvestigations": [
+      "None routine; caution in hepatic impairment"
+    ]
   },
   {
-    name: "XANAX 0.25mg Tab.",
-    active: "Alprazolam",
-    category: "Benzodiazepine (Anxiolytic)",
-    available: false,
-    package: "100 TAB",
-    halfLife: "6-12 hours",
-    sideEffects: [
+    "name": "XANAX 0.25 MG 100 TABS.",
+    "active": "Alprazolam",
+    "category": "Benzodiazepine (Anxiolytic)",
+    "available": false,
+    "package": "100 TAB",
+    "halfLife": "6-12 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "fatigue",
       "ataxia",
       "memory impairment",
-      "dependence",
+      "dependence"
     ],
-    interactions: [
+    "interactions": [
       "Alcohol",
       "Opioids",
       "Other CNS depressants",
-      "CYP3A4 inhibitors (e.g., Ketoconazole)",
+      "CYP3A4 inhibitors (e.g., Ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "dizziness",
       "cognitive impairment",
       "risk of dependence",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["None routine; caution in hepatic impairment"],
+    "importantInvestigations": [
+      "None routine; caution in hepatic impairment"
+    ]
   },
   {
-    name: "PK-MERZ INFUSION",
-    active: "Amantadine",
-    category: "NMDA Receptor Antagonist (Antiviral, Anti-Parkinson's)",
-    available: true,
-    package: "1 BOTTLE",
-    halfLife: "12-17 hours",
-    sideEffects: [
+    "name": "PK-MERZ INFUSION",
+    "active": "Amantadine",
+    "category": "NMDA Receptor Antagonist (Antiviral, Anti-Parkinson's)",
+    "available": true,
+    "package": "1 BOTTLE",
+    "halfLife": "12-17 hours",
+    "sideEffects": [
       "Nausea",
       "dizziness",
       "insomnia",
       "livedo reticularis",
       "ankle edema",
-      "anticholinergic effects",
+      "anticholinergic effects"
     ],
-    interactions: ["Anticholinergic drugs", "CNS stimulants", "Memantine"],
-    monitor: [
+    "interactions": [
+      "Anticholinergic drugs",
+      "CNS stimulants",
+      "Memantine"
+    ],
+    "monitor": [
       "Neuropsychiatric effects (confusion, hallucinations)",
       "orthostatic hypotension",
       "livedo reticularis",
-      "edema",
+      "edema"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Renal function (dose adjustment needed)",
-      "None routine for CNS use",
-    ],
+      "None routine for CNS use"
+    ]
   },
   {
-    name: "PK-MERZ 100mg Tab.",
-    active: "Amantadine",
-    category: "NMDA Receptor Antagonist (Antiviral, Anti-Parkinson's)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "12-17 hours",
-    sideEffects: [
+    "name": "PK-MERZ 100 MG 30 F.C.TABS.",
+    "active": "Amantadine",
+    "category": "NMDA Receptor Antagonist (Antiviral, Anti-Parkinson's)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "12-17 hours",
+    "sideEffects": [
       "Nausea",
       "dizziness",
       "insomnia",
       "livedo reticularis",
       "ankle edema",
-      "anticholinergic effects",
+      "anticholinergic effects"
     ],
-    interactions: ["Anticholinergic drugs", "CNS stimulants", "Memantine"],
-    monitor: [
+    "interactions": [
+      "Anticholinergic drugs",
+      "CNS stimulants",
+      "Memantine"
+    ],
+    "monitor": [
       "Neuropsychiatric effects (confusion, hallucinations)",
       "orthostatic hypotension",
       "livedo reticularis",
-      "edema",
+      "edema"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Renal function (dose adjustment needed)",
-      "None routine for CNS use",
-    ],
+      "None routine for CNS use"
+    ]
   },
   {
-    name: "AMIPRIDE 200mg Tab.",
-    active: "Amisulpride",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "AMIPRIDE 200mg Tab.",
+    "active": "Amisulpride",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Weight gain",
       "hyperprolactinemia",
       "insomnia",
       "anxiety",
-      "extrapyramidal symptoms (at high doses)",
+      "extrapyramidal symptoms (at high doses)"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "Levodopa",
-      "Drugs that prolong QTc (e.g., Erythromycin)",
+      "Drugs that prolong QTc (e.g., Erythromycin)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "sedation",
-      "prolactin-related effects (galactorrhea, gynecomastia)",
+      "prolactin-related effects (galactorrhea, gynecomastia)"
     ],
-    importantInvestigations: ["Prolactin level", "ECG (QTc interval)"],
+    "importantInvestigations": [
+      "Prolactin level",
+      "ECG (QTc interval)"
+    ]
   },
   {
-    name: "AMIPRIDE 50mg Tab.",
-    active: "Amisulpride",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "AMIPRIDE 50mg Tab.",
+    "active": "Amisulpride",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Weight gain",
       "hyperprolactinemia",
       "insomnia",
       "anxiety",
-      "extrapyramidal symptoms (at low doses)",
+      "extrapyramidal symptoms (at low doses)"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "Levodopa",
-      "Drugs that prolong QTc (e.g., Erythromycin)",
+      "Drugs that prolong QTc (e.g., Erythromycin)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "sedation",
-      "prolactin-related effects (galactorrhea, gynecomastia)",
+      "prolactin-related effects (galactorrhea, gynecomastia)"
     ],
-    importantInvestigations: ["Prolactin level", "ECG (QTc interval)"],
+    "importantInvestigations": [
+      "Prolactin level",
+      "ECG (QTc interval)"
+    ]
   },
   {
-    name: "SOLIAN 200mg Tab.",
-    active: "Amisulpride",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "SOLIAN 200mg Tab.",
+    "active": "Amisulpride",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Weight gain",
       "hyperprolactinemia",
       "insomnia",
       "anxiety",
-      "extrapyramidal symptoms (at high doses)",
+      "extrapyramidal symptoms (at high doses)"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "Levodopa",
-      "Drugs that prolong QTc (e.g., Erythromycin)",
+      "Drugs that prolong QTc (e.g., Erythromycin)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "sedation",
-      "prolactin-related effects (galactorrhea, gynecomastia)",
+      "prolactin-related effects (galactorrhea, gynecomastia)"
     ],
-    importantInvestigations: ["Prolactin level", "ECG (QTc interval)"],
+    "importantInvestigations": [
+      "Prolactin level",
+      "ECG (QTc interval)"
+    ]
   },
   {
-    name: "SOLIAN 400mg Tab.",
-    active: "Amisulpride",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "SOLIAN 400mg Tab.",
+    "active": "Amisulpride",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Weight gain",
       "hyperprolactinemia",
       "insomnia",
       "anxiety",
-      "extrapyramidal symptoms (at high doses)",
+      "extrapyramidal symptoms (at high doses)"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "Levodopa",
-      "Drugs that prolong QTc (e.g., Erythromycin)",
+      "Drugs that prolong QTc (e.g., Erythromycin)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "sedation",
-      "prolactin-related effects (galactorrhea, gynecomastia)",
+      "prolactin-related effects (galactorrhea, gynecomastia)"
     ],
-    importantInvestigations: ["Prolactin level", "ECG (QTc interval)"],
+    "importantInvestigations": [
+      "Prolactin level",
+      "ECG (QTc interval)"
+    ]
   },
   {
-    name: "TRYTPIZOL 10mg Tab.",
-    active: "Amitriptyline",
-    category: "Tricyclic Antidepressant (TCA)",
-    available: true,
-    package: "60 TAB",
-    halfLife: "7-20 hours",
-    sideEffects: [
+    "name": "TRYTPIZOL 10mg Tab.",
+    "active": "Amitriptyline",
+    "category": "Tricyclic Antidepressant (TCA)",
+    "available": true,
+    "package": "60 TAB",
+    "halfLife": "7-20 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "constipation",
       "blurred vision",
       "orthostatic hypotension",
-      "weight gain",
+      "weight gain"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "SSRIs",
       "Anticholinergics",
       "CNS depressants",
-      "Drugs that prolong QTc",
+      "Drugs that prolong QTc"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "anticholinergic effects (dry mouth, constipation, urinary retention)",
-      "cardiac conduction (monitor for QT prolongation clinically)",
+      "cardiac conduction (monitor for QT prolongation clinically)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval at higher doses)",
-      "baseline in cardiac disease",
-    ],
+      "baseline in cardiac disease"
+    ]
   },
   {
-    name: "TRYTPIZOL 25mg Tab.",
-    active: "Amitriptyline",
-    category: "Tricyclic Antidepressant (TCA)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "7-20 hours",
-    sideEffects: [
+    "name": "TRYTPIZOL 25mg Tab.",
+    "active": "Amitriptyline",
+    "category": "Tricyclic Antidepressant (TCA)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "7-20 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "constipation",
       "blurred vision",
       "orthostatic hypotension",
-      "weight gain",
+      "weight gain"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "SSRIs",
       "Anticholinergics",
       "CNS depressants",
-      "Drugs that prolong QTc",
+      "Drugs that prolong QTc"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "anticholinergic effects (dry mouth, constipation, urinary retention)",
-      "cardiac conduction (monitor for QT prolongation clinically)",
+      "cardiac conduction (monitor for QT prolongation clinically)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval at higher doses)",
-      "baseline in cardiac disease",
-    ],
+      "baseline in cardiac disease"
+    ]
   },
   {
-    name: "ABILIFY MAINTENA 400mg Syring",
-    active: "Aripiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "1 SYRING",
-    halfLife: "~46 days",
-    sideEffects: [
+    "name": "ABILIFY MAINTENA 400mg Syring",
+    "active": "Aripiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "1 SYRING",
+    "halfLife": "~46 days",
+    "sideEffects": [
       "Akathisia",
       "headache",
       "insomnia",
       "weight gain (less than others)",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "CYP2D6 inhibitors (e.g., Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "restlessness",
       "activation of psychosis",
       "sedation",
-      "weight gain",
+      "weight gain"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ABILIFY MAINTENA 300mg Syring",
-    active: "Aripiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: false,
-    package: "1 SYRING",
-    halfLife: "~46 days",
-    sideEffects: [
+    "name": "ABILIFY MAINTENA 300mg Syring",
+    "active": "Aripiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": false,
+    "package": "1 SYRING",
+    "halfLife": "~46 days",
+    "sideEffects": [
       "Akathisia",
       "headache",
       "insomnia",
       "weight gain (less than others)",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "CYP2D6 inhibitors (e.g., Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "restlessness",
       "activation of psychosis",
       "sedation",
-      "weight gain",
+      "weight gain"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ABILIFY 10mg Tab.",
-    active: "Aripiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "10 TAB",
-    halfLife: "75 hours",
-    sideEffects: [
+    "name": "ABILIFY 10 MG 10 TABS.",
+    "active": "Aripiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "10 TAB",
+    "halfLife": "75 hours",
+    "sideEffects": [
       "Akathisia",
       "headache",
       "insomnia",
       "weight gain (less than others)",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "CYP2D6 inhibitors (e.g., Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "restlessness",
       "activation of psychosis",
       "sedation",
-      "weight gain",
+      "weight gain"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ABILIFY 15mg Tab.",
-    active: "Aripiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "10 TAB",
-    halfLife: "75 hours",
-    sideEffects: [
+    "name": "ABILIFY 15 MG 10 TABS.",
+    "active": "Aripiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "10 TAB",
+    "halfLife": "75 hours",
+    "sideEffects": [
       "Akathisia",
       "headache",
       "insomnia",
       "weight gain (less than others)",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "CYP2D6 inhibitors (e.g., Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "restlessness",
       "activation of psychosis",
       "sedation",
-      "weight gain",
+      "weight gain"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ABILIFY 5mg Tab.",
-    active: "Aripiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "10 TAB",
-    halfLife: "75 hours",
-    sideEffects: [
+    "name": "ABILIFY 5 MG 10 TABS.",
+    "active": "Aripiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "10 TAB",
+    "halfLife": "75 hours",
+    "sideEffects": [
       "Akathisia",
       "headache",
       "insomnia",
       "weight gain (less than others)",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "CYP2D6 inhibitors (e.g., Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "restlessness",
       "activation of psychosis",
       "sedation",
-      "weight gain",
+      "weight gain"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "APILIPEX 10mg Tab.",
-    active: "Aripiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "75 hours",
-    sideEffects: [
+    "name": "APILIPEX 10 MG 30 F.C.TAB.",
+    "active": "Aripiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "75 hours",
+    "sideEffects": [
       "Akathisia",
       "headache",
       "insomnia",
       "weight gain (less than others)",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "CYP2D6 inhibitors (e.g., Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "restlessness",
       "activation of psychosis",
       "sedation",
-      "weight gain",
+      "weight gain"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "APILIPEX 30mg Tab.",
-    active: "Aripiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "75 hours",
-    sideEffects: [
+    "name": "APILIPEX 30 MG 30 F.C. TAB.",
+    "active": "Aripiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "75 hours",
+    "sideEffects": [
       "Akathisia",
       "headache",
       "insomnia",
       "weight gain (less than others)",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "CYP2D6 inhibitors (e.g., Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "restlessness",
       "activation of psychosis",
       "sedation",
-      "weight gain",
+      "weight gain"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "APILIPEX 5mg Tab.",
-    active: "Aripiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "75 hours",
-    sideEffects: [
+    "name": "APILIPEX 5 MG 30 F.C.TAB.",
+    "active": "Aripiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "75 hours",
+    "sideEffects": [
       "Akathisia",
       "headache",
       "insomnia",
       "weight gain (less than others)",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "CYP2D6 inhibitors (e.g., Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "restlessness",
       "activation of psychosis",
       "sedation",
-      "weight gain",
+      "weight gain"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ARIPIPREX 30mg Tab.",
-    active: "Aripiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "75 hours",
-    sideEffects: [
+    "name": "ARIPIPREX 30mg Tab.",
+    "active": "Aripiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "75 hours",
+    "sideEffects": [
       "Akathisia",
       "headache",
       "insomnia",
       "weight gain (less than others)",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "CYP2D6 inhibitors (e.g., Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "restlessness",
       "activation of psychosis",
       "sedation",
-      "weight gain",
+      "weight gain"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ARMOWAKE 50mg Tab.",
-    active: "Armodafinil",
-    category: "Wakefulness-Promoting Agent",
-    available: true,
-    package: "20 TAB",
-    halfLife: "10-20 hours",
-    sideEffects: [
+    "name": "ARMOWAKE 50 MG 20 TABS.",
+    "active": "Armodafinil",
+    "category": "Wakefulness-Promoting Agent",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "10-20 hours",
+    "sideEffects": [
       "Headache",
       "nausea",
       "anxiety",
       "insomnia",
       "dizziness",
-      "dry mouth",
+      "dry mouth"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., Carbamazepine/Ketoconazole)",
-      "Hormonal Contraceptives (reduced efficacy)",
+      "Hormonal Contraceptives (reduced efficacy)"
     ],
-    monitor: [
+    "monitor": [
       "Sleep patterns",
       "alertness",
       "psychiatric symptoms (anxiety, agitation, mania)",
-      "skin reactions",
+      "skin reactions"
     ],
-    importantInvestigations: ["None routine"],
+    "importantInvestigations": [
+      "None routine"
+    ]
   },
   {
-    name: "ASENADIA 10mg Tab.",
-    active: "Asenapine",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: true,
-    package: "10 TAB",
-    halfLife: "24 hours",
-    sideEffects: [
+    "name": "ASENADIA 10mg Tab.",
+    "active": "Asenapine",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": true,
+    "package": "10 TAB",
+    "halfLife": "24 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "akathisia",
       "oral hypoesthesia (numbness)",
       "weight gain",
-      "EPS",
+      "EPS"
     ],
-    interactions: [
+    "interactions": [
       "CYP1A2 inhibitors (e.g., Fluvoxamine)",
       "CNS depressants",
-      "Hypertension drugs",
+      "Hypertension drugs"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "weight gain",
       "oral hypoesthesia (numbness after sublingual use)",
-      "dysphagia",
+      "dysphagia"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ASENAPINE 5mg Tab.",
-    active: "Asenapine",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "24 hours",
-    sideEffects: [
+    "name": "ASENAPINE 5mg Tab.",
+    "active": "Asenapine",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "24 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "akathisia",
       "oral hypoesthesia (numbness)",
       "weight gain",
-      "EPS",
+      "EPS"
     ],
-    interactions: [
+    "interactions": [
       "CYP1A2 inhibitors (e.g., Fluvoxamine)",
       "CNS depressants",
-      "Hypertension drugs",
+      "Hypertension drugs"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "weight gain",
       "oral hypoesthesia (numbness after sublingual use)",
-      "dysphagia",
+      "dysphagia"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ASENAPINE 10mg Tab.",
-    active: "Asenapine",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "24 hours",
-    sideEffects: [
+    "name": "ASENAPINE 10mg Tab.",
+    "active": "Asenapine",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "24 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "akathisia",
       "oral hypoesthesia (numbness)",
       "weight gain",
-      "EPS",
+      "EPS"
     ],
-    interactions: [
+    "interactions": [
       "CYP1A2 inhibitors (e.g., Fluvoxamine)",
       "CNS depressants",
-      "Hypertension drugs",
+      "Hypertension drugs"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "weight gain",
       "oral hypoesthesia (numbness after sublingual use)",
-      "dysphagia",
+      "dysphagia"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ATOMOX 18mg Cap.",
-    active: "Atomoxetine",
-    category: "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "5.2 hours",
-    sideEffects: [
+    "name": "ATOMOX 18mg Cap.",
+    "active": "Atomoxetine",
+    "category": "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "5.2 hours",
+    "sideEffects": [
       "Decreased appetite",
       "insomnia",
       "dry mouth",
       "nausea",
       "fatigue",
-      "increased heart rate/BP",
+      "increased heart rate/BP"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Albuterol",
-      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Symptoms of ADHD",
       "mood changes (suicidal ideation)",
       "blood pressure",
       "heart rate",
-      "liver toxicity signs",
+      "liver toxicity signs"
     ],
-    importantInvestigations: [
-      "Heart rate and blood pressure (baseline and periodic)",
-    ],
+    "importantInvestigations": [
+      "Heart rate and blood pressure (baseline and periodic)"
+    ]
   },
   {
-    name: "ATOMOX 10mg Cap.",
-    active: "Atomoxetine",
-    category: "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "5.2 hours",
-    sideEffects: [
+    "name": "ATOMOX 10mg Cap.",
+    "active": "Atomoxetine",
+    "category": "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "5.2 hours",
+    "sideEffects": [
       "Decreased appetite",
       "insomnia",
       "dry mouth",
       "nausea",
       "fatigue",
-      "increased heart rate/BP",
+      "increased heart rate/BP"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Albuterol",
-      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Symptoms of ADHD",
       "mood changes (suicidal ideation)",
       "blood pressure",
       "heart rate",
-      "liver toxicity signs",
+      "liver toxicity signs"
     ],
-    importantInvestigations: [
-      "Heart rate and blood pressure (baseline and periodic)",
-    ],
+    "importantInvestigations": [
+      "Heart rate and blood pressure (baseline and periodic)"
+    ]
   },
   {
-    name: "ATOMOX 25mg Cap.",
-    active: "Atomoxetine",
-    category: "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "5.2 hours",
-    sideEffects: [
+    "name": "ATOMOX 25mg Cap.",
+    "active": "Atomoxetine",
+    "category": "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "5.2 hours",
+    "sideEffects": [
       "Decreased appetite",
       "insomnia",
       "dry mouth",
       "nausea",
       "fatigue",
-      "increased heart rate/BP",
+      "increased heart rate/BP"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Albuterol",
-      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Symptoms of ADHD",
       "mood changes (suicidal ideation)",
       "blood pressure",
       "heart rate",
-      "liver toxicity signs",
+      "liver toxicity signs"
     ],
-    importantInvestigations: [
-      "Heart rate and blood pressure (baseline and periodic)",
-    ],
+    "importantInvestigations": [
+      "Heart rate and blood pressure (baseline and periodic)"
+    ]
   },
   {
-    name: "ATOMOX 60mg Cap.",
-    active: "Atomoxetine",
-    category: "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "5.2 hours",
-    sideEffects: [
+    "name": "ATOMOX 60mg Cap.",
+    "active": "Atomoxetine",
+    "category": "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "5.2 hours",
+    "sideEffects": [
       "Decreased appetite",
       "insomnia",
       "dry mouth",
       "nausea",
       "fatigue",
-      "increased heart rate/BP",
+      "increased heart rate/BP"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Albuterol",
-      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Symptoms of ADHD",
       "mood changes (suicidal ideation)",
       "blood pressure",
       "heart rate",
-      "liver toxicity signs",
+      "liver toxicity signs"
     ],
-    importantInvestigations: [
-      "Heart rate and blood pressure (baseline and periodic)",
-    ],
+    "importantInvestigations": [
+      "Heart rate and blood pressure (baseline and periodic)"
+    ]
   },
   {
-    name: "STRATTERA Cap.",
-    active: "Atomoxetine",
-    category: "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
-    available: false,
-    package: "28 CAP",
-    halfLife: "5.2 hours",
-    sideEffects: [
+    "name": "STRATTERA Cap.",
+    "active": "Atomoxetine",
+    "category": "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
+    "available": false,
+    "package": "28 CAP",
+    "halfLife": "5.2 hours",
+    "sideEffects": [
       "Decreased appetite",
       "insomnia",
       "dry mouth",
       "nausea",
       "fatigue",
-      "increased heart rate/BP",
+      "increased heart rate/BP"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Albuterol",
-      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)",
+      "CYP2D6 inhibitors (e.g., Paroxetine, Fluoxetine)"
     ],
-    monitor: [
+    "monitor": [
       "Symptoms of ADHD",
       "mood changes (suicidal ideation)",
       "blood pressure",
       "heart rate",
-      "liver toxicity signs",
+      "liver toxicity signs"
     ],
-    importantInvestigations: [
-      "Heart rate and blood pressure (baseline and periodic)",
-    ],
+    "importantInvestigations": [
+      "Heart rate and blood pressure (baseline and periodic)"
+    ]
   },
   {
-    name: "COGINTOL 2mg Tab.",
-    active: "Benztropine",
-    category: "Anticholinergic (Anti-Parkinson's)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "18-36 hours",
-    sideEffects: [
+    "name": "COGINTOL 2MG 20 TAB.",
+    "active": "Benztropine",
+    "category": "Anticholinergic (Anti-Parkinson's)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "18-36 hours",
+    "sideEffects": [
       "Dry mouth",
       "blurred vision",
       "constipation",
       "urinary retention",
-      "confusion (in elderly)",
+      "confusion (in elderly)"
     ],
-    interactions: ["Other anticholinergics", "CNS depressants"],
-    monitor: [
+    "interactions": [
+      "Other anticholinergics",
+      "CNS depressants"
+    ],
+    "monitor": [
       "Anticholinergic side effects (dry mouth, blurred vision, constipation, urinary retention)",
       "confusion",
-      "tachycardia",
+      "tachycardia"
     ],
-    importantInvestigations: [
-      "None routine; caution in glaucoma, prostate issues",
-    ],
+    "importantInvestigations": [
+      "None routine; caution in glaucoma, prostate issues"
+    ]
   },
   {
-    name: "ACHTENON 2mg Tab.",
-    active: "Biperidene",
-    category: "Anticholinergic (Anti-Parkinson's)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "~20 hours",
-    sideEffects: [
+    "name": "ACHTENON 2mg Tab.",
+    "active": "Biperidene",
+    "category": "Anticholinergic (Anti-Parkinson's)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "~20 hours",
+    "sideEffects": [
       "Dry mouth",
       "blurred vision",
       "constipation",
       "urinary retention",
       "dizziness",
-      "confusion",
+      "confusion"
     ],
-    interactions: ["Other anticholinergics", "CNS depressants"],
-    monitor: [
+    "interactions": [
+      "Other anticholinergics",
+      "CNS depressants"
+    ],
+    "monitor": [
       "Anticholinergic effects",
       "sedation",
       "confusion",
       "tachycardia",
-      "EPS improvement",
+      "EPS improvement"
     ],
-    importantInvestigations: [
-      "None routine; caution in glaucoma, prostate issues",
-    ],
+    "importantInvestigations": [
+      "None routine; caution in glaucoma, prostate issues"
+    ]
   },
   {
-    name: "NEOPRESSION 2mg Tab.",
-    active: "Brexpiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "91 hours",
-    sideEffects: [
+    "name": "NEOPRESSION 2 MG 20 F.C.TABS.",
+    "active": "Brexpiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "91 hours",
+    "sideEffects": [
       "Weight gain",
       "akathisia",
       "headache",
       "insomnia",
-      "anxiety",
+      "anxiety"
     ],
-    interactions: [
-      "CYP3A4/2D6 inducers/inhibitors (e.g., Carbamazepine/Paroxetine)",
+    "interactions": [
+      "CYP3A4/2D6 inducers/inhibitors (e.g., Carbamazepine/Paroxetine)"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "akathisia",
       "sedation",
       "weight gain",
-      "mood stabilization",
+      "mood stabilization"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "NEOPRESSION 4mg Tab.",
-    active: "Brexpiprazole",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "91 hours",
-    sideEffects: [
+    "name": "NEOPRESSION 4 MG 20 F.C.TABS.",
+    "active": "Brexpiprazole",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "91 hours",
+    "sideEffects": [
       "Weight gain",
       "akathisia",
       "headache",
       "insomnia",
-      "anxiety",
+      "anxiety"
     ],
-    interactions: [
-      "CYP3A4/2D6 inducers/inhibitors (e.g., Carbamazepine/Paroxetine)",
+    "interactions": [
+      "CYP3A4/2D6 inducers/inhibitors (e.g., Carbamazepine/Paroxetine)"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "akathisia",
       "sedation",
       "weight gain",
-      "mood stabilization",
+      "mood stabilization"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "WELLINTA SR 150mg Tab.",
-    active: "Bupropion",
-    category: "NDRI (Antidepressant, Smoking Cessation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "WELLINTA SR 150mg Tab.",
+    "active": "Bupropion",
+    "category": "NDRI (Antidepressant, Smoking Cessation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Insomnia",
       "dry mouth",
       "headache",
       "nausea",
       "tremor",
       "anxiety",
-      "lowers seizure threshold",
+      "lowers seizure threshold"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "drugs that lower seizure threshold",
-      "CYP2D6 substrates (e.g., Tamoxifen)",
+      "CYP2D6 substrates (e.g., Tamoxifen)"
     ],
-    monitor: [
+    "monitor": [
       "Seizure threshold (seizure activity)",
       "insomnia",
       "agitation",
       "mood changes",
-      "suicidal ideation",
+      "suicidal ideation"
     ],
-    importantInvestigations: ["None routine for mental health use"],
+    "importantInvestigations": [
+      "None routine for mental health use"
+    ]
   },
   {
-    name: "VIXADEP SR 150mg Tab.",
-    active: "Bupropion",
-    category: "NDRI (Antidepressant, Smoking Cessation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "VIXADEP SR 150mg Tab.",
+    "active": "Bupropion",
+    "category": "NDRI (Antidepressant, Smoking Cessation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Insomnia",
       "dry mouth",
       "headache",
       "nausea",
       "tremor",
       "anxiety",
-      "lowers seizure threshold",
+      "lowers seizure threshold"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "drugs that lower seizure threshold",
-      "CYP2D6 substrates (e.g., Tamoxifen)",
+      "CYP2D6 substrates (e.g., Tamoxifen)"
     ],
-    monitor: [
+    "monitor": [
       "Seizure threshold (seizure activity)",
       "insomnia",
       "agitation",
       "mood changes",
-      "suicidal ideation",
+      "suicidal ideation"
     ],
-    importantInvestigations: ["None routine for mental health use"],
+    "importantInvestigations": [
+      "None routine for mental health use"
+    ]
   },
   {
-    name: "BUPROFUTAL SR 150mg Tab.",
-    active: "Bupropion",
-    category: "NDRI (Antidepressant, Smoking Cessation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "BUPROFUTAL SR 150 MG 30 TABS",
+    "active": "Bupropion",
+    "category": "NDRI (Antidepressant, Smoking Cessation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Insomnia",
       "dry mouth",
       "headache",
       "nausea",
       "tremor",
       "anxiety",
-      "lowers seizure threshold",
+      "lowers seizure threshold"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "drugs that lower seizure threshold",
-      "CYP2D6 substrates (e.g., Tamoxifen)",
+      "CYP2D6 substrates (e.g., Tamoxifen)"
     ],
-    monitor: [
+    "monitor": [
       "Seizure threshold (seizure activity)",
       "insomnia",
       "agitation",
       "mood changes",
-      "suicidal ideation",
+      "suicidal ideation"
     ],
-    importantInvestigations: ["None routine for mental health use"],
+    "importantInvestigations": [
+      "None routine for mental health use"
+    ]
   },
   {
-    name: "WELLBUTRIN SR 150mg Tab.",
-    active: "Bupropion",
-    category: "NDRI (Antidepressant, Smoking Cessation)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "WELLBUTRIN SR 150mg Tab.",
+    "active": "Bupropion",
+    "category": "NDRI (Antidepressant, Smoking Cessation)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Insomnia",
       "dry mouth",
       "headache",
       "nausea",
       "tremor",
       "anxiety",
-      "lowers seizure threshold",
+      "lowers seizure threshold"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "drugs that lower seizure threshold",
-      "CYP2D6 substrates (e.g., Tamoxifen)",
+      "CYP2D6 substrates (e.g., Tamoxifen)"
     ],
-    monitor: [
+    "monitor": [
       "Seizure threshold (seizure activity)",
       "insomnia",
       "agitation",
       "mood changes",
-      "suicidal ideation",
+      "suicidal ideation"
     ],
-    importantInvestigations: ["None routine for mental health use"],
+    "importantInvestigations": [
+      "None routine for mental health use"
+    ]
   },
   {
-  name: "BUSPAR 10mg Tab.",
-  active: "Buspirone",
-  category: "Anxiolytic (5-HT1A Partial Agonist)",
-  available: true,
-  package: "20 TAB",
-  halfLife: "2–3 hours",
-  sideEffects: [
-    "Dizziness",
-    "headache",
-    "nausea",
-    "nervousness",
-    "lightheadedness",
-    "drowsiness",
-    "fatigue",
-  ],
-  interactions: [
-    "MAOIs",
-    "CYP3A4 inhibitors (e.g., erythromycin, ketoconazole)",
-    "CYP3A4 inducers",
-    "grapefruit juice",
-    "other CNS-active medications",
-  ],
-  monitor: [
-    "Anxiety symptoms and therapeutic response",
-    "dizziness",
-    "drowsiness",
-    "nausea",
-    "serotonergic symptoms when combined with serotonergic drugs",
-  ],
-  importantInvestigations: ["None routine for mental health use"],
-},
-{
-  name: "BUSPAR 15mg Tab.",
-  active: "Buspirone",
-  category: "Anxiolytic (5-HT1A Partial Agonist)",
-  available: false,
-  package: "10 TAB",
-  halfLife: "2–3 hours",
-  sideEffects: [
-    "Dizziness",
-    "headache",
-    "nausea",
-    "nervousness",
-    "lightheadedness",
-    "drowsiness",
-    "fatigue",
-  ],
-  interactions: [
-    "MAOIs",
-    "CYP3A4 inhibitors (e.g., erythromycin, ketoconazole)",
-    "CYP3A4 inducers",
-    "grapefruit juice",
-    "other CNS-active medications",
-  ],
-  monitor: [
-    "Anxiety symptoms and therapeutic response",
-    "dizziness",
-    "drowsiness",
-    "nausea",
-    "serotonergic symptoms when combined with serotonergic drugs",
-  ],
-  importantInvestigations: ["None routine for mental health use"],
-},
-{
-  name: "BUSPPALEX 15mg Tab.",
-  active: "Buspirone",
-  category: "Anxiolytic (5-HT1A Partial Agonist)",
-  available: false,
-  package: "24 TAB",
-  halfLife: "2–3 hours",
-  sideEffects: [
-    "Dizziness",
-    "headache",
-    "nausea",
-    "nervousness",
-    "lightheadedness",
-    "drowsiness",
-    "fatigue",
-  ],
-  interactions: [
-    "MAOIs",
-    "CYP3A4 inhibitors (e.g., erythromycin, ketoconazole)",
-    "CYP3A4 inducers",
-    "grapefruit juice",
-    "other CNS-active medications",
-  ],
-  monitor: [
-    "Anxiety symptoms and therapeutic response",
-    "dizziness",
-    "drowsiness",
-    "nausea",
-    "serotonergic symptoms when combined with serotonergic drugs",
-  ],
-  importantInvestigations: ["None routine for mental health use"],
-},
-{
-  name: "EXUPAR 15mg Tab.",
-  active: "Buspirone",
-  category: "Anxiolytic (5-HT1A Partial Agonist)",
-  available: false,
-  package: "20 TAB",
-  halfLife: "2–3 hours",
-  sideEffects: [
-    "Dizziness",
-    "headache",
-    "nausea",
-    "nervousness",
-    "lightheadedness",
-    "drowsiness",
-    "fatigue",
-  ],
-  interactions: [
-    "MAOIs",
-    "CYP3A4 inhibitors (e.g., erythromycin, ketoconazole)",
-    "CYP3A4 inducers",
-    "grapefruit juice",
-    "other CNS-active medications",
-  ],
-  monitor: [
-    "Anxiety symptoms and therapeutic response",
-    "dizziness",
-    "drowsiness",
-    "nausea",
-    "serotonergic symptoms when combined with serotonergic drugs",
-  ],
-  importantInvestigations: ["None routine for mental health use"],
-},
+    "name": "BUSPAR 10 MG 20 TABS.",
+    "active": "Buspirone",
+    "category": "Anxiolytic (5-HT1A Partial Agonist)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "2–3 hours",
+    "sideEffects": [
+      "Dizziness",
+      "headache",
+      "nausea",
+      "nervousness",
+      "lightheadedness",
+      "drowsiness",
+      "fatigue"
+    ],
+    "interactions": [
+      "MAOIs",
+      "CYP3A4 inhibitors (e.g., erythromycin, ketoconazole)",
+      "CYP3A4 inducers",
+      "grapefruit juice",
+      "other CNS-active medications"
+    ],
+    "monitor": [
+      "Anxiety symptoms and therapeutic response",
+      "dizziness",
+      "drowsiness",
+      "nausea",
+      "serotonergic symptoms when combined with serotonergic drugs"
+    ],
+    "importantInvestigations": [
+      "None routine for mental health use"
+    ]
+  },
   {
-    name: "DOSTINEX 0.5MG Tab.",
-    active: "Cabergoline",
-    category: "Dopamine Receptor Agonist (Ergot Derivative)",
-    available: false,
-    package: "2 TAB",
-    halfLife: "63–69 hours",
-    sideEffects: [
+    "name": "BUSPAR 15mg Tab.",
+    "active": "Buspirone",
+    "category": "Anxiolytic (5-HT1A Partial Agonist)",
+    "available": false,
+    "package": "10 TAB",
+    "halfLife": "2–3 hours",
+    "sideEffects": [
+      "Dizziness",
+      "headache",
+      "nausea",
+      "nervousness",
+      "lightheadedness",
+      "drowsiness",
+      "fatigue"
+    ],
+    "interactions": [
+      "MAOIs",
+      "CYP3A4 inhibitors (e.g., erythromycin, ketoconazole)",
+      "CYP3A4 inducers",
+      "grapefruit juice",
+      "other CNS-active medications"
+    ],
+    "monitor": [
+      "Anxiety symptoms and therapeutic response",
+      "dizziness",
+      "drowsiness",
+      "nausea",
+      "serotonergic symptoms when combined with serotonergic drugs"
+    ],
+    "importantInvestigations": [
+      "None routine for mental health use"
+    ]
+  },
+  {
+    "name": "BUSPPALEX 15mg Tab.",
+    "active": "Buspirone",
+    "category": "Anxiolytic (5-HT1A Partial Agonist)",
+    "available": false,
+    "package": "24 TAB",
+    "halfLife": "2–3 hours",
+    "sideEffects": [
+      "Dizziness",
+      "headache",
+      "nausea",
+      "nervousness",
+      "lightheadedness",
+      "drowsiness",
+      "fatigue"
+    ],
+    "interactions": [
+      "MAOIs",
+      "CYP3A4 inhibitors (e.g., erythromycin, ketoconazole)",
+      "CYP3A4 inducers",
+      "grapefruit juice",
+      "other CNS-active medications"
+    ],
+    "monitor": [
+      "Anxiety symptoms and therapeutic response",
+      "dizziness",
+      "drowsiness",
+      "nausea",
+      "serotonergic symptoms when combined with serotonergic drugs"
+    ],
+    "importantInvestigations": [
+      "None routine for mental health use"
+    ]
+  },
+  {
+    "name": "EXUPAR 15 MG 20 TAB.",
+    "active": "Buspirone",
+    "category": "Anxiolytic (5-HT1A Partial Agonist)",
+    "available": false,
+    "package": "20 TAB",
+    "halfLife": "2–3 hours",
+    "sideEffects": [
+      "Dizziness",
+      "headache",
+      "nausea",
+      "nervousness",
+      "lightheadedness",
+      "drowsiness",
+      "fatigue"
+    ],
+    "interactions": [
+      "MAOIs",
+      "CYP3A4 inhibitors (e.g., erythromycin, ketoconazole)",
+      "CYP3A4 inducers",
+      "grapefruit juice",
+      "other CNS-active medications"
+    ],
+    "monitor": [
+      "Anxiety symptoms and therapeutic response",
+      "dizziness",
+      "drowsiness",
+      "nausea",
+      "serotonergic symptoms when combined with serotonergic drugs"
+    ],
+    "importantInvestigations": [
+      "None routine for mental health use"
+    ]
+  },
+  {
+    "name": "DOSTINEX 0.5 MG 2 TABS.",
+    "active": "Cabergoline",
+    "category": "Dopamine Receptor Agonist (Ergot Derivative)",
+    "available": false,
+    "package": "2 TAB",
+    "halfLife": "63–69 hours",
+    "sideEffects": [
       "Nausea and vomiting",
       "headache",
       "dizziness",
       "orthostatic hypotension",
       "somnolence",
       "impulse control disorders (e.g., pathological gambling, hypersexuality, compulsive buying)",
-      "exacerbation of psychosis or mania",
+      "exacerbation of psychosis or mania"
     ],
-    interactions: [
+    "interactions": [
       "Dopamine antagonists (e.g., typical/atypical antipsychotics, metoclopramide - mutually antagonize therapeutic effects)",
       "Macrolide antibiotics (e.g., erythromycin - increases cabergoline plasma levels)",
       "Other ergot alkaloids",
-      "Blood pressure lowering medications (additive risk of orthostatic hypotension)",
+      "Blood pressure lowering medications (additive risk of orthostatic hypotension)"
     ],
-    monitor: [
+    "monitor": [
       "Serum prolactin levels",
       "blood pressure (for orthostatic hypotension)",
       "behavioral changes, mood changes, or emergence of compulsive urges",
       "worsening or emergence of psychotic symptoms (hallucinations, delusions)",
       "cardiac valvulopathy (via echocardiogram)",
-      "signs of systemic fibrosis (pulmonary, pericardial, retroperitoneal)",
+      "signs of systemic fibrosis (pulmonary, pericardial, retroperitoneal)"
     ],
-    importantInvestigations: [
-      "Used in psychiatry off-label to reverse antipsychotic-induced hyperprolactinemia and SSRI-induced sexual dysfunction. Requires baseline and annual echocardiogram for long-term therapy to rule out valvular fibrosis. Baseline chest X-ray, serum creatinine, and ESR to screen for fibrotic disorders. Regular clinical psychiatric screening for impulse control disorders and manic/psychotic exacerbations is mandatory.",
-    ],
+    "importantInvestigations": [
+      "Used in psychiatry off-label to reverse antipsychotic-induced hyperprolactinemia and SSRI-induced sexual dysfunction. Requires baseline and annual echocardiogram for long-term therapy to rule out valvular fibrosis. Baseline chest X-ray, serum creatinine, and ESR to screen for fibrotic disorders. Regular clinical psychiatric screening for impulse control disorders and manic/psychotic exacerbations is mandatory."
+    ]
   },
   {
-    name: "ELONDA 0.5MG Tab.",
-    active: "Cabergoline",
-    category: "Dopamine Receptor Agonist (Ergot Derivative)",
-    available: true,
-    package: "2 TAB",
-    halfLife: "63–69 hours",
-    sideEffects: [
+    "name": "ELONDA 0.5 MG 2 TABS.",
+    "active": "Cabergoline",
+    "category": "Dopamine Receptor Agonist (Ergot Derivative)",
+    "available": true,
+    "package": "2 TAB",
+    "halfLife": "63–69 hours",
+    "sideEffects": [
       "Nausea and vomiting",
       "headache",
       "dizziness",
       "orthostatic hypotension",
       "somnolence",
       "impulse control disorders (e.g., pathological gambling, hypersexuality, compulsive buying)",
-      "exacerbation of psychosis or mania",
+      "exacerbation of psychosis or mania"
     ],
-    interactions: [
+    "interactions": [
       "Dopamine antagonists (e.g., typical/atypical antipsychotics, metoclopramide - mutually antagonize therapeutic effects)",
       "Macrolide antibiotics (e.g., erythromycin - increases cabergoline plasma levels)",
       "Other ergot alkaloids",
-      "Blood pressure lowering medications (additive risk of orthostatic hypotension)",
+      "Blood pressure lowering medications (additive risk of orthostatic hypotension)"
     ],
-    monitor: [
+    "monitor": [
       "Serum prolactin levels",
       "blood pressure (for orthostatic hypotension)",
       "behavioral changes, mood changes, or emergence of compulsive urges",
       "worsening or emergence of psychotic symptoms (hallucinations, delusions)",
       "cardiac valvulopathy (via echocardiogram)",
-      "signs of systemic fibrosis (pulmonary, pericardial, retroperitoneal)",
+      "signs of systemic fibrosis (pulmonary, pericardial, retroperitoneal)"
     ],
-    importantInvestigations: [
-      "Used in psychiatry off-label to reverse antipsychotic-induced hyperprolactinemia and SSRI-induced sexual dysfunction. Requires baseline and annual echocardiogram for long-term therapy to rule out valvular fibrosis. Baseline chest X-ray, serum creatinine, and ESR to screen for fibrotic disorders. Regular clinical psychiatric screening for impulse control disorders and manic/psychotic exacerbations is mandatory.",
-    ],
+    "importantInvestigations": [
+      "Used in psychiatry off-label to reverse antipsychotic-induced hyperprolactinemia and SSRI-induced sexual dysfunction. Requires baseline and annual echocardiogram for long-term therapy to rule out valvular fibrosis. Baseline chest X-ray, serum creatinine, and ESR to screen for fibrotic disorders. Regular clinical psychiatric screening for impulse control disorders and manic/psychotic exacerbations is mandatory."
+    ]
   },
   {
-    name: "SINEMET 25/250mg Tab.",
-    active: "Carbidopa/Levodopa",
-    category: "Dopamine Precursor (Anti-Parkinson's)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "1-3 hours",
-    sideEffects: [
+    "name": "SINEMET 25/250 MG 20 TABS.",
+    "active": "Carbidopa/Levodopa",
+    "category": "Dopamine Precursor (Anti-Parkinson's)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "1-3 hours",
+    "sideEffects": [
       "Nausea",
       "dizziness",
       "orthostatic hypotension",
       "dyskinesias",
-      "confusion",
+      "confusion"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Antipsychotics",
       "Iron supplements",
-      "High-protein meals",
+      "High-protein meals"
     ],
-    monitor: [
+    "monitor": [
       "Motor fluctuations (on/off periods)",
       "dyskinesias",
       "hallucinations",
       "orthostatic hypotension",
-      "impulse control disorders",
+      "impulse control disorders"
     ],
-    importantInvestigations: [
-      "None routine; monitor for symptoms of dyskinesia",
-    ],
+    "importantInvestigations": [
+      "None routine; monitor for symptoms of dyskinesia"
+    ]
   },
   {
-    name: "REAGILA 1.5mg Cap.",
-    active: "Cariprazine",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "28 CAP",
-    halfLife: "2-4 days",
-    sideEffects: [
+    "name": "REAGILA 1.5 MG 28 CAPS.",
+    "active": "Cariprazine",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "28 CAP",
+    "halfLife": "2-4 days",
+    "sideEffects": [
       "Akathisia",
       "insomnia",
       "headache",
       "constipation",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
-      "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Carbamazepine)",
+    "interactions": [
+      "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Carbamazepine)"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "akathisia",
       "sedation",
       "mood changes",
       "weight gain",
-      "QT interval (clinical monitoring for arrhythmia symptoms)",
+      "QT interval (clinical monitoring for arrhythmia symptoms)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "REAGILA 3mg Cap.",
-    active: "Cariprazine",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "28 CAP",
-    halfLife: "2-4 days",
-    sideEffects: [
+    "name": "REAGILA 3 MG 28 CAPS.",
+    "active": "Cariprazine",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "28 CAP",
+    "halfLife": "2-4 days",
+    "sideEffects": [
       "Akathisia",
       "insomnia",
       "headache",
       "constipation",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
-      "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Carbamazepine)",
+    "interactions": [
+      "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Carbamazepine)"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "akathisia",
       "sedation",
       "mood changes",
       "weight gain",
-      "QT interval (clinical monitoring for arrhythmia symptoms)",
+      "QT interval (clinical monitoring for arrhythmia symptoms)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "REAGILA 4.5mg Cap.",
-    active: "Cariprazine",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "28 CAP",
-    halfLife: "2-4 days",
-    sideEffects: [
+    "name": "REAGILA 4.5 MG 28 CAPS.",
+    "active": "Cariprazine",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "28 CAP",
+    "halfLife": "2-4 days",
+    "sideEffects": [
       "Akathisia",
       "insomnia",
       "headache",
       "constipation",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
-      "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Carbamazepine)",
+    "interactions": [
+      "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Carbamazepine)"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "akathisia",
       "sedation",
       "mood changes",
       "weight gain",
-      "QT interval (clinical monitoring for arrhythmia symptoms)",
+      "QT interval (clinical monitoring for arrhythmia symptoms)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "REAGILA 6mg Cap.",
-    active: "Cariprazine",
-    category: "Atypical Antipsychotic (3rd Gen)",
-    available: true,
-    package: "28 CAP",
-    halfLife: "2-4 days",
-    sideEffects: [
+    "name": "REAGILA 6 MG 28 CAPS.",
+    "active": "Cariprazine",
+    "category": "Atypical Antipsychotic (3rd Gen)",
+    "available": true,
+    "package": "28 CAP",
+    "halfLife": "2-4 days",
+    "sideEffects": [
       "Akathisia",
       "insomnia",
       "headache",
       "constipation",
       "nausea",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
-      "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Carbamazepine)",
+    "interactions": [
+      "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Carbamazepine)"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "akathisia",
       "sedation",
       "mood changes",
       "weight gain",
-      "QT interval (clinical monitoring for arrhythmia symptoms)",
+      "QT interval (clinical monitoring for arrhythmia symptoms)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "LIBRAX 30 tablets Tab.",
-    active: "Chlordiazepoxide + Clidinium Bromide",
-    category: "Benzodiazepine + Anticholinergic (Anxiolytic, GI)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "5-30 hours",
-    sideEffects: [
+    "name": "LIBRAX 30 tablets Tab.",
+    "active": "Chlordiazepoxide + Clidinium Bromide",
+    "category": "Benzodiazepine + Anticholinergic (Anxiolytic, GI)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "5-30 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "dry mouth",
       "blurred vision",
       "constipation",
-      "dependence",
+      "dependence"
     ],
-    interactions: [
+    "interactions": [
       "Alcohol",
       "Opioids",
       "Other CNS depressants",
-      "Other anticholinergics",
+      "Other anticholinergics"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "cognitive impairment",
       "anticholinergic effects",
       "dependence risk",
-      "constipation",
+      "constipation"
     ],
-    importantInvestigations: ["None routine; caution in elderly"],
+    "importantInvestigations": [
+      "None routine; caution in elderly"
+    ]
   },
   {
-    name: "NEURAZINE 100mg Tab.",
-    active: "Chlorpromazine",
-    category: "Typical Antipsychotic (1st Gen, Phenothiazine)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "8-30 hours",
-    sideEffects: [
+    "name": "NEURAZINE 100 MG 20 TABS.",
+    "active": "Chlorpromazine",
+    "category": "Typical Antipsychotic (1st Gen, Phenothiazine)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "8-30 hours",
+    "sideEffects": [
       "Sedation",
       "orthostatic hypotension",
       "anticholinergic effects",
       "EPS",
-      "tardive dyskinesia",
+      "tardive dyskinesia"
     ],
-    interactions: ["CNS depressants", "Levodopa", "Drugs that prolong QTc"],
-    monitor: [
+    "interactions": [
+      "CNS depressants",
+      "Levodopa",
+      "Drugs that prolong QTc"
+    ],
+    "monitor": [
       "EPS",
       "sedation",
       "orthostatic hypotension",
       "photosensitivity",
-      "skin reactions",
+      "skin reactions"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval)",
-      "Prolactin level (if symptomatic)",
-    ],
+      "Prolactin level (if symptomatic)"
+    ]
   },
   {
-    name: "DEPRAM 20mg Tab.",
-    active: "Citalopram",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "33 hours",
-    sideEffects: [
+    "name": "DEPRAM 20MG 20 F.C. TAB",
+    "active": "Citalopram",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "33 hours",
+    "sideEffects": [
       "Nausea",
       "insomnia",
       "somnolence",
       "dry mouth",
       "diarrhea",
-      "increased sweating",
+      "increased sweating"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "drugs that prolong QTc (e.g., Pimozide)",
-      "CYP2C19 inhibitors",
+      "CYP2C19 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "QT prolongation (symptoms: palpitations, syncope)",
       "mood changes",
       "suicidal ideation",
-      "serotonin syndrome",
+      "serotonin syndrome"
     ],
-    importantInvestigations: [
-      "ECG (QTc interval, esp. with high dose or cardiac risk)",
-    ],
+    "importantInvestigations": [
+      "ECG (QTc interval, esp. with high dose or cardiac risk)"
+    ]
   },
   {
-    name: "DEPRAM 40mg Tab.",
-    active: "Citalopram",
-    category: "SSRI (Antidepressant)",
-    available: false,
-    package: "10 TAB",
-    halfLife: "33 hours",
-    sideEffects: [
+    "name": "DEPRAM 40mg Tab.",
+    "active": "Citalopram",
+    "category": "SSRI (Antidepressant)",
+    "available": false,
+    "package": "10 TAB",
+    "halfLife": "33 hours",
+    "sideEffects": [
       "Nausea",
       "insomnia",
       "somnolence",
       "dry mouth",
       "diarrhea",
-      "increased sweating",
+      "increased sweating"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "drugs that prolong QTc (e.g., Pimozide)",
-      "CYP2C19 inhibitors",
+      "CYP2C19 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "QT prolongation (symptoms: palpitations, syncope)",
       "mood changes",
       "suicidal ideation",
-      "serotonin syndrome",
+      "serotonin syndrome"
     ],
-    importantInvestigations: [
-      "ECG (QTc interval, esp. with high dose or cardiac risk)",
-    ],
+    "importantInvestigations": [
+      "ECG (QTc interval, esp. with high dose or cardiac risk)"
+    ]
   },
   {
-    name: "ANAFRANIL 25mg Tab.",
-    active: "Clomipramine",
-    category: "Tricyclic Antidepressant (TCA)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "30-60 hours",
-    sideEffects: [
+    "name": "ANAFRANIL 25mg Tab.",
+    "active": "Clomipramine",
+    "category": "Tricyclic Antidepressant (TCA)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "30-60 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "constipation",
       "blurred vision",
       "orthostatic hypotension",
-      "weight gain",
+      "weight gain"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "SSRIs",
       "Anticholinergics",
       "CNS depressants",
-      "Drugs that prolong QTc",
+      "Drugs that prolong QTc"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "anticholinergic effects",
       "mood changes",
       "suicidal ideation",
-      "seizure threshold",
+      "seizure threshold"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval at higher doses)",
-      "baseline in cardiac disease",
-    ],
+      "baseline in cardiac disease"
+    ]
   },
   {
-    name: "ANAFRANIL SR 75mg Tab.",
-    active: "Clomipramine",
-    category: "Tricyclic Antidepressant (TCA)",
-    available: false,
-    package: "20 TAB",
-    halfLife: "30-60 hours",
-    sideEffects: [
+    "name": "ANAFRANIL SR 75mg Tab.",
+    "active": "Clomipramine",
+    "category": "Tricyclic Antidepressant (TCA)",
+    "available": false,
+    "package": "20 TAB",
+    "halfLife": "30-60 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "constipation",
       "blurred vision",
       "orthostatic hypotension",
-      "weight gain",
+      "weight gain"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "SSRIs",
       "Anticholinergics",
       "CNS depressants",
-      "Drugs that prolong QTc",
+      "Drugs that prolong QTc"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "anticholinergic effects",
       "mood changes",
       "suicidal ideation",
-      "seizure threshold",
+      "seizure threshold"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval at higher doses)",
-      "baseline in cardiac disease",
-    ],
+      "baseline in cardiac disease"
+    ]
   },
   {
-    name: "ANAPRAMINE SR 75mg Tab.",
-    active: "Clomipramine",
-    category: "Tricyclic Antidepressant (TCA)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "30-60 hours",
-    sideEffects: [
+    "name": "ANAPRAMINE SR 75mg Tab.",
+    "active": "Clomipramine",
+    "category": "Tricyclic Antidepressant (TCA)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "30-60 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "constipation",
       "blurred vision",
       "orthostatic hypotension",
-      "weight gain",
+      "weight gain"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "SSRIs",
       "Anticholinergics",
       "CNS depressants",
-      "Drugs that prolong QTc",
+      "Drugs that prolong QTc"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "anticholinergic effects",
       "mood changes",
       "suicidal ideation",
-      "seizure threshold",
+      "seizure threshold"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval at higher doses)",
-      "baseline in cardiac disease",
-    ],
+      "baseline in cardiac disease"
+    ]
   },
   {
-    name: "ANAPRAMINE 25mg Tab.",
-    active: "Clomipramine",
-    category: "Tricyclic Antidepressant (TCA)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "30-60 hours",
-    sideEffects: [
+    "name": "ANAPRAMINE 25 MG 30 F.C.TAB.",
+    "active": "Clomipramine",
+    "category": "Tricyclic Antidepressant (TCA)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "30-60 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "constipation",
       "blurred vision",
       "orthostatic hypotension",
-      "weight gain",
+      "weight gain"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "SSRIs",
       "Anticholinergics",
       "CNS depressants",
-      "Drugs that prolong QTc",
+      "Drugs that prolong QTc"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "anticholinergic effects",
       "mood changes",
       "suicidal ideation",
-      "seizure threshold",
+      "seizure threshold"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval at higher doses)",
-      "baseline in cardiac disease",
-    ],
+      "baseline in cardiac disease"
+    ]
   },
   {
-    name: "ANAPRAMINE 50mg Tab.",
-    active: "Clomipramine",
-    category: "Tricyclic Antidepressant (TCA)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "30-60 hours",
-    sideEffects: [
+    "name": "ANAPRAMINE 50 MG 30 F.C.TAB.",
+    "active": "Clomipramine",
+    "category": "Tricyclic Antidepressant (TCA)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "30-60 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "constipation",
       "blurred vision",
       "orthostatic hypotension",
-      "weight gain",
+      "weight gain"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "SSRIs",
       "Anticholinergics",
       "CNS depressants",
-      "Drugs that prolong QTc",
+      "Drugs that prolong QTc"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "anticholinergic effects",
       "mood changes",
       "suicidal ideation",
-      "seizure threshold",
+      "seizure threshold"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval at higher doses)",
-      "baseline in cardiac disease",
-    ],
+      "baseline in cardiac disease"
+    ]
   },
-
   {
-    name: "APETRYL 0.5mg Tab.",
-    active: "Clonazepam",
-    category: "Benzodiazepine (Anticonvulsant, Anxiolytic)",
-    available: true,
-    package: "50 TAB",
-    halfLife: "18-50 hours",
-    sideEffects: [
+    "name": "APETRYL 0.5 MG 50 TAB.",
+    "active": "Clonazepam",
+    "category": "Benzodiazepine (Anticonvulsant, Anxiolytic)",
+    "available": true,
+    "package": "50 TAB",
+    "halfLife": "18-50 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "fatigue",
       "ataxia",
       "coordination problems",
-      "dependence",
+      "dependence"
     ],
-    interactions: ["Alcohol", "Opioids", "Other CNS depressants"],
-    monitor: [
+    "interactions": [
+      "Alcohol",
+      "Opioids",
+      "Other CNS depressants"
+    ],
+    "monitor": [
       "Sedation",
       "ataxia",
       "cognitive impairment",
       "dependence",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["None routine; caution in hepatic impairment"],
+    "importantInvestigations": [
+      "None routine; caution in hepatic impairment"
+    ]
   },
   {
-    name: "APETRYL 2mg Tab.",
-    active: "Clonazepam",
-    category: "Benzodiazepine (Anticonvulsant, Anxiolytic)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "18-50 hours",
-    sideEffects: [
+    "name": "APETRYL 2 MG 30 TAB.",
+    "active": "Clonazepam",
+    "category": "Benzodiazepine (Anticonvulsant, Anxiolytic)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "18-50 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "fatigue",
       "ataxia",
       "coordination problems",
-      "dependence",
+      "dependence"
     ],
-    interactions: ["Alcohol", "Opioids", "Other CNS depressants"],
-    monitor: [
+    "interactions": [
+      "Alcohol",
+      "Opioids",
+      "Other CNS depressants"
+    ],
+    "monitor": [
       "Sedation",
       "ataxia",
       "cognitive impairment",
       "dependence",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["None routine; caution in hepatic impairment"],
+    "importantInvestigations": [
+      "None routine; caution in hepatic impairment"
+    ]
   },
   {
-    name: "AMOTRIL 0.5mg Tab.",
-    active: "Clonazepam",
-    category: "Benzodiazepine (Anticonvulsant, Anxiolytic)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "18-50 hours",
-    sideEffects: [
+    "name": "AMOTRIL 0.5 MG 30 TAB.",
+    "active": "Clonazepam",
+    "category": "Benzodiazepine (Anticonvulsant, Anxiolytic)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "18-50 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "fatigue",
       "ataxia",
       "coordination problems",
-      "dependence",
+      "dependence"
     ],
-    interactions: ["Alcohol", "Opioids", "Other CNS depressants"],
-    monitor: [
+    "interactions": [
+      "Alcohol",
+      "Opioids",
+      "Other CNS depressants"
+    ],
+    "monitor": [
       "Sedation",
       "ataxia",
       "cognitive impairment",
       "dependence",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["None routine; caution in hepatic impairment"],
+    "importantInvestigations": [
+      "None routine; caution in hepatic impairment"
+    ]
   },
   {
-    name: "AMOTRIL 2mg Tab.",
-    active: "Clonazepam",
-    category: "Benzodiazepine (Anticonvulsant, Anxiolytic)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "18-50 hours",
-    sideEffects: [
+    "name": "AMOTRIL 2MG 30 TAB.",
+    "active": "Clonazepam",
+    "category": "Benzodiazepine (Anticonvulsant, Anxiolytic)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "18-50 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "fatigue",
       "ataxia",
       "coordination problems",
-      "dependence",
+      "dependence"
     ],
-    interactions: ["Alcohol", "Opioids", "Other CNS depressants"],
-    monitor: [
+    "interactions": [
+      "Alcohol",
+      "Opioids",
+      "Other CNS depressants"
+    ],
+    "monitor": [
       "Sedation",
       "ataxia",
       "cognitive impairment",
       "dependence",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["None routine; caution in hepatic impairment"],
+    "importantInvestigations": [
+      "None routine; caution in hepatic impairment"
+    ]
   },
   {
-    name: "CLOZAPEX 100mg Tab.",
-    active: "Clozapine",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: true,
-    package: "50 TAB",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "CLOZAPEX 100 MG 50 TAB.",
+    "active": "Clozapine",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": true,
+    "package": "50 TAB",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Sedation",
       "sialorrhea (excess saliva)",
       "weight gain",
       "tachycardia",
       "constipation",
-      "agranulocytosis",
+      "agranulocytosis"
     ],
-    interactions: [
+    "interactions": [
       "Bone marrow suppressants",
       "CNS depressants",
-      "CYP1A2/2D6 inhibitors/inducers",
+      "CYP1A2/2D6 inhibitors/inducers"
     ],
-    monitor: [
+    "monitor": [
       "Fever",
       "sore throat",
       "lethargy (signs of agranulocytosis)",
@@ -1973,36 +2075,36 @@ const medicationData = [
       "sialorrhea",
       "seizures",
       "constipation",
-      "metabolic changes",
+      "metabolic changes"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Absolute Neutrophil Count (ANC) - Weekly then monthly",
       "Weight",
       "ECG",
-      "LFTs",
-    ],
+      "LFTs"
+    ]
   },
   {
-    name: "CLOZAPEX 25mg Tab.",
-    active: "Clozapine",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: true,
-    package: "50 TAB",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "CLOZAPEX 25 MG 50 TAB.",
+    "active": "Clozapine",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": true,
+    "package": "50 TAB",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Sedation",
       "sialorrhea (excess saliva)",
       "weight gain",
       "tachycardia",
       "constipation",
-      "agranulocytosis",
+      "agranulocytosis"
     ],
-    interactions: [
+    "interactions": [
       "Bone marrow suppressants",
       "CNS depressants",
-      "CYP1A2/2D6 inhibitors/inducers",
+      "CYP1A2/2D6 inhibitors/inducers"
     ],
-    monitor: [
+    "monitor": [
       "Fever",
       "sore throat",
       "lethargy (signs of agranulocytosis)",
@@ -2010,36 +2112,36 @@ const medicationData = [
       "sialorrhea",
       "seizures",
       "constipation",
-      "metabolic changes",
+      "metabolic changes"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Absolute Neutrophil Count (ANC) - Weekly then monthly",
       "Weight",
       "ECG",
-      "LFTs",
-    ],
+      "LFTs"
+    ]
   },
   {
-    name: "LEPONEX 25mg Tab.",
-    active: "Clozapine",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: false,
-    package: "50 TAB",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "LEPONEX 25MG 50 TAB.",
+    "active": "Clozapine",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": false,
+    "package": "50 TAB",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Sedation",
       "sialorrhea (excess saliva)",
       "weight gain",
       "tachycardia",
       "constipation",
-      "agranulocytosis",
+      "agranulocytosis"
     ],
-    interactions: [
+    "interactions": [
       "Bone marrow suppressants",
       "CNS depressants",
-      "CYP1A2/2D6 inhibitors/inducers",
+      "CYP1A2/2D6 inhibitors/inducers"
     ],
-    monitor: [
+    "monitor": [
       "Fever",
       "sore throat",
       "lethargy (signs of agranulocytosis)",
@@ -2047,36 +2149,36 @@ const medicationData = [
       "sialorrhea",
       "seizures",
       "constipation",
-      "metabolic changes",
+      "metabolic changes"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Absolute Neutrophil Count (ANC) - Weekly then monthly",
       "Weight",
       "ECG",
-      "LFTs",
-    ],
+      "LFTs"
+    ]
   },
   {
-    name: "LEPONEX 100mg Tab.",
-    active: "Clozapine",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: false,
-    package: "50 TAB",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "LEPONEX 100MG 50 TAB.",
+    "active": "Clozapine",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": false,
+    "package": "50 TAB",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Sedation",
       "sialorrhea (excess saliva)",
       "weight gain",
       "tachycardia",
       "constipation",
-      "agranulocytosis",
+      "agranulocytosis"
     ],
-    interactions: [
+    "interactions": [
       "Bone marrow suppressants",
       "CNS depressants",
-      "CYP1A2/2D6 inhibitors/inducers",
+      "CYP1A2/2D6 inhibitors/inducers"
     ],
-    monitor: [
+    "monitor": [
       "Fever",
       "sore throat",
       "lethargy (signs of agranulocytosis)",
@@ -2084,418 +2186,441 @@ const medicationData = [
       "sialorrhea",
       "seizures",
       "constipation",
-      "metabolic changes",
+      "metabolic changes"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Absolute Neutrophil Count (ANC) - Weekly then monthly",
       "Weight",
       "ECG",
-      "LFTs",
-    ],
+      "LFTs"
+    ]
   },
   {
-    name: "VENLATROPE 50mg Tab.",
-    active: "Desvenlafaxine",
-    category: "SNRI (Antidepressant)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "11 hours",
-    sideEffects: [
+    "name": "VENLATROPE 50mg Tab.",
+    "active": "Desvenlafaxine",
+    "category": "SNRI (Antidepressant)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "11 hours",
+    "sideEffects": [
       "Nausea",
       "headache",
       "dry mouth",
       "insomnia",
       "hyperhidrosis (sweating)",
-      "constipation",
+      "constipation"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs (risk of serotonin syndrome)",
-      "NSAIDs/Aspirin (bleeding risk)",
+      "NSAIDs/Aspirin (bleeding risk)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "serotonin syndrome",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["Blood pressure (baseline and periodic)"],
+    "importantInvestigations": [
+      "Blood pressure (baseline and periodic)"
+    ]
   },
   {
-    name: "PRISTIQ 50MG Tab",
-    active: "Desvenlafaxine",
-    category: "SNRI (Antidepressant)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "11 hours",
-    sideEffects: [
+    "name": "PRISTIQ 50MG Tab",
+    "active": "Desvenlafaxine",
+    "category": "SNRI (Antidepressant)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "11 hours",
+    "sideEffects": [
       "Nausea",
       "headache",
       "dry mouth",
       "insomnia",
       "hyperhidrosis (sweating)",
-      "constipation",
+      "constipation"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs (risk of serotonin syndrome)",
-      "NSAIDs/Aspirin (bleeding risk)",
+      "NSAIDs/Aspirin (bleeding risk)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "serotonin syndrome",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["Blood pressure (baseline and periodic)"],
+    "importantInvestigations": [
+      "Blood pressure (baseline and periodic)"
+    ]
   },
   {
-    name: "PRISMAVEN 50MG Tab",
-    active: "Desvenlafaxine",
-    category: "SNRI (Antidepressant)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "11 hours",
-    sideEffects: [
+    "name": "PRISMAVEN 50MG Tab",
+    "active": "Desvenlafaxine",
+    "category": "SNRI (Antidepressant)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "11 hours",
+    "sideEffects": [
       "Nausea",
       "headache",
       "dry mouth",
       "insomnia",
       "hyperhidrosis (sweating)",
-      "constipation",
+      "constipation"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs (risk of serotonin syndrome)",
-      "NSAIDs/Aspirin (bleeding risk)",
+      "NSAIDs/Aspirin (bleeding risk)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "serotonin syndrome",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["Blood pressure (baseline and periodic)"],
+    "importantInvestigations": [
+      "Blood pressure (baseline and periodic)"
+    ]
   },
   {
-    name: "PRISMAVEN 100MG Tab",
-    active: "Desvenlafaxine",
-    category: "SNRI (Antidepressant)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "11 hours",
-    sideEffects: [
+    "name": "PRISMAVEN 100MG Tab",
+    "active": "Desvenlafaxine",
+    "category": "SNRI (Antidepressant)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "11 hours",
+    "sideEffects": [
       "Nausea",
       "headache",
       "dry mouth",
       "insomnia",
       "hyperhidrosis (sweating)",
-      "constipation",
+      "constipation"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs (risk of serotonin syndrome)",
-      "NSAIDs/Aspirin (bleeding risk)",
+      "NSAIDs/Aspirin (bleeding risk)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "serotonin syndrome",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["Blood pressure (baseline and periodic)"],
+    "importantInvestigations": [
+      "Blood pressure (baseline and periodic)"
+    ]
   },
   {
-    name: "DIVAKOTE 500mg ER Tab.",
-    active: "Divalproex",
-    category: "Anticonvulsant (Mood Stabilizer)",
-    available: true,
-    package: "20 tab",
-    halfLife: "9-16 hours",
-    sideEffects: [
+    "name": "DIVAKOTE 500mg ER Tab.",
+    "active": "Divalproex",
+    "category": "Anticonvulsant (Mood Stabilizer)",
+    "available": true,
+    "package": "20 tab",
+    "halfLife": "9-16 hours",
+    "sideEffects": [
       "Nausea",
       "sedation",
       "tremor",
       "weight gain",
       "hair loss",
       "thrombocytopenia",
-      "liver toxicity",
+      "liver toxicity"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "Lamotrigine",
       "Aspirin/Warfarin",
-      "CYP2C9/UGT inhibitors",
+      "CYP2C9/UGT inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "tremor",
       "weight gain",
       "hair loss",
       "pancreatitis symptoms (abdominal pain)",
-      "hepatotoxicity signs",
+      "hepatotoxicity signs"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "LFTs",
       "CBC (platelets)",
-      "Valproic Acid level (trough)",
-    ],
+      "Valproic Acid level (trough)"
+    ]
   },
   {
-    name: "ARICEPT 10mg Tab.",
-    active: "Donepezil",
-    category: "Acetylcholinesterase Inhibitor (For Alzheimer's)",
-    available: false,
-    package: "14 tab",
-    halfLife: "70 hours",
-    sideEffects: [
+    "name": "ARICEPT 10mg Tab.",
+    "active": "Donepezil",
+    "category": "Acetylcholinesterase Inhibitor (For Alzheimer's)",
+    "available": false,
+    "package": "14 tab",
+    "halfLife": "70 hours",
+    "sideEffects": [
       "Nausea",
       "diarrhea",
       "insomnia",
       "vomiting",
       "muscle cramps",
-      "fatigue",
+      "fatigue"
     ],
-    interactions: [
+    "interactions": [
       "Anticholinergics",
       "Cholinergic agents",
-      "CYP2D6/3A4 inhibitors (e.g., Ketoconazole)",
+      "CYP2D6/3A4 inhibitors (e.g., Ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "GI tolerability (nausea, vomiting)",
       "bradycardia",
       "syncope",
       "sleep disturbances",
-      "muscle cramps",
+      "muscle cramps"
     ],
-    importantInvestigations: [
-      "None routine; monitor for weight loss, bradycardia",
-    ],
+    "importantInvestigations": [
+      "None routine; monitor for weight loss, bradycardia"
+    ]
   },
   {
-    name: "ARICEPT 5mg Tab.",
-    active: "Donepezil",
-    category: "Acetylcholinesterase Inhibitor (For Alzheimer's)",
-    available: true,
-    package: "14 tab",
-    halfLife: "70 hours",
-    sideEffects: [
+    "name": "ARICEPT 5mg Tab.",
+    "active": "Donepezil",
+    "category": "Acetylcholinesterase Inhibitor (For Alzheimer's)",
+    "available": true,
+    "package": "14 tab",
+    "halfLife": "70 hours",
+    "sideEffects": [
       "Nausea",
       "diarrhea",
       "insomnia",
       "vomiting",
       "muscle cramps",
-      "fatigue",
+      "fatigue"
     ],
-    interactions: [
+    "interactions": [
       "Anticholinergics",
       "Cholinergic agents",
-      "CYP2D6/3A4 inhibitors (e.g., Ketoconazole)",
+      "CYP2D6/3A4 inhibitors (e.g., Ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "GI tolerability (nausea, vomiting)",
       "bradycardia",
       "syncope",
       "sleep disturbances",
-      "muscle cramps",
+      "muscle cramps"
     ],
-    importantInvestigations: [
-      "None routine; monitor for weight loss, bradycardia",
-    ],
+    "importantInvestigations": [
+      "None routine; monitor for weight loss, bradycardia"
+    ]
   },
   {
-    name: "CYMBATEX 30mg Cap.",
-    active: "Duloxetine",
-    category: "SNRI (Antidepressant)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "CYMBATEX 30 MG 30 CAPS.",
+    "active": "Duloxetine",
+    "category": "SNRI (Antidepressant)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Nausea",
       "dry mouth",
       "fatigue",
       "insomnia",
       "constipation",
       "dizziness",
-      "increased sweating",
+      "increased sweating"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
       "NSAIDs/Aspirin (bleeding risk)",
-      "CYP1A2 inhibitors (e.g., Fluvoxamine)",
+      "CYP1A2 inhibitors (e.g., Fluvoxamine)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "serotonin syndrome",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["Blood pressure (baseline and periodic)", "LFTs"],
+    "importantInvestigations": [
+      "Blood pressure (baseline and periodic)",
+      "LFTs"
+    ]
   },
   {
-    name: "CYMBATEX 60mg Cap.",
-    active: "Duloxetine",
-    category: "SNRI (Antidepressant)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "CYMBATEX 60 MG 30 CAPS.",
+    "active": "Duloxetine",
+    "category": "SNRI (Antidepressant)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Nausea",
       "dry mouth",
       "fatigue",
       "insomnia",
       "constipation",
       "dizziness",
-      "increased sweating",
+      "increased sweating"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
       "NSAIDs/Aspirin (bleeding risk)",
-      "CYP1A2 inhibitors (e.g., Fluvoxamine)",
+      "CYP1A2 inhibitors (e.g., Fluvoxamine)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "serotonin syndrome",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["Blood pressure (baseline and periodic)", "LFTs"],
+    "importantInvestigations": [
+      "Blood pressure (baseline and periodic)",
+      "LFTs"
+    ]
   },
   {
-    name: "CYMBALTA 30mg Cap.",
-    active: "Duloxetine",
-    category: "SNRI (Antidepressant)",
-    available: false,
-    package: "28 CAP",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "CYMBALTA 30 MG 28 CAPS.",
+    "active": "Duloxetine",
+    "category": "SNRI (Antidepressant)",
+    "available": false,
+    "package": "28 CAP",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Nausea",
       "dry mouth",
       "fatigue",
       "insomnia",
       "constipation",
       "dizziness",
-      "increased sweating",
+      "increased sweating"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
       "NSAIDs/Aspirin (bleeding risk)",
-      "CYP1A2 inhibitors (e.g., Fluvoxamine)",
+      "CYP1A2 inhibitors (e.g., Fluvoxamine)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "serotonin syndrome",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["Blood pressure (baseline and periodic)", "LFTs"],
+    "importantInvestigations": [
+      "Blood pressure (baseline and periodic)",
+      "LFTs"
+    ]
   },
   {
-    name: "CYMBALTA 60mg Cap.",
-    active: "Duloxetine",
-    category: "SNRI (Antidepressant)",
-    available: false,
-    package: "28 CAP",
-    halfLife: "12 hours",
-    sideEffects: [
+    "name": "CYMBALTA 60 MG 28 CAPS.",
+    "active": "Duloxetine",
+    "category": "SNRI (Antidepressant)",
+    "available": false,
+    "package": "28 CAP",
+    "halfLife": "12 hours",
+    "sideEffects": [
       "Nausea",
       "dry mouth",
       "fatigue",
       "insomnia",
       "constipation",
       "dizziness",
-      "increased sweating",
+      "increased sweating"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
       "NSAIDs/Aspirin (bleeding risk)",
-      "CYP1A2 inhibitors (e.g., Fluvoxamine)",
+      "CYP1A2 inhibitors (e.g., Fluvoxamine)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "serotonin syndrome",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: ["Blood pressure (baseline and periodic)", "LFTs"],
+    "importantInvestigations": [
+      "Blood pressure (baseline and periodic)",
+      "LFTs"
+    ]
   },
   {
-    name: "CIPRA-PRO 10mg Tab.",
-    active: "Escitalopram",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "27-32 hours",
-    sideEffects: [
+    "name": "CIPRA-PRO 10mg Tab.",
+    "active": "Escitalopram",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "27-32 hours",
+    "sideEffects": [
       "Nausea",
       "insomnia",
       "somnolence",
       "increased sweating",
       "fatigue",
-      "ejaculation disorder",
+      "ejaculation disorder"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "drugs that prolong QTc (e.g., Pimozide)",
-      "Serotonergic drugs",
+      "Serotonergic drugs"
     ],
-    monitor: [
+    "monitor": [
       "Mood changes",
       "suicidal ideation",
       "QT prolongation (palpitations, dizziness)",
-      "serotonin syndrome",
+      "serotonin syndrome"
     ],
-    importantInvestigations: ["None routine for standard doses"],
+    "importantInvestigations": [
+      "None routine for standard doses"
+    ]
   },
   {
-    name: "CIPRALEX 10mg Tab.",
-    active: "Escitalopram",
-    category: "SSRI (Antidepressant)",
-    available: false,
-    package: "28 TAB",
-    halfLife: "27-32 hours",
-    sideEffects: [
+    "name": "CIPRALEX 10 MG 28 F.C.TABS.",
+    "active": "Escitalopram",
+    "category": "SSRI (Antidepressant)",
+    "available": false,
+    "package": "28 TAB",
+    "halfLife": "27-32 hours",
+    "sideEffects": [
       "Nausea",
       "insomnia",
       "somnolence",
       "increased sweating",
       "fatigue",
-      "ejaculation disorder",
+      "ejaculation disorder"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "drugs that prolong QTc (e.g., Pimozide)",
-      "Serotonergic drugs",
+      "Serotonergic drugs"
     ],
-    monitor: [
+    "monitor": [
       "Mood changes",
       "suicidal ideation",
       "QT prolongation (palpitations, dizziness)",
-      "serotonin syndrome",
+      "serotonin syndrome"
     ],
-    importantInvestigations: ["None routine for standard doses"],
+    "importantInvestigations": [
+      "None routine for standard doses"
+    ]
   },
   {
-    name: "ANEXATE 0.5mg/5ml Amp.",
-    active: "Flumazenil",
-    category: "Benzodiazepine Antagonist (Antidote)",
-    available: true,
-    package: "5 amp",
-    halfLife:
-      "Terminal half-life is 40 to 80 minutes (Initial distribution half-life: 4 to 11 minutes)",
-    sideEffects: [
+    "name": "ANEXATE 0.5mg/5ml Amp.",
+    "active": "Flumazenil",
+    "category": "Benzodiazepine Antagonist (Antidote)",
+    "available": true,
+    "package": "5 amp",
+    "halfLife": "Terminal half-life is 40 to 80 minutes (Initial distribution half-life: 4 to 11 minutes)",
+    "sideEffects": [
       "Nausea",
       "vomiting",
       "dizziness",
@@ -2503,3586 +2628,3680 @@ const medicationData = [
       "headache",
       "agitation/anxiety",
       "pain at injection site",
-      "seizures (especially in physically dependent patients or mixed overdose)",
+      "seizures (especially in physically dependent patients or mixed overdose)"
     ],
-    interactions: [
+    "interactions": [
       "Benzodiazepines (reverses effect)",
       "Cyclic Antidepressants (Increased risk of seizures and arrhythmias, use is generally contraindicated in suspected overdose)",
-      "Other drugs that can cause seizures or arrhythmias (e.g., chloral hydrate, carbamazepine)",
+      "Other drugs that can cause seizures or arrhythmias (e.g., chloral hydrate, carbamazepine)"
     ],
-    monitor: [
+    "monitor": [
       "Resedation and recurrence of respiratory depression (due to Flumazenil's shorter half-life compared to many benzodiazepines)",
       "Level of consciousness/sedation (e.g., Glasgow Coma Scale)",
       "Vital signs (especially respiratory rate, blood pressure, and heart rate)",
-      "Signs of precipitated benzodiazepine withdrawal/seizures",
+      "Signs of precipitated benzodiazepine withdrawal/seizures"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Close monitoring until risk of resedation has passed (typically 1-2 hours, or longer for large benzodiazepine doses)",
-      "ECG (to rule out QRS prolongation from co-ingested tricyclic antidepressants before use in overdose)",
-    ],
+      "ECG (to rule out QRS prolongation from co-ingested tricyclic antidepressants before use in overdose)"
+    ]
   },
   {
-    name: "PHILOZAC 20mg Cap.",
-    active: "Fluoxetine",
-    category: "SSRI (Antidepressant)",
-    available: false,
-    package: "30 CAP",
-    halfLife: "1-3 days",
-    sideEffects: [
+    "name": "PHILOZAC 20mg Cap.",
+    "active": "Fluoxetine",
+    "category": "SSRI (Antidepressant)",
+    "available": false,
+    "package": "30 CAP",
+    "halfLife": "1-3 days",
+    "sideEffects": [
       "Nausea",
       "headache",
       "insomnia",
       "anxiety",
       "nervousness",
       "sexual dysfunction",
-      "fatigue",
+      "fatigue"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
       "CYP2D6 substrates (e.g., Tamoxifen, Codeine)",
-      "Triptans",
+      "Triptans"
     ],
-    monitor: [
+    "monitor": [
       "Mood changes",
       "suicidal ideation",
       "activation (insomnia, agitation)",
       "serotonin syndrome",
-      "weight changes",
+      "weight changes"
     ],
-    importantInvestigations: ["None routine for standard doses"],
+    "importantInvestigations": [
+      "None routine for standard doses"
+    ]
   },
   {
-    name: "PROZAC 20mg Cap.",
-    active: "Fluoxetine",
-    category: "SSRI (Antidepressant)",
-    available: false,
-    package: "14 cap",
-    halfLife: "1-3 days",
-    sideEffects: [
+    "name": "PROZAC 20MG 14 CAPS.",
+    "active": "Fluoxetine",
+    "category": "SSRI (Antidepressant)",
+    "available": false,
+    "package": "14 cap",
+    "halfLife": "1-3 days",
+    "sideEffects": [
       "Nausea",
       "headache",
       "insomnia",
       "anxiety",
       "nervousness",
       "sexual dysfunction",
-      "fatigue",
+      "fatigue"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
       "CYP2D6 substrates (e.g., Tamoxifen, Codeine)",
-      "Triptans",
+      "Triptans"
     ],
-    monitor: [
+    "monitor": [
       "Mood changes",
       "suicidal ideation",
       "activation (insomnia, agitation)",
       "serotonin syndrome",
-      "weight changes",
+      "weight changes"
     ],
-    importantInvestigations: ["None routine for standard doses"],
+    "importantInvestigations": [
+      "None routine for standard doses"
+    ]
   },
   {
-    name: "OCTOZAC 20mg Cap.",
-    active: "Fluoxetine",
-    category: "SSRI (Antidepressant)",
-    available: false,
-    package: "14 cap",
-    halfLife: "1-3 days",
-    sideEffects: [
+    "name": "OCTOZAC 20mg Cap.",
+    "active": "Fluoxetine",
+    "category": "SSRI (Antidepressant)",
+    "available": false,
+    "package": "14 cap",
+    "halfLife": "1-3 days",
+    "sideEffects": [
       "Nausea",
       "headache",
       "insomnia",
       "anxiety",
       "nervousness",
       "sexual dysfunction",
-      "fatigue",
+      "fatigue"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
       "CYP2D6 substrates (e.g., Tamoxifen, Codeine)",
-      "Triptans",
+      "Triptans"
     ],
-    monitor: [
+    "monitor": [
       "Mood changes",
       "suicidal ideation",
       "activation (insomnia, agitation)",
       "serotonin syndrome",
-      "weight changes",
+      "weight changes"
     ],
-    importantInvestigations: ["None routine for standard doses"],
+    "importantInvestigations": [
+      "None routine for standard doses"
+    ]
   },
   {
-    name: "DEPREBAN 20mg Cap.",
-    active: "Fluoxetine",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "10 cap",
-    halfLife: "1-3 days",
-    sideEffects: [
+    "name": "DEPREBAN 20MG 10 CAPS.",
+    "active": "Fluoxetine",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "10 cap",
+    "halfLife": "1-3 days",
+    "sideEffects": [
       "Nausea",
       "headache",
       "insomnia",
       "anxiety",
       "nervousness",
       "sexual dysfunction",
-      "fatigue",
+      "fatigue"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
       "CYP2D6 substrates (e.g., Tamoxifen, Codeine)",
-      "Triptans",
+      "Triptans"
     ],
-    monitor: [
+    "monitor": [
       "Mood changes",
       "suicidal ideation",
       "activation (insomnia, agitation)",
       "serotonin syndrome",
-      "weight changes",
+      "weight changes"
     ],
-    importantInvestigations: ["None routine for standard doses"],
+    "importantInvestigations": [
+      "None routine for standard doses"
+    ]
   },
   {
-    name: "FLUANXOL DEPOT 40mg/2ml Amp.",
-    active: "Flupentixol",
-    category: "Typical Antipsychotic (1st Gen, Thioxanthene)",
-    available: false,
-    package: "10 AMP",
-    halfLife: "~19 days",
-    sideEffects: [
+    "name": "FLUANXOL DEPOT 40mg/2ml Amp.",
+    "active": "Flupentixol",
+    "category": "Typical Antipsychotic (1st Gen, Thioxanthene)",
+    "available": false,
+    "package": "10 AMP",
+    "halfLife": "~19 days",
+    "sideEffects": [
       "Extrapyramidal symptoms (EPS)",
       "akathisia",
       "insomnia",
       "sedation",
-      "anticholinergic effects",
+      "anticholinergic effects"
     ],
-    interactions: ["Levodopa", "CNS depressants", "Drugs that prolong QTc"],
-    monitor: [
+    "interactions": [
+      "Levodopa",
+      "CNS depressants",
+      "Drugs that prolong QTc"
+    ],
+    "monitor": [
       "EPS",
       "akathisia",
       "sedation",
       "depression activation",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval)",
-      "Prolactin level (if symptomatic)",
-    ],
+      "Prolactin level (if symptomatic)"
+    ]
   },
   {
-    name: "FAVERIN 100mg Tab.",
-    active: "Fluvoxamine",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "15 hours",
-    sideEffects: [
+    "name": "FAVERIN 100mg Tab.",
+    "active": "Fluvoxamine",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "15 hours",
+    "sideEffects": [
       "Nausea",
       "somnolence",
       "headache",
       "insomnia",
       "dizziness",
       "sexual dysfunction",
-      "asthenia",
+      "asthenia"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
-      "Strong CYP1A2/2C19/3A4 inhibitor (many interactions: Theophylline, Clozapine, Warfarin)",
+      "Strong CYP1A2/2C19/3A4 inhibitor (many interactions: Theophylline, Clozapine, Warfarin)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "GI upset",
       "insomnia",
       "mood changes",
-      "serotonin syndrome",
+      "serotonin syndrome"
     ],
-    importantInvestigations: ["None routine for standard doses"],
+    "importantInvestigations": [
+      "None routine for standard doses"
+    ]
   },
   {
-    name: "FAVERIN 50mg Tab.",
-    active: "Fluvoxamine",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "60 tab",
-    halfLife: "15 hours",
-    sideEffects: [
+    "name": "FAVERIN 50mg Tab.",
+    "active": "Fluvoxamine",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "60 tab",
+    "halfLife": "15 hours",
+    "sideEffects": [
       "Nausea",
       "somnolence",
       "headache",
       "insomnia",
       "dizziness",
       "sexual dysfunction",
-      "asthenia",
+      "asthenia"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs",
       "Serotonergic drugs",
-      "Strong CYP1A2/2C19/3A4 inhibitor (many interactions: Theophylline, Clozapine, Warfarin)",
+      "Strong CYP1A2/2C19/3A4 inhibitor (many interactions: Theophylline, Clozapine, Warfarin)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "GI upset",
       "insomnia",
       "mood changes",
-      "serotonin syndrome",
+      "serotonin syndrome"
     ],
-    importantInvestigations: ["None routine for standard doses"],
+    "importantInvestigations": [
+      "None routine for standard doses"
+    ]
   },
   {
-    name: "HALDOL DECANOAS 50mg Amp.",
-    active: "Haloperidol",
-    category: "Typical Antipsychotic (1st Gen, Butyrophenone)",
-    available: false,
-    package: "1 AMP",
-    halfLife: "3 weeks",
-    sideEffects: [
+    "name": "HALDOL DECANOAS 50mg Amp.",
+    "active": "Haloperidol",
+    "category": "Typical Antipsychotic (1st Gen, Butyrophenone)",
+    "available": false,
+    "package": "1 AMP",
+    "halfLife": "3 weeks",
+    "sideEffects": [
       "Extrapyramidal symptoms (EPS)",
       "sedation",
       "restlessness (akathisia)",
       "hyperprolactinemia",
-      "QTc prolongation",
+      "QTc prolongation"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "Levodopa",
       "Drugs that prolong QTc (e.g., Amiodarone)",
-      "CYP3A4/2D6 inhibitors",
+      "CYP3A4/2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "sedation",
       "QT prolongation (palpitations, syncope)",
-      "neuroleptic malignant syndrome (NMS)",
+      "neuroleptic malignant syndrome (NMS)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval)",
-      "Prolactin level (if symptomatic)",
-    ],
+      "Prolactin level (if symptomatic)"
+    ]
   },
   {
-    name: "HALOPERIDOL RETARD 50mg Amp.",
-    active: "Haloperidol",
-    category: "Typical Antipsychotic (1st Gen, Butyrophenone)",
-    available: true,
-    package: "1 AMP",
-    halfLife: "3 weeks",
-    sideEffects: [
+    "name": "HALOPERIDOL RETARD 50mg Amp.",
+    "active": "Haloperidol",
+    "category": "Typical Antipsychotic (1st Gen, Butyrophenone)",
+    "available": true,
+    "package": "1 AMP",
+    "halfLife": "3 weeks",
+    "sideEffects": [
       "Extrapyramidal symptoms (EPS)",
       "sedation",
       "restlessness (akathisia)",
       "hyperprolactinemia",
-      "QTc prolongation",
+      "QTc prolongation"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "Levodopa",
       "Drugs that prolong QTc (e.g., Amiodarone)",
-      "CYP3A4/2D6 inhibitors",
+      "CYP3A4/2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "sedation",
       "QT prolongation (palpitations, syncope)",
-      "neuroleptic malignant syndrome (NMS)",
+      "neuroleptic malignant syndrome (NMS)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval)",
-      "Prolactin level (if symptomatic)",
-    ],
+      "Prolactin level (if symptomatic)"
+    ]
   },
   {
-    name: "HALOPERIDOL 5mg/ml Amp.",
-    active: "Haloperidol",
-    category: "Typical Antipsychotic (1st Gen, Butyrophenone)",
-    available: true,
-    package: "5 AMP",
-    halfLife: "18-52 hours",
-    sideEffects: [
+    "name": "HALOPERIDOL 5mg/ml Amp.",
+    "active": "Haloperidol",
+    "category": "Typical Antipsychotic (1st Gen, Butyrophenone)",
+    "available": true,
+    "package": "5 AMP",
+    "halfLife": "18-52 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms (EPS)",
       "sedation",
       "restlessness (akathisia)",
       "hyperprolactinemia",
-      "QTc prolongation",
+      "QTc prolongation"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "Levodopa",
       "Drugs that prolong QTc (e.g., Amiodarone)",
-      "CYP3A4/2D6 inhibitors",
+      "CYP3A4/2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "sedation",
       "QT prolongation (palpitations, syncope)",
-      "neuroleptic malignant syndrome (NMS)",
+      "neuroleptic malignant syndrome (NMS)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval)",
-      "Prolactin level (if symptomatic)",
-    ],
+      "Prolactin level (if symptomatic)"
+    ]
   },
   {
-    name: "HALONACE 1.5mg Tab.",
-    active: "Haloperidol",
-    category: "Typical Antipsychotic (1st Gen, Butyrophenone)",
-    available: false,
-    package: "10 TAB",
-    halfLife: "18-52 hours",
-    sideEffects: [
+    "name": "HALONACE 1.5 MG 10 TABS.",
+    "active": "Haloperidol",
+    "category": "Typical Antipsychotic (1st Gen, Butyrophenone)",
+    "available": false,
+    "package": "10 TAB",
+    "halfLife": "18-52 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms (EPS)",
       "sedation",
       "restlessness (akathisia)",
       "hyperprolactinemia",
-      "QTc prolongation",
+      "QTc prolongation"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "Levodopa",
       "Drugs that prolong QTc (e.g., Amiodarone)",
-      "CYP3A4/2D6 inhibitors",
+      "CYP3A4/2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "sedation",
       "QT prolongation (palpitations, syncope)",
-      "neuroleptic malignant syndrome (NMS)",
+      "neuroleptic malignant syndrome (NMS)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval)",
-      "Prolactin level (if symptomatic)",
-    ],
+      "Prolactin level (if symptomatic)"
+    ]
   },
   {
-    name: "HALONACE 5mg Tab.",
-    active: "Haloperidol",
-    category: "Typical Antipsychotic (1st Gen, Butyrophenone)",
-    available: false,
-    package: "10 TAB",
-    halfLife: "18-52 hours",
-    sideEffects: [
+    "name": "HALONACE 5 MG 10 TABS.",
+    "active": "Haloperidol",
+    "category": "Typical Antipsychotic (1st Gen, Butyrophenone)",
+    "available": false,
+    "package": "10 TAB",
+    "halfLife": "18-52 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms (EPS)",
       "sedation",
       "restlessness (akathisia)",
       "hyperprolactinemia",
-      "QTc prolongation",
+      "QTc prolongation"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "Levodopa",
       "Drugs that prolong QTc (e.g., Amiodarone)",
-      "CYP3A4/2D6 inhibitors",
+      "CYP3A4/2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "sedation",
       "QT prolongation (palpitations, syncope)",
-      "neuroleptic malignant syndrome (NMS)",
+      "neuroleptic malignant syndrome (NMS)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval)",
-      "Prolactin level (if symptomatic)",
-    ],
+      "Prolactin level (if symptomatic)"
+    ]
   },
   {
-    name: "LAMICTAL 100mg Tab.",
-    active: "Lamotrigine",
-    category: "Anticonvulsant (Mood Stabilizer)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "14-18 hours",
-    sideEffects: [
+    "name": "LAMICTAL 100MG 30 TAB.",
+    "active": "Lamotrigine",
+    "category": "Anticonvulsant (Mood Stabilizer)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "14-18 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "diplopia (double vision)",
       "ataxia",
       "nausea",
-      "rash (SJS/TEN risk)",
+      "rash (SJS/TEN risk)"
     ],
-    interactions: [
+    "interactions": [
       "Valproate (increases lamotrigine level)",
       "Carbamazepine/Phenytoin (decrease level)",
-      "Hormonal Contraceptives (may decrease level)",
+      "Hormonal Contraceptives (may decrease level)"
     ],
-    monitor: [
+    "monitor": [
       "Rash (especially early signs of SJS/TEN)",
       "mood changes",
-      "coordination",
+      "coordination"
     ],
-    importantInvestigations: ["None routine; monitor for rash meticulously"],
+    "importantInvestigations": [
+      "None routine; monitor for rash meticulously"
+    ]
   },
   {
-    name: "LAMICTAL 25mg Tab.",
-    active: "Lamotrigine",
-    category: "Anticonvulsant (Mood Stabilizer)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "14-18 hours",
-    sideEffects: [
+    "name": "LAMICTAL 25MG 30 TAB.",
+    "active": "Lamotrigine",
+    "category": "Anticonvulsant (Mood Stabilizer)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "14-18 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "diplopia (double vision)",
       "ataxia",
       "nausea",
-      "rash (SJS/TEN risk)",
+      "rash (SJS/TEN risk)"
     ],
-    interactions: [
+    "interactions": [
       "Valproate (increases lamotrigine level)",
       "Carbamazepine/Phenytoin (decrease level)",
-      "Hormonal Contraceptives (may decrease level)",
+      "Hormonal Contraceptives (may decrease level)"
     ],
-    monitor: [
+    "monitor": [
       "Rash (especially early signs of SJS/TEN)",
       "mood changes",
-      "coordination",
+      "coordination"
     ],
-    importantInvestigations: ["None routine; monitor for rash meticulously"],
+    "importantInvestigations": [
+      "None routine; monitor for rash meticulously"
+    ]
   },
   {
-    name: "LAMICTAL 50mg Tab.",
-    active: "Lamotrigine",
-    category: "Anticonvulsant (Mood Stabilizer)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "14-18 hours",
-    sideEffects: [
+    "name": "LAMICTAL 50MG 30 TAB.",
+    "active": "Lamotrigine",
+    "category": "Anticonvulsant (Mood Stabilizer)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "14-18 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "diplopia (double vision)",
       "ataxia",
       "nausea",
-      "rash (SJS/TEN risk)",
+      "rash (SJS/TEN risk)"
     ],
-    interactions: [
+    "interactions": [
       "Valproate (increases lamotrigine level)",
       "Carbamazepine/Phenytoin (decrease level)",
-      "Hormonal Contraceptives (may decrease level)",
+      "Hormonal Contraceptives (may decrease level)"
     ],
-    monitor: [
+    "monitor": [
       "Rash (especially early signs of SJS/TEN)",
       "mood changes",
-      "coordination",
+      "coordination"
     ],
-    importantInvestigations: ["None routine; monitor for rash meticulously"],
+    "importantInvestigations": [
+      "None routine; monitor for rash meticulously"
+    ]
   },
   {
-    name: "LAMOTRINE 100mg Tab.",
-    active: "Lamotrigine",
-    category: "Anticonvulsant (Mood Stabilizer)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "14-18 hours",
-    sideEffects: [
+    "name": "LAMOTRINE 100MG 30 TAB.",
+    "active": "Lamotrigine",
+    "category": "Anticonvulsant (Mood Stabilizer)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "14-18 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "diplopia (double vision)",
       "ataxia",
       "nausea",
-      "rash (SJS/TEN risk)",
+      "rash (SJS/TEN risk)"
     ],
-    interactions: [
+    "interactions": [
       "Valproate (increases lamotrigine level)",
       "Carbamazepine/Phenytoin (decrease level)",
-      "Hormonal Contraceptives (may decrease level)",
+      "Hormonal Contraceptives (may decrease level)"
     ],
-    monitor: [
+    "monitor": [
       "Rash (especially early signs of SJS/TEN)",
       "mood changes",
-      "coordination",
+      "coordination"
     ],
-    importantInvestigations: ["None routine; monitor for rash meticulously"],
+    "importantInvestigations": [
+      "None routine; monitor for rash meticulously"
+    ]
   },
   {
-    name: "LAMOTRINE 50mg Tab.",
-    active: "Lamotrigine",
-    category: "Anticonvulsant (Mood Stabilizer)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "14-18 hours",
-    sideEffects: [
+    "name": "LAMOTRINE 50MG 30 TAB.",
+    "active": "Lamotrigine",
+    "category": "Anticonvulsant (Mood Stabilizer)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "14-18 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "diplopia (double vision)",
       "ataxia",
       "nausea",
-      "rash (SJS/TEN risk)",
+      "rash (SJS/TEN risk)"
     ],
-    interactions: [
+    "interactions": [
       "Valproate (increases lamotrigine level)",
       "Carbamazepine/Phenytoin (decrease level)",
-      "Hormonal Contraceptives (may decrease level)",
+      "Hormonal Contraceptives (may decrease level)"
     ],
-    monitor: [
+    "monitor": [
       "Rash (especially early signs of SJS/TEN)",
       "mood changes",
-      "coordination",
+      "coordination"
     ],
-    importantInvestigations: ["None routine; monitor for rash meticulously"],
+    "importantInvestigations": [
+      "None routine; monitor for rash meticulously"
+    ]
   },
   {
-    name: "LAMOTRINE 25mg Tab.",
-    active: "Lamotrigine",
-    category: "Anticonvulsant (Mood Stabilizer)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "14-18 hours",
-    sideEffects: [
+    "name": "LAMOTRINE 25MG 30 TAB.",
+    "active": "Lamotrigine",
+    "category": "Anticonvulsant (Mood Stabilizer)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "14-18 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "diplopia (double vision)",
       "ataxia",
       "nausea",
-      "rash (SJS/TEN risk)",
+      "rash (SJS/TEN risk)"
     ],
-    interactions: [
+    "interactions": [
       "Valproate (increases lamotrigine level)",
       "Carbamazepine/Phenytoin (decrease level)",
-      "Hormonal Contraceptives (may decrease level)",
+      "Hormonal Contraceptives (may decrease level)"
     ],
-    monitor: [
+    "monitor": [
       "Rash (especially early signs of SJS/TEN)",
       "mood changes",
-      "coordination",
+      "coordination"
     ],
-    importantInvestigations: ["None routine; monitor for rash meticulously"],
+    "importantInvestigations": [
+      "None routine; monitor for rash meticulously"
+    ]
   },
   {
-    name: "CONTROLEPSY 100mg Tab.",
-    active: "Lamotrigine",
-    category: "Anticonvulsant (Mood Stabilizer)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "14-18 hours",
-    sideEffects: [
+    "name": "CONTROLEPSY 100MG 30 TAB.",
+    "active": "Lamotrigine",
+    "category": "Anticonvulsant (Mood Stabilizer)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "14-18 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "diplopia (double vision)",
       "ataxia",
       "nausea",
-      "rash (SJS/TEN risk)",
+      "rash (SJS/TEN risk)"
     ],
-    interactions: [
+    "interactions": [
       "Valproate (increases lamotrigine level)",
       "Carbamazepine/Phenytoin (decrease level)",
-      "Hormonal Contraceptives (may decrease level)",
+      "Hormonal Contraceptives (may decrease level)"
     ],
-    monitor: [
+    "monitor": [
       "Rash (especially early signs of SJS/TEN)",
       "mood changes",
-      "coordination",
+      "coordination"
     ],
-    importantInvestigations: ["None routine; monitor for rash meticulously"],
+    "importantInvestigations": [
+      "None routine; monitor for rash meticulously"
+    ]
   },
   {
-    name: "CONTROLEPSY 25mg Tab.",
-    active: "Lamotrigine",
-    category: "Anticonvulsant (Mood Stabilizer)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "14-18 hours",
-    sideEffects: [
+    "name": "CONTROLEPSY 25MG 30 TAB.",
+    "active": "Lamotrigine",
+    "category": "Anticonvulsant (Mood Stabilizer)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "14-18 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "diplopia (double vision)",
       "ataxia",
       "nausea",
-      "rash (SJS/TEN risk)",
+      "rash (SJS/TEN risk)"
     ],
-    interactions: [
+    "interactions": [
       "Valproate (increases lamotrigine level)",
       "Carbamazepine/Phenytoin (decrease level)",
-      "Hormonal Contraceptives (may decrease level)",
+      "Hormonal Contraceptives (may decrease level)"
     ],
-    monitor: [
+    "monitor": [
       "Rash (especially early signs of SJS/TEN)",
       "mood changes",
-      "coordination",
+      "coordination"
     ],
-    importantInvestigations: ["None routine; monitor for rash meticulously"],
+    "importantInvestigations": [
+      "None routine; monitor for rash meticulously"
+    ]
   },
   {
-    name: "PRIANIL 400mg Tab.",
-    active: "Lithium",
-    category: "Mood Stabilizer",
-    available: true,
-    package: "30 TAB",
-    halfLife: "24-36 hours",
-    sideEffects: [
+    "name": "PRIANIL 400mg Tab.",
+    "active": "Lithium",
+    "category": "Mood Stabilizer",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "24-36 hours",
+    "sideEffects": [
       "Nausea",
       "diarrhea",
       "tremor",
       "polyuria",
       "polydipsia",
       "weight gain",
-      "hypothyroidism",
+      "hypothyroidism"
     ],
-    interactions: [
+    "interactions": [
       "NSAIDs",
       "ACEi/ARBs",
       "Diuretics (can increase levels and toxicity)",
       "Theophylline",
-      "Caffeine (can decrease levels)",
+      "Caffeine (can decrease levels)"
     ],
-    monitor: [
+    "monitor": [
       "Thirst",
       "polyuria",
       "tremor",
       "weight gain",
       "cognitive dulling",
       "diarrhea",
-      "vomiting",
+      "vomiting"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Lithium level",
       "Renal function (Cr)",
       "Thyroid Function Tests (TSH)",
       "Electrolytes",
-      "ECG (if indicated)",
-    ],
+      "ECG (if indicated)"
+    ]
   },
   {
-    name: "LITHIOMOD 400MG Tab",
-    active: "Lithium",
-    category: "Mood Stabilizer",
-    available: false,
-    package: "30 TAB",
-    halfLife: "24-36 hours",
-    sideEffects: [
+    "name": "LITHIOMOD 400MG Tab",
+    "active": "Lithium",
+    "category": "Mood Stabilizer",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "24-36 hours",
+    "sideEffects": [
       "Nausea",
       "diarrhea",
       "tremor",
       "polyuria",
       "polydipsia",
       "weight gain",
-      "hypothyroidism",
+      "hypothyroidism"
     ],
-    interactions: [
+    "interactions": [
       "NSAIDs",
       "ACEi/ARBs",
       "Diuretics (can increase levels and toxicity)",
       "Theophylline",
-      "Caffeine (can decrease levels)",
+      "Caffeine (can decrease levels)"
     ],
-    monitor: [
+    "monitor": [
       "Thirst",
       "polyuria",
       "tremor",
       "weight gain",
       "cognitive dulling",
       "diarrhea",
-      "vomiting",
+      "vomiting"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Lithium level",
       "Renal function (Cr)",
       "Thyroid Function Tests (TSH)",
       "Electrolytes",
-      "ECG (if indicated)",
-    ],
+      "ECG (if indicated)"
+    ]
   },
   {
-    name: "ELBALURAN 20mg Tab.",
-    active: "Lurasidone",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "18 hours",
-    sideEffects: [
+    "name": "ELBALURAN 20 MG 30 F.C. TABS.",
+    "active": "Lurasidone",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "18 hours",
+    "sideEffects": [
       "Somnolence (sleepiness)",
       "akathisia",
       "nausea",
       "parkinsonism",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Rifampin)",
-      "Grapefruit juice",
+      "Grapefruit juice"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "weight gain",
       "mood changes",
-      "QT prolongation symptoms",
+      "QT prolongation symptoms"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "ELBALURAN 60mg Tab.",
-    active: "Lurasidone",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "18 hours",
-    sideEffects: [
+    "name": "ELBALURAN 60 MG 30 F.C. TABS.",
+    "active": "Lurasidone",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "18 hours",
+    "sideEffects": [
       "Somnolence (sleepiness)",
       "akathisia",
       "nausea",
       "parkinsonism",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Rifampin)",
-      "Grapefruit juice",
+      "Grapefruit juice"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "weight gain",
       "mood changes",
-      "QT prolongation symptoms",
+      "QT prolongation symptoms"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "TUDASIDONE 40mg Tab.",
-    active: "Lurasidone",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "18 hours",
-    sideEffects: [
+    "name": "TUDASIDONE 40 MG 20 F.C.TABS.",
+    "active": "Lurasidone",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "18 hours",
+    "sideEffects": [
       "Somnolence (sleepiness)",
       "akathisia",
       "nausea",
       "parkinsonism",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Rifampin)",
-      "Grapefruit juice",
+      "Grapefruit juice"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "weight gain",
       "mood changes",
-      "QT prolongation symptoms",
+      "QT prolongation symptoms"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "TUDASIDONE 80mg Tab.",
-    active: "Lurasidone",
-    category: "Atypical Antipsychotic (2nd Gen)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "18 hours",
-    sideEffects: [
+    "name": "TUDASIDONE 80 MG 20 F.C.TABS.",
+    "active": "Lurasidone",
+    "category": "Atypical Antipsychotic (2nd Gen)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "18 hours",
+    "sideEffects": [
       "Somnolence (sleepiness)",
       "akathisia",
       "nausea",
       "parkinsonism",
-      "restlessness",
+      "restlessness"
     ],
-    interactions: [
+    "interactions": [
       "Strong CYP3A4 inhibitors/inducers (e.g., Ketoconazole/Rifampin)",
-      "Grapefruit juice",
+      "Grapefruit juice"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "weight gain",
       "mood changes",
-      "QT prolongation symptoms",
+      "QT prolongation symptoms"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Fasting Blood Glucose",
-      "Lipids (baseline and periodic)",
-    ],
+      "Lipids (baseline and periodic)"
+    ]
   },
   {
-    name: "MELATONIN 5mg Cap.",
-    active: "Melatonin",
-    category: "Hormone (For Sleep)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "20-50 min",
-    sideEffects: ["Headache", "dizziness", "nausea", "drowsiness"],
-    interactions: [
+    "name": "MELATONIN 5mg Cap.",
+    "active": "Melatonin",
+    "category": "Hormone (For Sleep)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "20-50 min",
+    "sideEffects": [
+      "Headache",
+      "dizziness",
+      "nausea",
+      "drowsiness"
+    ],
+    "interactions": [
       "Anticoagulants (e.g., Warfarin)",
       "CNS depressants",
       "Fluvoxamine (increases levels)",
-      "Nifedipine",
+      "Nifedipine"
     ],
-    monitor: [
+    "monitor": [
       "Drowsiness",
       "sleep quality",
       "morning grogginess",
-      "dream changes",
+      "dream changes"
     ],
-    importantInvestigations: ["None routine"],
+    "importantInvestigations": [
+      "None routine"
+    ]
   },
   {
-    name: "EBIXA 10mg Tab.",
-    active: "Memantine",
-    category: "NMDA Receptor Antagonist (For Alzheimer's)",
-    available: false,
-    package: "28 TAB",
-    halfLife: "60-80 hours",
-    sideEffects: [
+    "name": "EBIXA 10MG 28 F.C. TAB.",
+    "active": "Memantine",
+    "category": "NMDA Receptor Antagonist (For Alzheimer's)",
+    "available": false,
+    "package": "28 TAB",
+    "halfLife": "60-80 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "constipation",
       "confusion",
       "hypertension",
-      "vomiting",
+      "vomiting"
     ],
-    interactions: [
+    "interactions": [
       "Urinary alkalinizers (e.g., Carbonic Anhydrase Inhibitors)",
-      "NMDA antagonists (e.g., Amantadine, Dextromethorphan)",
+      "NMDA antagonists (e.g., Amantadine, Dextromethorphan)"
     ],
-    monitor: [
+    "monitor": [
       "Cognitive function",
       "behavioral changes",
       "dizziness",
-      "headache",
+      "headache"
     ],
-    importantInvestigations: [
-      "None routine; caution in severe renal impairment",
-    ],
+    "importantInvestigations": [
+      "None routine; caution in severe renal impairment"
+    ]
   },
   {
-    name: "MEMEXA 10mg Tab.",
-    active: "Memantine",
-    category: "NMDA Receptor Antagonist (For Alzheimer's)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "60-80 hours",
-    sideEffects: [
+    "name": "MEMEXA 10mg Tab.",
+    "active": "Memantine",
+    "category": "NMDA Receptor Antagonist (For Alzheimer's)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "60-80 hours",
+    "sideEffects": [
       "Dizziness",
       "headache",
       "constipation",
       "confusion",
       "hypertension",
-      "vomiting",
+      "vomiting"
     ],
-    interactions: [
+    "interactions": [
       "Urinary alkalinizers (e.g., Carbonic Anhydrase Inhibitors)",
-      "NMDA antagonists (e.g., Amantadine, Dextromethorphan)",
+      "NMDA antagonists (e.g., Amantadine, Dextromethorphan)"
     ],
-    monitor: [
+    "monitor": [
       "Cognitive function",
       "behavioral changes",
       "dizziness",
-      "headache",
+      "headache"
     ],
-    importantInvestigations: [
-      "None routine; caution in severe renal impairment",
-    ],
+    "importantInvestigations": [
+      "None routine; caution in severe renal impairment"
+    ]
   },
   {
-    name: "MIDAZOLAM 15mg Amp.",
-    active: "Midazolam",
-    category: "Benzodiazepine (Sedative-Hypnotic)",
-    available: true,
-    package: "1 AMP",
-    halfLife: "1.5-2.5 hours",
-    sideEffects: [
+    "name": "MIDAZOLAM 15mg Amp.",
+    "active": "Midazolam",
+    "category": "Benzodiazepine (Sedative-Hypnotic)",
+    "available": true,
+    "package": "1 AMP",
+    "halfLife": "1.5-2.5 hours",
+    "sideEffects": [
       "Respiratory depression",
       "sedation",
       "hypotension",
-      "paradoxical reactions (agitation)",
+      "paradoxical reactions (agitation)"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants (alcohol, opioids, other sedatives)",
-      "CYP3A4 inhibitors (e.g., ketoconazole)",
+      "CYP3A4 inhibitors (e.g., ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation level",
       "respiratory depression",
       "airway patency",
-      "recovery time",
+      "recovery time"
     ],
-    importantInvestigations: [
-      "Monitor for respiratory depression, especially with IV use.",
-    ],
+    "importantInvestigations": [
+      "Monitor for respiratory depression, especially with IV use."
+    ]
   },
   {
-    name: "MIDAZOLAM 5mg Amp.",
-    active: "Midazolam",
-    category: "Benzodiazepine (Sedative-Hypnotic)",
-    available: true,
-    package: "1 AMP",
-    halfLife: "1.5-2.5 hours",
-    sideEffects: [
+    "name": "MIDAZOLAM 5mg Amp.",
+    "active": "Midazolam",
+    "category": "Benzodiazepine (Sedative-Hypnotic)",
+    "available": true,
+    "package": "1 AMP",
+    "halfLife": "1.5-2.5 hours",
+    "sideEffects": [
       "Respiratory depression",
       "sedation",
       "hypotension",
-      "paradoxical reactions (agitation)",
+      "paradoxical reactions (agitation)"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants (alcohol, opioids, other sedatives)",
-      "CYP3A4 inhibitors (e.g., ketoconazole)",
+      "CYP3A4 inhibitors (e.g., ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation level",
       "respiratory depression",
       "airway patency",
-      "recovery time",
+      "recovery time"
     ],
-    importantInvestigations: [
-      "Monitor for respiratory depression, especially with IV use.",
-    ],
+    "importantInvestigations": [
+      "Monitor for respiratory depression, especially with IV use."
+    ]
   },
   {
-    name: "DORMICUM AMP",
-    active: "Midazolam",
-    category: "Benzodiazepine (Sedative-Hypnotic)",
-    available: false,
-    package: "1 AMP",
-    halfLife: "1.5-2.5 hours",
-    sideEffects: [
+    "name": "DORMICUM AMP",
+    "active": "Midazolam",
+    "category": "Benzodiazepine (Sedative-Hypnotic)",
+    "available": false,
+    "package": "1 AMP",
+    "halfLife": "1.5-2.5 hours",
+    "sideEffects": [
       "Respiratory depression",
       "sedation",
       "hypotension",
-      "paradoxical reactions (agitation)",
+      "paradoxical reactions (agitation)"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants (alcohol, opioids, other sedatives)",
-      "CYP3A4 inhibitors (e.g., ketoconazole)",
+      "CYP3A4 inhibitors (e.g., ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation level",
       "respiratory depression",
       "airway patency",
-      "recovery time",
+      "recovery time"
     ],
-    importantInvestigations: [
-      "Monitor for respiratory depression, especially with IV use.",
-    ],
+    "importantInvestigations": [
+      "Monitor for respiratory depression, especially with IV use."
+    ]
   },
   {
-    name: "MIRTIMASH 30mg Tab.",
-    active: "Mirtazapine",
-    category: "NaSSA (Atypical Antidepressant)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "20-40 hours",
-    sideEffects: [
+    "name": "MIRTIMASH 30mg Tab.",
+    "active": "Mirtazapine",
+    "category": "NaSSA (Atypical Antidepressant)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "20-40 hours",
+    "sideEffects": [
       "Sedation",
       "weight gain",
       "increased appetite",
       "dry mouth",
-      "dizziness",
+      "dizziness"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants (alcohol, benzodiazepines)",
-      "MAOIs (contraindicated)",
+      "MAOIs (contraindicated)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "weight gain",
       "appetite",
       "mood changes",
-      "suicidal ideation",
+      "suicidal ideation"
     ],
-    importantInvestigations: [
-      "Monitor weight and cholesterol. Sedation is often dose-limiting.",
-    ],
+    "importantInvestigations": [
+      "Monitor weight and cholesterol. Sedation is often dose-limiting."
+    ]
   },
   {
-    name: "REMERON 30mg Tab.",
-    active: "Mirtazapine",
-    category: "NaSSA (Atypical Antidepressant)",
-    available: false,
-    package: "10 TAB",
-    halfLife: "20-40 hours",
-    sideEffects: [
+    "name": "REMERON 30 MG 10 TAB.",
+    "active": "Mirtazapine",
+    "category": "NaSSA (Atypical Antidepressant)",
+    "available": false,
+    "package": "10 TAB",
+    "halfLife": "20-40 hours",
+    "sideEffects": [
       "Sedation",
       "weight gain",
       "increased appetite",
       "dry mouth",
-      "dizziness",
+      "dizziness"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants (alcohol, benzodiazepines)",
-      "MAOIs (contraindicated)",
+      "MAOIs (contraindicated)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "weight gain",
       "appetite",
       "mood changes",
-      "suicidal ideation",
+      "suicidal ideation"
     ],
-    importantInvestigations: [
-      "Monitor weight and cholesterol. Sedation is often dose-limiting.",
-    ],
+    "importantInvestigations": [
+      "Monitor weight and cholesterol. Sedation is often dose-limiting."
+    ]
   },
   {
-    name: "BRAVAMAX 200mg Tab.",
-    active: "Modafinil",
-    category: "Wakefulness-Promoting Agent",
-    available: true,
-    package: "10 TAB",
-    halfLife: "12-15 hours",
-    sideEffects: ["Headache", "nausea", "nervousness", "insomnia", "anxiety"],
-    interactions: [
+    "name": "BRAVAMAX 200 MG 10 TABS.",
+    "active": "Modafinil",
+    "category": "Wakefulness-Promoting Agent",
+    "available": true,
+    "package": "10 TAB",
+    "halfLife": "12-15 hours",
+    "sideEffects": [
+      "Headache",
+      "nausea",
+      "nervousness",
+      "insomnia",
+      "anxiety"
+    ],
+    "interactions": [
       "CYP3A4 inducers/inhibitors (e.g., carbamazepine, ketoconazole)",
-      "hormonal contraceptives (reduced efficacy)",
+      "hormonal contraceptives (reduced efficacy)"
     ],
-    monitor: [
+    "monitor": [
       "Sleep patterns",
       "blood pressure",
       "psychiatric symptoms (anxiety, mania)",
-      "rash",
+      "rash"
     ],
-    importantInvestigations: [
-      "Monitor for signs of misuse or abuse. Reduces efficacy of birth control.",
-    ],
+    "importantInvestigations": [
+      "Monitor for signs of misuse or abuse. Reduces efficacy of birth control."
+    ]
   },
   {
-    name: "ANARCOL 50mg Tab.",
-    active: "Naltrexone",
-    category: "Opioid Antagonist",
-    available: true,
-    package: "30 TAB",
-    halfLife: "4 hours",
-    sideEffects: ["Nausea", "headache", "dizziness", "insomnia", "anxiety"],
-    interactions: [
-      "Opioid analgesics (will block effect)",
-      "hepatotoxic drugs",
+    "name": "ANARCOL 50 MG 30 F.C.TABS.",
+    "active": "Naltrexone",
+    "category": "Opioid Antagonist",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "4 hours",
+    "sideEffects": [
+      "Nausea",
+      "headache",
+      "dizziness",
+      "insomnia",
+      "anxiety"
     ],
-    monitor: [
+    "interactions": [
+      "Opioid analgesics (will block effect)",
+      "hepatotoxic drugs"
+    ],
+    "monitor": [
       "Psychosocial functioning",
       "craving reduction",
-      "opioid withdrawal if used in detox",
+      "opioid withdrawal if used in detox"
     ],
-    importantInvestigations: [
-      "Patient must be opioid-free before initiation to avoid precipitated withdrawal.",
-    ],
+    "importantInvestigations": [
+      "Patient must be opioid-free before initiation to avoid precipitated withdrawal."
+    ]
   },
   {
-    name: "MORFBLOCK 50mg Tab",
-    active: "Naltrexone",
-    category: "Opioid Antagonist",
-    available: false,
-    package: "10 TAB",
-    halfLife: "4 hours",
-    sideEffects: ["Nausea", "headache", "dizziness", "insomnia", "anxiety"],
-    interactions: [
-      "Opioid analgesics (will block effect)",
-      "hepatotoxic drugs",
+    "name": "MORFBLOCK 50mg Tab",
+    "active": "Naltrexone",
+    "category": "Opioid Antagonist",
+    "available": false,
+    "package": "10 TAB",
+    "halfLife": "4 hours",
+    "sideEffects": [
+      "Nausea",
+      "headache",
+      "dizziness",
+      "insomnia",
+      "anxiety"
     ],
-    monitor: [
+    "interactions": [
+      "Opioid analgesics (will block effect)",
+      "hepatotoxic drugs"
+    ],
+    "monitor": [
       "Psychosocial functioning",
       "craving reduction",
-      "opioid withdrawal if used in detox",
+      "opioid withdrawal if used in detox"
     ],
-    importantInvestigations: [
-      "Patient must be opioid-free before initiation to avoid precipitated withdrawal.",
-    ],
+    "importantInvestigations": [
+      "Patient must be opioid-free before initiation to avoid precipitated withdrawal."
+    ]
   },
   {
-    name: "OLAPEX 10mg Tab.",
-    active: "Olanzapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21-54 hours",
-    sideEffects: [
+    "name": "OLAPEX 10 MG 30 F.C.TABS.",
+    "active": "Olanzapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21-54 hours",
+    "sideEffects": [
       "Weight gain",
       "sedation",
       "hyperlipidemia",
       "hyperglycemia",
-      "dizziness",
+      "dizziness"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "antihypertensives (risk of hypotension)",
-      "CYP1A2 inhibitors (e.g., fluvoxamine)",
+      "CYP1A2 inhibitors (e.g., fluvoxamine)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "weight gain",
       "EPS",
       "metabolic changes",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, and lipids regularly.",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, and lipids regularly."
+    ]
   },
   {
-    name: "OLAPEX 5mg Tab.",
-    active: "Olanzapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21-54 hours",
-    sideEffects: [
+    "name": "OLAPEX 5 MG 30 F.C.TABS.",
+    "active": "Olanzapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21-54 hours",
+    "sideEffects": [
       "Weight gain",
       "sedation",
       "hyperlipidemia",
       "hyperglycemia",
-      "dizziness",
+      "dizziness"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "antihypertensives (risk of hypotension)",
-      "CYP1A2 inhibitors (e.g., fluvoxamine)",
+      "CYP1A2 inhibitors (e.g., fluvoxamine)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "weight gain",
       "EPS",
       "metabolic changes",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, and lipids regularly.",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, and lipids regularly."
+    ]
   },
   {
-    name: "OLANVEXA 10mg disintegrating Tab.",
-    active: "Olanzapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21-54 hours",
-    sideEffects: [
+    "name": "OLANVEXA 10mg disintegrating Tab.",
+    "active": "Olanzapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21-54 hours",
+    "sideEffects": [
       "Weight gain",
       "sedation",
       "hyperlipidemia",
       "hyperglycemia",
-      "dizziness",
+      "dizziness"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "antihypertensives (risk of hypotension)",
-      "CYP1A2 inhibitors (e.g., fluvoxamine)",
+      "CYP1A2 inhibitors (e.g., fluvoxamine)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "weight gain",
       "EPS",
       "metabolic changes",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, and lipids regularly.",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, and lipids regularly."
+    ]
   },
   {
-    name: "ZYPREXA Tab.",
-    active: "Olanzapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "NA",
-    halfLife: "21-54 hours",
-    sideEffects: [
+    "name": "ZYPREXA Tab.",
+    "active": "Olanzapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "NA",
+    "halfLife": "21-54 hours",
+    "sideEffects": [
       "Weight gain",
       "sedation",
       "hyperlipidemia",
       "hyperglycemia",
-      "dizziness",
+      "dizziness"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "antihypertensives (risk of hypotension)",
-      "CYP1A2 inhibitors (e.g., fluvoxamine)",
+      "CYP1A2 inhibitors (e.g., fluvoxamine)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "weight gain",
       "EPS",
       "metabolic changes",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, and lipids regularly.",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, and lipids regularly."
+    ]
   },
   {
-    name: "TRILEPTAL 300mg Tab.",
-    active: "Oxcarbazepine",
-    category: "Anticonvulsant",
-    available: false,
-    package: "50 TAB",
-    halfLife: "8-10 hours",
-    sideEffects: [
+    "name": "TRILEPTAL 300MG 50 F.C.TAB.",
+    "active": "Oxcarbazepine",
+    "category": "Anticonvulsant",
+    "available": false,
+    "package": "50 TAB",
+    "halfLife": "8-10 hours",
+    "sideEffects": [
       "Dizziness",
       "drowsiness",
       "diplopia",
       "fatigue",
       "hyponatremia",
-      "headache",
+      "headache"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 substrates (e.g., hormonal contraceptives - reduced efficacy)",
-      "other CNS depressants",
+      "other CNS depressants"
     ],
-    monitor: [
+    "monitor": [
       "Dizziness",
       "ataxia",
       "hyponatremia symptoms (headache, confusion)",
-      "rash",
+      "rash"
     ],
-    importantInvestigations: [
-      "Monitor serum sodium levels, especially early in therapy.",
-    ],
+    "importantInvestigations": [
+      "Monitor serum sodium levels, especially early in therapy."
+    ]
   },
   {
-    name: "TRILEPTAL 600mg Tab.",
-    active: "Oxcarbazepine",
-    category: "Anticonvulsant",
-    available: false,
-    package: "50 TAB",
-    halfLife: "8-10 hours",
-    sideEffects: [
+    "name": "TRILEPTAL 600MG 50 F.C. TAB.",
+    "active": "Oxcarbazepine",
+    "category": "Anticonvulsant",
+    "available": false,
+    "package": "50 TAB",
+    "halfLife": "8-10 hours",
+    "sideEffects": [
       "Dizziness",
       "drowsiness",
       "diplopia",
       "fatigue",
       "hyponatremia",
-      "headache",
+      "headache"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 substrates (e.g., hormonal contraceptives - reduced efficacy)",
-      "other CNS depressants",
+      "other CNS depressants"
     ],
-    monitor: [
+    "monitor": [
       "Dizziness",
       "ataxia",
       "hyponatremia symptoms (headache, confusion)",
-      "rash",
+      "rash"
     ],
-    importantInvestigations: [
-      "Monitor serum sodium levels, especially early in therapy.",
-    ],
+    "importantInvestigations": [
+      "Monitor serum sodium levels, especially early in therapy."
+    ]
   },
   {
-    name: "OXALEPTAL 300mg Tab.",
-    active: "Oxcarbazepine",
-    category: "Anticonvulsant",
-    available: true,
-    package: "30 TAB",
-    halfLife: "8-10 hours",
-    sideEffects: [
+    "name": "OXALEPTAL 300 MG 30 F.C.TABS.",
+    "active": "Oxcarbazepine",
+    "category": "Anticonvulsant",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "8-10 hours",
+    "sideEffects": [
       "Dizziness",
       "drowsiness",
       "diplopia",
       "fatigue",
       "hyponatremia",
-      "headache",
+      "headache"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 substrates (e.g., hormonal contraceptives - reduced efficacy)",
-      "other CNS depressants",
+      "other CNS depressants"
     ],
-    monitor: [
+    "monitor": [
       "Dizziness",
       "ataxia",
       "hyponatremia symptoms (headache, confusion)",
-      "rash",
+      "rash"
     ],
-    importantInvestigations: [
-      "Monitor serum sodium levels, especially early in therapy.",
-    ],
+    "importantInvestigations": [
+      "Monitor serum sodium levels, especially early in therapy."
+    ]
   },
   {
-    name: "OXALEPTAL 600mg Tab.",
-    active: "Oxcarbazepine",
-    category: "Anticonvulsant",
-    available: true,
-    package: "30 TAB",
-    halfLife: "8-10 hours",
-    sideEffects: [
+    "name": "OXALEPTAL 600 MG 30 F.C.TABS.",
+    "active": "Oxcarbazepine",
+    "category": "Anticonvulsant",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "8-10 hours",
+    "sideEffects": [
       "Dizziness",
       "drowsiness",
       "diplopia",
       "fatigue",
       "hyponatremia",
-      "headache",
+      "headache"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 substrates (e.g., hormonal contraceptives - reduced efficacy)",
-      "other CNS depressants",
+      "other CNS depressants"
     ],
-    monitor: [
+    "monitor": [
       "Dizziness",
       "ataxia",
       "hyponatremia symptoms (headache, confusion)",
-      "rash",
+      "rash"
     ],
-    importantInvestigations: [
-      "Monitor serum sodium levels, especially early in therapy.",
-    ],
+    "importantInvestigations": [
+      "Monitor serum sodium levels, especially early in therapy."
+    ]
   },
   {
-    name: "INVEGA SUSTENNA 100mg Syring",
-    active: "Paliperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "1 SYRING",
-    halfLife: "25–49 days",
-    sideEffects: [
+    "name": "INVEGA SUSTENNA 100mg Syring",
+    "active": "Paliperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "1 SYRING",
+    "halfLife": "25–49 days",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "tachycardia",
       "weight gain",
       "hyperprolactinemia",
-      "sedation",
+      "sedation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "drugs that prolong QT interval",
-      "levodopa (antagonizes effect)",
+      "levodopa (antagonizes effect)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "mood stabilization",
+      "mood stabilization"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Administer by deep IM gluteal injection.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Administer by deep IM gluteal injection."
+    ]
   },
   {
-    name: "INVEGA SUSTENNA 150mg Syring",
-    active: "Paliperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "1 SYRING",
-    halfLife: "25–49 days",
-    sideEffects: [
+    "name": "INVEGA SUSTENNA 150mg Syring",
+    "active": "Paliperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "1 SYRING",
+    "halfLife": "25–49 days",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "tachycardia",
       "weight gain",
       "hyperprolactinemia",
-      "sedation",
+      "sedation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "drugs that prolong QT interval",
-      "levodopa (antagonizes effect)",
+      "levodopa (antagonizes effect)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "mood stabilization",
+      "mood stabilization"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Administer by deep IM gluteal injection.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Administer by deep IM gluteal injection."
+    ]
   },
   {
-    name: "INVEGA SUSTENNA 75mg Syring",
-    active: "Paliperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "1 SYRING",
-    halfLife: "25–49 days",
-    sideEffects: [
+    "name": "INVEGA SUSTENNA 75mg Syring",
+    "active": "Paliperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "1 SYRING",
+    "halfLife": "25–49 days",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "tachycardia",
       "weight gain",
       "hyperprolactinemia",
-      "sedation",
+      "sedation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "drugs that prolong QT interval",
-      "levodopa (antagonizes effect)",
+      "levodopa (antagonizes effect)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "mood stabilization",
+      "mood stabilization"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Administer by deep IM gluteal injection.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Administer by deep IM gluteal injection."
+    ]
   },
   {
-    name: "TREVICTA 350mg Syring",
-    active: "Paliperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "1 SYRING",
-    halfLife: "~3-6 months",
-    sideEffects: [
+    "name": "TREVICTA 350mg Syring",
+    "active": "Paliperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "1 SYRING",
+    "halfLife": "~3-6 months",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "tachycardia",
       "weight gain",
       "hyperprolactinemia",
-      "sedation",
+      "sedation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "drugs that prolong QT interval",
-      "levodopa (antagonizes effect)",
+      "levodopa (antagonizes effect)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "mood stabilization",
+      "mood stabilization"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. 3-month formulation. Administer by deep IM gluteal injection.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. 3-month formulation. Administer by deep IM gluteal injection."
+    ]
   },
   {
-    name: "TREVICTA 525mg Syring",
-    active: "Paliperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "1 SYRING",
-    halfLife: "~3-6 months",
-    sideEffects: [
+    "name": "TREVICTA 525mg Syring",
+    "active": "Paliperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "1 SYRING",
+    "halfLife": "~3-6 months",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "tachycardia",
       "weight gain",
       "hyperprolactinemia",
-      "sedation",
+      "sedation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "drugs that prolong QT interval",
-      "levodopa (antagonizes effect)",
+      "levodopa (antagonizes effect)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "mood stabilization",
+      "mood stabilization"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. 3-month formulation. Administer by deep IM gluteal injection.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. 3-month formulation. Administer by deep IM gluteal injection."
+    ]
   },
   {
-    name: "INVEGA 3mg Tab.",
-    active: "Paliperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "7 TAB",
-    halfLife: "23 hours",
-    sideEffects: [
+    "name": "INVEGA 3mg Tab.",
+    "active": "Paliperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "7 TAB",
+    "halfLife": "23 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "tachycardia",
       "weight gain",
       "hyperprolactinemia",
-      "sedation",
+      "sedation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "drugs that prolong QT interval",
-      "levodopa (antagonizes effect)",
+      "levodopa (antagonizes effect)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "mood stabilization",
+      "mood stabilization"
     ],
-    importantInvestigations: [
-      "Do not crush or chew tablet (ER formulation). Monitor for EPS.",
-    ],
+    "importantInvestigations": [
+      "Do not crush or chew tablet (ER formulation). Monitor for EPS."
+    ]
   },
   {
-    name: "INVEGA 6mg Tab.",
-    active: "Paliperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "7 TAB",
-    halfLife: "23 hours",
-    sideEffects: [
+    "name": "INVEGA 6mg Tab.",
+    "active": "Paliperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "7 TAB",
+    "halfLife": "23 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "tachycardia",
       "weight gain",
       "hyperprolactinemia",
-      "sedation",
+      "sedation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "drugs that prolong QT interval",
-      "levodopa (antagonizes effect)",
+      "levodopa (antagonizes effect)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "mood stabilization",
+      "mood stabilization"
     ],
-    importantInvestigations: [
-      "Do not crush or chew tablet (ER formulation). Monitor for EPS.",
-    ],
+    "importantInvestigations": [
+      "Do not crush or chew tablet (ER formulation). Monitor for EPS."
+    ]
   },
   {
-    name: "PAROXETINE 12.5mg CR Tab.",
-    active: "Paroxetine",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "PAROXETINE CR 12.5 MG 30 F.C.TABS.",
+    "active": "Paroxetine",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Nausea",
       "somnolence",
       "sweating",
       "sexual dysfunction",
       "asthenia",
-      "insomnia",
+      "insomnia"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
       "NSAIDs/aspirin (increased bleed risk)",
-      "CYP2D6 substrates",
+      "CYP2D6 substrates"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "mood changes",
       "suicidal ideation",
       "sexual dysfunction",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: [
-      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs.",
-    ],
+    "importantInvestigations": [
+      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs."
+    ]
   },
   {
-    name: "PAROXETINE 25mg CR Tab.",
-    active: "Paroxetine",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "PAROXETINE CR 25 MG 30 F.C.TABS.",
+    "active": "Paroxetine",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Nausea",
       "somnolence",
       "sweating",
       "sexual dysfunction",
       "asthenia",
-      "insomnia",
+      "insomnia"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
       "NSAIDs/aspirin (increased bleed risk)",
-      "CYP2D6 substrates",
+      "CYP2D6 substrates"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "mood changes",
       "suicidal ideation",
       "sexual dysfunction",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: [
-      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs.",
-    ],
+    "importantInvestigations": [
+      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs."
+    ]
   },
   {
-    name: "PAROXETINE 37.5mg CR Tab.",
-    active: "Paroxetine",
-    category: "SSRI (Antidepressant)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "PAROXETINE CR 37.5 MG 30 F.C.TABS.",
+    "active": "Paroxetine",
+    "category": "SSRI (Antidepressant)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Nausea",
       "somnolence",
       "sweating",
       "sexual dysfunction",
       "asthenia",
-      "insomnia",
+      "insomnia"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
       "NSAIDs/aspirin (increased bleed risk)",
-      "CYP2D6 substrates",
+      "CYP2D6 substrates"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "mood changes",
       "suicidal ideation",
       "sexual dysfunction",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: [
-      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs.",
-    ],
+    "importantInvestigations": [
+      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs."
+    ]
   },
   {
-    name: "SEROXAT CR 12.5mg Tab.",
-    active: "Paroxetine",
-    category: "SSRI (Antidepressant)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "SEROXAT CR 12.5MG 30 F.C.TABS.",
+    "active": "Paroxetine",
+    "category": "SSRI (Antidepressant)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Nausea",
       "somnolence",
       "sweating",
       "sexual dysfunction",
       "asthenia",
-      "insomnia",
+      "insomnia"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
       "NSAIDs/aspirin (increased bleed risk)",
-      "CYP2D6 substrates",
+      "CYP2D6 substrates"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "mood changes",
       "suicidal ideation",
       "sexual dysfunction",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: [
-      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs.",
-    ],
+    "importantInvestigations": [
+      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs."
+    ]
   },
   {
-    name: "SEROXAT CR 25mg Tab.",
-    active: "Paroxetine",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "SEROXAT CR 25MG 30 F.C.TABS.",
+    "active": "Paroxetine",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Nausea",
       "somnolence",
       "sweating",
       "sexual dysfunction",
       "asthenia",
-      "insomnia",
+      "insomnia"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
       "NSAIDs/aspirin (increased bleed risk)",
-      "CYP2D6 substrates",
+      "CYP2D6 substrates"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "mood changes",
       "suicidal ideation",
       "sexual dysfunction",
-      "withdrawal symptoms",
+      "withdrawal symptoms"
     ],
-    importantInvestigations: [
-      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs.",
-    ],
+    "importantInvestigations": [
+      "Strong CYP2D6 inhibitor. Has more anticholinergic effects than other SSRIs."
+    ]
   },
   {
-    name: "PHENYTIN 100mg/2ml Amp.",
-    active: "Phenytoin",
-    category: "Hydantoin (Anticonvulsant)",
-    available: true,
-    package: "1 AMP",
-    halfLife: "6-24 hours",
-    sideEffects: [
+    "name": "PHENYTIN 100mg/2ml Amp.",
+    "active": "Phenytoin",
+    "category": "Hydantoin (Anticonvulsant)",
+    "available": true,
+    "package": "1 AMP",
+    "halfLife": "6-24 hours",
+    "sideEffects": [
       "Nystagmus",
       "ataxia",
       "slurred speech",
       "diplopia",
       "gingival hyperplasia",
-      "rash",
+      "rash"
     ],
-    interactions: [
+    "interactions": [
       "CYP450 inducers (affects many drugs)",
       "warfarin",
       "oral contraceptives (reduced efficacy)",
-      "CNS depressants",
+      "CNS depressants"
     ],
-    monitor: [
+    "monitor": [
       "Nystagmus",
       "ataxia",
       "gingival hyperplasia",
       "rash",
-      "coarsening of facial features",
+      "coarsening of facial features"
     ],
-    importantInvestigations: [
-      "Therapeutic drug monitoring required. Highly protein-bound.",
-    ],
+    "importantInvestigations": [
+      "Therapeutic drug monitoring required. Highly protein-bound."
+    ]
   },
   {
-    name: "PHENYTIN 250mg/5ml Amp.",
-    active: "Phenytoin",
-    category: "Hydantoin (Anticonvulsant)",
-    available: true,
-    package: "10 AMP",
-    halfLife: "6-24 hours",
-    sideEffects: [
+    "name": "PHENYTIN 250mg/5ml Amp.",
+    "active": "Phenytoin",
+    "category": "Hydantoin (Anticonvulsant)",
+    "available": true,
+    "package": "10 AMP",
+    "halfLife": "6-24 hours",
+    "sideEffects": [
       "Nystagmus",
       "ataxia",
       "slurred speech",
       "diplopia",
       "gingival hyperplasia",
-      "rash",
+      "rash"
     ],
-    interactions: [
+    "interactions": [
       "CYP450 inducers (affects many drugs)",
       "warfarin",
       "oral contraceptives (reduced efficacy)",
-      "CNS depressants",
+      "CNS depressants"
     ],
-    monitor: [
+    "monitor": [
       "Nystagmus",
       "ataxia",
       "gingival hyperplasia",
       "rash",
-      "coarsening of facial features",
+      "coarsening of facial features"
     ],
-    importantInvestigations: [
-      "Therapeutic drug monitoring required. Highly protein-bound.",
-    ],
+    "importantInvestigations": [
+      "Therapeutic drug monitoring required. Highly protein-bound."
+    ]
   },
   {
-    name: "PHENYTIN 100mg Cap.",
-    active: "Phenytoin",
-    category: "Hydantoin (Anticonvulsant)",
-    available: false,
-    package: "50 CAP",
-    halfLife: "6-24 hours",
-    sideEffects: [
+    "name": "PHENYTIN 100MG 50 CAPS.",
+    "active": "Phenytoin",
+    "category": "Hydantoin (Anticonvulsant)",
+    "available": false,
+    "package": "50 CAP",
+    "halfLife": "6-24 hours",
+    "sideEffects": [
       "Nystagmus",
       "ataxia",
       "slurred speech",
       "diplopia",
       "gingival hyperplasia",
-      "rash",
+      "rash"
     ],
-    interactions: [
+    "interactions": [
       "CYP450 inducers (affects many drugs)",
       "warfarin",
       "oral contraceptives (reduced efficacy)",
-      "CNS depressants",
+      "CNS depressants"
     ],
-    monitor: [
+    "monitor": [
       "Nystagmus",
       "ataxia",
       "gingival hyperplasia",
       "rash",
-      "coarsening of facial features",
+      "coarsening of facial features"
     ],
-    importantInvestigations: [
-      "Therapeutic drug monitoring required. Highly protein-bound.",
-    ],
+    "importantInvestigations": [
+      "Therapeutic drug monitoring required. Highly protein-bound."
+    ]
   },
   {
-    name: "PHENYTIN 50mg Cap.",
-    active: "Phenytoin",
-    category: "Hydantoin (Anticonvulsant)",
-    available: false,
-    package: "50 CAP",
-    halfLife: "6-24 hours",
-    sideEffects: [
+    "name": "PHENYTIN 50MG 50 CAPS.",
+    "active": "Phenytoin",
+    "category": "Hydantoin (Anticonvulsant)",
+    "available": false,
+    "package": "50 CAP",
+    "halfLife": "6-24 hours",
+    "sideEffects": [
       "Nystagmus",
       "ataxia",
       "slurred speech",
       "diplopia",
       "gingival hyperplasia",
-      "rash",
+      "rash"
     ],
-    interactions: [
+    "interactions": [
       "CYP450 inducers (affects many drugs)",
       "warfarin",
       "oral contraceptives (reduced efficacy)",
-      "CNS depressants",
+      "CNS depressants"
     ],
-    monitor: [
+    "monitor": [
       "Nystagmus",
       "ataxia",
       "gingival hyperplasia",
       "rash",
-      "coarsening of facial features",
+      "coarsening of facial features"
     ],
-    importantInvestigations: [
-      "Therapeutic drug monitoring required. Highly protein-bound.",
-    ],
+    "importantInvestigations": [
+      "Therapeutic drug monitoring required. Highly protein-bound."
+    ]
   },
   {
-    name: "ORAP FORTE 4mg Tab.",
-    active: "Pimozide",
-    category:
-      "Typical Antipsychotic (First Generation, Diphenylbutylpiperidine)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "50–60 hours",
-    sideEffects: [
+    "name": "ORAP FORTE 4MG 20 TAB.",
+    "active": "Pimozide",
+    "category": "Typical Antipsychotic (First Generation, Diphenylbutylpiperidine)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "50–60 hours",
+    "sideEffects": [
       "Sedation",
       "extrapyramidal symptoms (EPS)",
       "QTc prolongation",
       "weight gain",
       "dry mouth",
-      "constipation",
+      "constipation"
     ],
-    interactions: [
+    "interactions": [
       "CYP3A4 inhibitors (e.g., ketoconazole, erythromycin)",
       "CYP1A2 inhibitors",
       "other QTc-prolonging drugs (e.g., amiodarone, citalopram)",
-      "CNS depressants",
+      "CNS depressants"
     ],
-    monitor: [
+    "monitor": [
       "QTc interval",
       "EPS",
       "sedation",
       "signs of infection (agranulocytosis)",
-      "cardiac symptoms (palpitations, syncope)",
+      "cardiac symptoms (palpitations, syncope)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "ECG (QTc interval) – baseline and periodically",
-      "CBC (rare agranulocytosis)",
-    ],
+      "CBC (rare agranulocytosis)"
+    ]
   },
   {
-    name: "STIMULAN 400mg Cap.",
-    active: "Piracetam",
-    category: "Nootropic",
-    available: true,
-    package: "30 CAP",
-    halfLife: "5-6 hours",
-    sideEffects: [
+    "name": "STIMULAN 400 MG 30 CAPS.",
+    "active": "Piracetam",
+    "category": "Nootropic",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "5-6 hours",
+    "sideEffects": [
       "Nervousness",
       "insomnia",
       "weight gain",
       "depression",
       "hyperkinesia",
-      "drowsiness",
+      "drowsiness"
     ],
-    interactions: [
+    "interactions": [
       "Anticoagulants/antiplatelets (increased risk of bleeding)",
-      "thyroid hormones",
+      "thyroid hormones"
     ],
-    monitor: [
+    "monitor": [
       "Neurocognitive function",
       "agitation",
       "nervousness",
-      "insomnia",
+      "insomnia"
     ],
-    importantInvestigations: [
-      "Monitor for CNS side effects. Use with caution in those with bleeding risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for CNS side effects. Use with caution in those with bleeding risk."
+    ]
   },
   {
-    name: "STIMULAN 800mg Tab.",
-    active: "Piracetam",
-    category: "Nootropic",
-    available: true,
-    package: "30 TAB",
-    halfLife: "5-6 hours",
-    sideEffects: [
+    "name": "STIMULAN 800 MG 30 TABS.",
+    "active": "Piracetam",
+    "category": "Nootropic",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "5-6 hours",
+    "sideEffects": [
       "Nervousness",
       "insomnia",
       "weight gain",
       "depression",
       "hyperkinesia",
-      "drowsiness",
+      "drowsiness"
     ],
-    interactions: [
+    "interactions": [
       "Anticoagulants/antiplatelets (increased risk of bleeding)",
-      "thyroid hormones",
+      "thyroid hormones"
     ],
-    monitor: [
+    "monitor": [
       "Neurocognitive function",
       "agitation",
       "nervousness",
-      "insomnia",
+      "insomnia"
     ],
-    importantInvestigations: [
-      "Monitor for CNS side effects. Use with caution in those with bleeding risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for CNS side effects. Use with caution in those with bleeding risk."
+    ]
   },
   {
-    name: "NOOTROPIL 400mg Cap.",
-    active: "Piracetam",
-    category: "Nootropic",
-    available: false,
-    package: "30 CAP",
-    halfLife: "5-6 hours",
-    sideEffects: [
+    "name": "NOOTROPIL 400mg Cap.",
+    "active": "Piracetam",
+    "category": "Nootropic",
+    "available": false,
+    "package": "30 CAP",
+    "halfLife": "5-6 hours",
+    "sideEffects": [
       "Nervousness",
       "insomnia",
       "weight gain",
       "depression",
       "hyperkinesia",
-      "drowsiness",
+      "drowsiness"
     ],
-    interactions: [
+    "interactions": [
       "Anticoagulants/antiplatelets (increased risk of bleeding)",
-      "thyroid hormones",
+      "thyroid hormones"
     ],
-    monitor: [
+    "monitor": [
       "Neurocognitive function",
       "agitation",
       "nervousness",
-      "insomnia",
+      "insomnia"
     ],
-    importantInvestigations: [
-      "Monitor for CNS side effects. Use with caution in those with bleeding risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for CNS side effects. Use with caution in those with bleeding risk."
+    ]
   },
   {
-    name: "NOOTROPIL 800mg Tab.",
-    active: "Piracetam",
-    category: "Nootropic",
-    available: false,
-    package: "30 TAB",
-    halfLife: "5-6 hours",
-    sideEffects: [
+    "name": "NOOTROPIL 800mg Tab.",
+    "active": "Piracetam",
+    "category": "Nootropic",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "5-6 hours",
+    "sideEffects": [
       "Nervousness",
       "insomnia",
       "weight gain",
       "depression",
       "hyperkinesia",
-      "drowsiness",
+      "drowsiness"
     ],
-    interactions: [
+    "interactions": [
       "Anticoagulants/antiplatelets (increased risk of bleeding)",
-      "thyroid hormones",
+      "thyroid hormones"
     ],
-    monitor: [
+    "monitor": [
       "Neurocognitive function",
       "agitation",
       "nervousness",
-      "insomnia",
+      "insomnia"
     ],
-    importantInvestigations: [
-      "Monitor for CNS side effects. Use with caution in those with bleeding risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for CNS side effects. Use with caution in those with bleeding risk."
+    ]
   },
   {
-    name: "OXITROPIL 1200mg Tab.",
-    active: "Piracetam",
-    category: "Nootropic",
-    available: true,
-    package: "60 TAB",
-    halfLife: "5-6 hours",
-    sideEffects: [
+    "name": "OXITROPIL 1200 MG 60 F.C.TABS.",
+    "active": "Piracetam",
+    "category": "Nootropic",
+    "available": true,
+    "package": "60 TAB",
+    "halfLife": "5-6 hours",
+    "sideEffects": [
       "Nervousness",
       "insomnia",
       "weight gain",
       "depression",
       "hyperkinesia",
-      "drowsiness",
+      "drowsiness"
     ],
-    interactions: [
+    "interactions": [
       "Anticoagulants/antiplatelets (increased risk of bleeding)",
-      "thyroid hormones",
+      "thyroid hormones"
     ],
-    monitor: [
+    "monitor": [
       "Neurocognitive function",
       "agitation",
       "nervousness",
-      "insomnia",
+      "insomnia"
     ],
-    importantInvestigations: [
-      "Monitor for CNS side effects. Use with caution in those with bleeding risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for CNS side effects. Use with caution in those with bleeding risk."
+    ]
   },
   {
-    name: "NOOTROPIL 1GM/5ML IV/IM AMP.",
-    active: "Piracetam",
-    category: "Nootropic",
-    available: false,
-    package: "6 AMP",
-    halfLife: "5-6 hours",
-    sideEffects: [
+    "name": "NOOTROPIL 1GM/5ML IV/IM AMP.",
+    "active": "Piracetam",
+    "category": "Nootropic",
+    "available": false,
+    "package": "6 AMP",
+    "halfLife": "5-6 hours",
+    "sideEffects": [
       "Nervousness",
       "insomnia",
       "weight gain",
       "depression",
       "hyperkinesia",
-      "drowsiness",
+      "drowsiness"
     ],
-    interactions: [
+    "interactions": [
       "Anticoagulants/antiplatelets (increased risk of bleeding)",
-      "thyroid hormones",
+      "thyroid hormones"
     ],
-    monitor: [
+    "monitor": [
       "Neurocognitive function",
       "agitation",
       "nervousness",
-      "insomnia",
+      "insomnia"
     ],
-    importantInvestigations: [
-      "Monitor for CNS side effects. Use with caution in those with bleeding risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for CNS side effects. Use with caution in those with bleeding risk."
+    ]
   },
   {
-    name: "MEMORAL 1GM/5ML IV/IM AMP.",
-    active: "Piracetam",
-    category: "Nootropic",
-    available: true,
-    package: "6 AMP",
-    halfLife: "5-6 hours",
-    sideEffects: [
+    "name": "MEMORAL 1GM/5ML IV/IM AMP.",
+    "active": "Piracetam",
+    "category": "Nootropic",
+    "available": true,
+    "package": "6 AMP",
+    "halfLife": "5-6 hours",
+    "sideEffects": [
       "Nervousness",
       "insomnia",
       "weight gain",
       "depression",
       "hyperkinesia",
-      "drowsiness",
+      "drowsiness"
     ],
-    interactions: [
+    "interactions": [
       "Anticoagulants/antiplatelets (increased risk of bleeding)",
-      "thyroid hormones",
+      "thyroid hormones"
     ],
-    monitor: [
+    "monitor": [
       "Neurocognitive function",
       "agitation",
       "nervousness",
-      "insomnia",
+      "insomnia"
     ],
-    importantInvestigations: [
-      "Monitor for CNS side effects. Use with caution in those with bleeding risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for CNS side effects. Use with caution in those with bleeding risk."
+    ]
   },
   {
-    name: "CEREBROCETAM 1GM/5ML IV/IM AMP.",
-    active: "Piracetam",
-    category: "Nootropic",
-    available: false,
-    package: "6 AMP",
-    halfLife: "5-6 hours",
-    sideEffects: [
+    "name": "CEREBROCETAM 1GM/5ML IV/IM AMP.",
+    "active": "Piracetam",
+    "category": "Nootropic",
+    "available": false,
+    "package": "6 AMP",
+    "halfLife": "5-6 hours",
+    "sideEffects": [
       "Nervousness",
       "insomnia",
       "weight gain",
       "depression",
       "hyperkinesia",
-      "drowsiness",
+      "drowsiness"
     ],
-    interactions: [
+    "interactions": [
       "Anticoagulants/antiplatelets (increased risk of bleeding)",
-      "thyroid hormones",
+      "thyroid hormones"
     ],
-    monitor: [
+    "monitor": [
       "Neurocognitive function",
       "agitation",
       "nervousness",
-      "insomnia",
+      "insomnia"
     ],
-    importantInvestigations: [
-      "Monitor for CNS side effects. Use with caution in those with bleeding risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for CNS side effects. Use with caution in those with bleeding risk."
+    ]
   },
   {
-    name: "RAMIXOLE 0.25mg Tab.",
-    active: "Pramipexol",
-    category: "Dopamine Agonist",
-    available: true,
-    package: "30 TAB",
-    halfLife: "8-12 hours",
-    sideEffects: [
+    "name": "RAMIXOLE 0.25MG 30 TABS.",
+    "active": "Pramipexol",
+    "category": "Dopamine Agonist",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "8-12 hours",
+    "sideEffects": [
       "Nausea",
       "dizziness",
       "somnolence",
       "insomnia",
       "constipation",
-      "impulse control disorders",
+      "impulse control disorders"
     ],
-    interactions: [
+    "interactions": [
       "Antipsychotics (may diminish effect)",
       "other CNS depressants",
-      "drugs excreted renally",
+      "drugs excreted renally"
     ],
-    monitor: [
+    "monitor": [
       "Sleep attacks",
       "impulse control disorders (gambling, hypersexuality)",
       "orthostatic hypotension",
-      "nausea",
+      "nausea"
     ],
-    importantInvestigations: [
-      "Warn about potential for impulsive behaviors (gambling, shopping, etc.). Titrate slowly.",
-    ],
+    "importantInvestigations": [
+      "Warn about potential for impulsive behaviors (gambling, shopping, etc.). Titrate slowly."
+    ]
   },
   {
-    name: "RAMIXOLE 1mg Tab.",
-    active: "Pramipexol",
-    category: "Dopamine Agonist",
-    available: false,
-    package: "30 TAB",
-    halfLife: "8-12 hours",
-    sideEffects: [
+    "name": "RAMIXOLE 1 MG 30 TAB.",
+    "active": "Pramipexol",
+    "category": "Dopamine Agonist",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "8-12 hours",
+    "sideEffects": [
       "Nausea",
       "dizziness",
       "somnolence",
       "insomnia",
       "constipation",
-      "impulse control disorders",
+      "impulse control disorders"
     ],
-    interactions: [
+    "interactions": [
       "Antipsychotics (may diminish effect)",
       "other CNS depressants",
-      "drugs excreted renally",
+      "drugs excreted renally"
     ],
-    monitor: [
+    "monitor": [
       "Sleep attacks",
       "impulse control disorders (gambling, hypersexuality)",
       "orthostatic hypotension",
-      "nausea",
+      "nausea"
     ],
-    importantInvestigations: [
-      "Warn about potential for impulsive behaviors (gambling, shopping, etc.). Titrate slowly.",
-    ],
+    "importantInvestigations": [
+      "Warn about potential for impulsive behaviors (gambling, shopping, etc.). Titrate slowly."
+    ]
   },
   {
-    name: "QUITAPEX 100mg Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUITAPEX 100 MG 30 F.C.TABS.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams).",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams)."
+    ]
   },
   {
-    name: "QUITAPEX 200mg Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUITAPEX 200 MG 30 F.C.TABS.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams).",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams)."
+    ]
   },
   {
-    name: "QUITAPEX 25mg Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUITAPEX 25 MG 30 F.C.TABS.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams).",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams)."
+    ]
   },
   {
-    name: "QUETIAPINE 100mg Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUETIAPINE 100MG 30 F.C. TAB.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams).",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams)."
+    ]
   },
   {
-    name: "QUETIAPINE 200mg Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUETIAPINE 200MG 30 F.C. TABS.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams).",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams)."
+    ]
   },
   {
-    name: "QUETIAPINE 25mg Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUETIAPINE 25MG 30 F.C. TAB.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams).",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams)."
+    ]
   },
   {
-    name: "QUETIAZIC 150 XR Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUETIAZIC 150 XR Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR.",
-    ],
+    "importantInvestigations": [
+      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR."
+    ]
   },
   {
-    name: "QUITCOOL 200 XR Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUITCOOL 200 XR Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR.",
-    ],
+    "importantInvestigations": [
+      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR."
+    ]
   },
   {
-    name: "QUETIAZIC 300 XR Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUETIAZIC 300 XR Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR.",
-    ],
+    "importantInvestigations": [
+      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR."
+    ]
   },
   {
-    name: "QUITCOOL 300 XR Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUITCOOL 300 XR Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR.",
-    ],
+    "importantInvestigations": [
+      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR."
+    ]
   },
   {
-    name: "QUITCOOL 400 XR Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUITCOOL 400 XR Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR.",
-    ],
+    "importantInvestigations": [
+      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR."
+    ]
   },
   {
-    name: "QUITAPEX 400 XR Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUITAPEX 400 XR Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR.",
-    ],
+    "importantInvestigations": [
+      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR."
+    ]
   },
   {
-    name: "QUITCOOL 50 XR Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "QUITCOOL 50 XR Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR.",
-    ],
+    "importantInvestigations": [
+      "Do not crush or chew. Monitor weight, blood glucose, lipids. Higher QTc risk than IR."
+    ]
   },
- 
   {
-    name: "SEROQUEL 100mg Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "SEROQUEL 100mg Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams).",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams)."
+    ]
   },
   {
-    name: "SEROQUEL 200mg Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "SEROQUEL 200mg Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams).",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams)."
+    ]
   },
   {
-    name: "SEROQUEL 25mg Tab.",
-    active: "Quetiapine",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "30 TAB",
-    halfLife: "6 hours",
-    sideEffects: [
+    "name": "SEROQUEL 25mg Tab.",
+    "active": "Quetiapine",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "6 hours",
+    "sideEffects": [
       "Sedation",
       "dry mouth",
       "dizziness",
       "weight gain",
       "constipation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "weight gain",
       "metabolic changes",
-      "cataracts (long-term)",
+      "cataracts (long-term)"
     ],
-    importantInvestigations: [
-      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams).",
-    ],
+    "importantInvestigations": [
+      "Monitor weight, blood glucose, lipids, and blood pressure. Risk of cataract (monitor eye exams)."
+    ]
   },
   {
-    name: "APEXIDONE 0.5mg Tab.",
-    active: "Risperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "3-20 hours",
-    sideEffects: [
+    "name": "APEXIDONE 0.5MG 30 F.C.TAB.",
+    "active": "Risperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "3-20 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "sedation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "drugs that prolong QT interval",
       "levodopa (antagonizes effect)",
-      "CYP2D6 inhibitors",
+      "CYP2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "prolactin elevation symptoms",
+      "prolactin elevation symptoms"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Dose-dependent EPS risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Dose-dependent EPS risk."
+    ]
   },
   {
-    name: "APEXIDONE 1mg Tab.",
-    active: "Risperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "3-20 hours",
-    sideEffects: [
+    "name": "APEXIDONE 1MG 20 F.C.TAB.",
+    "active": "Risperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "3-20 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "sedation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "drugs that prolong QT interval",
       "levodopa (antagonizes effect)",
-      "CYP2D6 inhibitors",
+      "CYP2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "prolactin elevation symptoms",
+      "prolactin elevation symptoms"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Dose-dependent EPS risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Dose-dependent EPS risk."
+    ]
   },
   {
-    name: "APEXIDONE 2mg Tab.",
-    active: "Risperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "3-20 hours",
-    sideEffects: [
+    "name": "APEXIDONE 2MG 20 F.C.TAB.",
+    "active": "Risperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "3-20 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "sedation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "drugs that prolong QT interval",
       "levodopa (antagonizes effect)",
-      "CYP2D6 inhibitors",
+      "CYP2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "prolactin elevation symptoms",
+      "prolactin elevation symptoms"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Dose-dependent EPS risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Dose-dependent EPS risk."
+    ]
   },
   {
-    name: "APEXIDONE 3mg Tab.",
-    active: "Risperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "3-20 hours",
-    sideEffects: [
+    "name": "APEXIDONE 3MG 30 F.C.TAB.",
+    "active": "Risperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "3-20 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "sedation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "drugs that prolong QT interval",
       "levodopa (antagonizes effect)",
-      "CYP2D6 inhibitors",
+      "CYP2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "prolactin elevation symptoms",
+      "prolactin elevation symptoms"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Dose-dependent EPS risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Dose-dependent EPS risk."
+    ]
   },
   {
-    name: "APEXIDONE 4mg Tab.",
-    active: "Risperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "3-20 hours",
-    sideEffects: [
+    "name": "APEXIDONE 4MG 30 F.C.TAB.",
+    "active": "Risperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "3-20 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "sedation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "drugs that prolong QT interval",
       "levodopa (antagonizes effect)",
-      "CYP2D6 inhibitors",
+      "CYP2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "prolactin elevation symptoms",
+      "prolactin elevation symptoms"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Dose-dependent EPS risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Dose-dependent EPS risk."
+    ]
   },
   {
-    name: "RISPERDAL 2mg Tab.",
-    active: "Risperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "3-20 hours",
-    sideEffects: [
+    "name": "RISPERDAL 2MG 20 F.C.TABS.",
+    "active": "Risperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "3-20 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "sedation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "drugs that prolong QT interval",
       "levodopa (antagonizes effect)",
-      "CYP2D6 inhibitors",
+      "CYP2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "prolactin elevation symptoms",
+      "prolactin elevation symptoms"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Dose-dependent EPS risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Dose-dependent EPS risk."
+    ]
   },
   {
-    name: "RISPERDAL 4mg Tab.",
-    active: "Risperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "3-20 hours",
-    sideEffects: [
+    "name": "RISPERDAL 4MG 20 F.C.TABS.",
+    "active": "Risperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "3-20 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "sedation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "drugs that prolong QT interval",
       "levodopa (antagonizes effect)",
-      "CYP2D6 inhibitors",
+      "CYP2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "prolactin elevation symptoms",
+      "prolactin elevation symptoms"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Dose-dependent EPS risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Dose-dependent EPS risk."
+    ]
   },
   {
-    name: "RISPERDAL 1mg/ml Syrup.",
-    active: "Risperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: true,
-    package: "30 ML",
-    halfLife: "3-20 hours",
-    sideEffects: [
+    "name": "RISPERDAL 1mg/ml Syrup.",
+    "active": "Risperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": true,
+    "package": "30 ML",
+    "halfLife": "3-20 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "sedation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "drugs that prolong QT interval",
       "levodopa (antagonizes effect)",
-      "CYP2D6 inhibitors",
+      "CYP2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "prolactin elevation symptoms",
+      "prolactin elevation symptoms"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Dose-dependent EPS risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Dose-dependent EPS risk."
+    ]
   },
   {
-    name: "RISPERDAL CONSTA.",
-    active: "Risperidone",
-    category: "Atypical Antipsychotic (Second Generation)",
-    available: false,
-    package: "1 SYRING",
-    halfLife: "3–6 days",
-    sideEffects: [
+    "name": "RISPERDAL CONSTA.",
+    "active": "Risperidone",
+    "category": "Atypical Antipsychotic (Second Generation)",
+    "available": false,
+    "package": "1 SYRING",
+    "halfLife": "3–6 days",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "sedation",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "drugs that prolong QT interval",
       "levodopa (antagonizes effect)",
-      "CYP2D6 inhibitors",
+      "CYP2D6 inhibitors"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "EPS",
       "akathisia",
       "weight gain",
-      "prolactin elevation symptoms",
+      "prolactin elevation symptoms"
     ],
-    importantInvestigations: [
-      "Monitor for EPS and akathisia. Dose-dependent EPS risk.",
-    ],
+    "importantInvestigations": [
+      "Monitor for EPS and akathisia. Dose-dependent EPS risk."
+    ]
   },
   {
-    name: "LUSTRAL 50mg Tab.",
-    active: "Sertraline",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "26 hours",
-    sideEffects: [
+    "name": "LUSTRAL 50 MG 20 F.C.TABS.",
+    "active": "Sertraline",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "26 hours",
+    "sideEffects": [
       "Nausea",
       "diarrhea",
       "insomnia",
       "sexual dysfunction",
       "headache",
-      "dry mouth",
+      "dry mouth"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
       "NSAIDs/aspirin (increased bleed risk)",
-      "CYP2D6 substrates",
+      "CYP2D6 substrates"
     ],
-    monitor: [
+    "monitor": [
       "Mood changes",
       "suicidal ideation",
       "GI symptoms",
       "activation",
-      "withdrawal",
+      "withdrawal"
     ],
-    importantInvestigations: [
-      "Can be more activating than other SSRIs. Usually taken in the morning.",
-    ],
+    "importantInvestigations": [
+      "Can be more activating than other SSRIs. Usually taken in the morning."
+    ]
   },
   {
-    name: "MOODAPEX 50mg Tab.",
-    active: "Sertraline",
-    category: "SSRI (Antidepressant)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "26 hours",
-    sideEffects: [
+    "name": "MOODAPEX 50 MG 30 F.C.TAB.",
+    "active": "Sertraline",
+    "category": "SSRI (Antidepressant)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "26 hours",
+    "sideEffects": [
       "Nausea",
       "diarrhea",
       "insomnia",
       "sexual dysfunction",
       "headache",
-      "dry mouth",
+      "dry mouth"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
       "NSAIDs/aspirin (increased bleed risk)",
-      "CYP2D6 substrates",
+      "CYP2D6 substrates"
     ],
-    monitor: [
+    "monitor": [
       "Mood changes",
       "suicidal ideation",
       "GI symptoms",
       "activation",
-      "withdrawal",
+      "withdrawal"
     ],
-    importantInvestigations: [
-      "Can be more activating than other SSRIs. Usually taken in the morning.",
-    ],
+    "importantInvestigations": [
+      "Can be more activating than other SSRIs. Usually taken in the morning."
+    ]
   },
   {
-    name: "DOGMATIL 50mg Cap.",
-    active: "Sulpiride",
-    category: "Typical Antipsychotic (First Generation)",
-    available: false,
-    package: "30 CAP",
-    halfLife: "6-15 hours",
-    sideEffects: [
+    "name": "DOGMATIL 50 MG 30 CAPS.",
+    "active": "Sulpiride",
+    "category": "Typical Antipsychotic (First Generation)",
+    "available": false,
+    "package": "30 CAP",
+    "halfLife": "6-15 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "insomnia",
-      "agitation",
+      "agitation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "levodopa (antagonizes effect)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: ["EPS", "akathisia", "sedation", "prolactin-related effects"],
-    importantInvestigations: [
-      "Monitor for EPS. Higher risk of hyperprolactinemia compared to some other antipsychotics.",
+    "monitor": [
+      "EPS",
+      "akathisia",
+      "sedation",
+      "prolactin-related effects"
     ],
+    "importantInvestigations": [
+      "Monitor for EPS. Higher risk of hyperprolactinemia compared to some other antipsychotics."
+    ]
   },
   {
-    name: "DOGMATIL FORTE 200mg Tab.",
-    active: "Sulpiride",
-    category: "Typical Antipsychotic (First Generation)",
-    available: false,
-    package: "10 TAB",
-    halfLife: "6-15 hours",
-    sideEffects: [
+    "name": "DOGMATIL FORTE 200mg Tab.",
+    "active": "Sulpiride",
+    "category": "Typical Antipsychotic (First Generation)",
+    "available": false,
+    "package": "10 TAB",
+    "halfLife": "6-15 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "insomnia",
-      "agitation",
+      "agitation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "levodopa (antagonizes effect)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: ["EPS", "akathisia", "sedation", "prolactin-related effects"],
-    importantInvestigations: [
-      "Monitor for EPS. Higher risk of hyperprolactinemia compared to some other antipsychotics.",
+    "monitor": [
+      "EPS",
+      "akathisia",
+      "sedation",
+      "prolactin-related effects"
     ],
+    "importantInvestigations": [
+      "Monitor for EPS. Higher risk of hyperprolactinemia compared to some other antipsychotics."
+    ]
   },
   {
-    name: "TOPMODE 50mg Cap.",
-    active: "Sulpiride",
-    category: "Typical Antipsychotic (First Generation)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "6-15 hours",
-    sideEffects: [
+    "name": "TOPMODE 50MG 30 CAPS.",
+    "active": "Sulpiride",
+    "category": "Typical Antipsychotic (First Generation)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "6-15 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "insomnia",
-      "agitation",
+      "agitation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "levodopa (antagonizes effect)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: ["EPS", "akathisia", "sedation", "prolactin-related effects"],
-    importantInvestigations: [
-      "Monitor for EPS. Higher risk of hyperprolactinemia compared to some other antipsychotics.",
+    "monitor": [
+      "EPS",
+      "akathisia",
+      "sedation",
+      "prolactin-related effects"
     ],
+    "importantInvestigations": [
+      "Monitor for EPS. Higher risk of hyperprolactinemia compared to some other antipsychotics."
+    ]
   },
   {
-    name: "TOPMODE FORTE 200mg Tab.",
-    active: "Sulpiride",
-    category: "Typical Antipsychotic (First Generation)",
-    available: true,
-    package: "10 TAB",
-    halfLife: "6-15 hours",
-    sideEffects: [
+    "name": "TOPMODE FORTE 200MG 10 TAB.",
+    "active": "Sulpiride",
+    "category": "Typical Antipsychotic (First Generation)",
+    "available": true,
+    "package": "10 TAB",
+    "halfLife": "6-15 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "hyperprolactinemia",
       "weight gain",
       "insomnia",
-      "agitation",
+      "agitation"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "levodopa (antagonizes effect)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: ["EPS", "akathisia", "sedation", "prolactin-related effects"],
-    importantInvestigations: [
-      "Monitor for EPS. Higher risk of hyperprolactinemia compared to some other antipsychotics.",
+    "monitor": [
+      "EPS",
+      "akathisia",
+      "sedation",
+      "prolactin-related effects"
     ],
+    "importantInvestigations": [
+      "Monitor for EPS. Higher risk of hyperprolactinemia compared to some other antipsychotics."
+    ]
   },
   {
-    name: "TOPAMAX 100mg Tab.",
-    active: "Topiramate",
-    category: "Anticonvulsant",
-    available: false,
-    package: "60 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "TOPAMAX 100 MG 60 F.C. TABS.",
+    "active": "Topiramate",
+    "category": "Anticonvulsant",
+    "available": false,
+    "package": "60 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Paresthesia",
       "weight loss",
       "cognitive impairment",
       "fatigue",
       "nausea",
-      "taste alteration",
+      "taste alteration"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "carbonic anhydrase inhibitors (increased kidney stone risk)",
-      "oral contraceptives (reduced efficacy)",
+      "oral contraceptives (reduced efficacy)"
     ],
-    monitor: [
+    "monitor": [
       "Cognitive effects (word-finding difficulty)",
       "paresthesia",
       "weight loss",
-      "glaucoma symptoms (eye pain, vision changes)",
+      "glaucoma symptoms (eye pain, vision changes)"
     ],
-    importantInvestigations: [
-      "Monitor for cognitive slowing and word-finding difficulty. Encourage hydration.",
-    ],
+    "importantInvestigations": [
+      "Monitor for cognitive slowing and word-finding difficulty. Encourage hydration."
+    ]
   },
   {
-    name: "TOPAMAX 25mg Tab.",
-    active: "Topiramate",
-    category: "Anticonvulsant",
-    available: false,
-    package: "60 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "TOPAMAX 25 MG 60 F.C. TABS.",
+    "active": "Topiramate",
+    "category": "Anticonvulsant",
+    "available": false,
+    "package": "60 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Paresthesia",
       "weight loss",
       "cognitive impairment",
       "fatigue",
       "nausea",
-      "taste alteration",
+      "taste alteration"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "carbonic anhydrase inhibitors (increased kidney stone risk)",
-      "oral contraceptives (reduced efficacy)",
+      "oral contraceptives (reduced efficacy)"
     ],
-    monitor: [
+    "monitor": [
       "Cognitive effects (word-finding difficulty)",
       "paresthesia",
       "weight loss",
-      "glaucoma symptoms (eye pain, vision changes)",
+      "glaucoma symptoms (eye pain, vision changes)"
     ],
-    importantInvestigations: [
-      "Monitor for cognitive slowing and word-finding difficulty. Encourage hydration.",
-    ],
+    "importantInvestigations": [
+      "Monitor for cognitive slowing and word-finding difficulty. Encourage hydration."
+    ]
   },
   {
-    name: "TOPIRAMATE 25mg Tab",
-    active: "Topiramate",
-    category: "Anticonvulsant",
-    available: true,
-    package: "30 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "TOPIRAMATE 25MG 30 F.C.TAB.",
+    "active": "Topiramate",
+    "category": "Anticonvulsant",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Paresthesia",
       "weight loss",
       "cognitive impairment",
       "fatigue",
       "nausea",
-      "taste alteration",
+      "taste alteration"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "carbonic anhydrase inhibitors (increased kidney stone risk)",
-      "oral contraceptives (reduced efficacy)",
+      "oral contraceptives (reduced efficacy)"
     ],
-    monitor: [
+    "monitor": [
       "Cognitive effects (word-finding difficulty)",
       "paresthesia",
       "weight loss",
-      "glaucoma symptoms (eye pain, vision changes)",
+      "glaucoma symptoms (eye pain, vision changes)"
     ],
-    importantInvestigations: [
-      "Monitor for cognitive slowing and word-finding difficulty. Encourage hydration.",
-    ],
+    "importantInvestigations": [
+      "Monitor for cognitive slowing and word-finding difficulty. Encourage hydration."
+    ]
   },
   {
-    name: "TOPIRAMATE 100mg Tab",
-    active: "Topiramate",
-    category: "Anticonvulsant",
-    available: true,
-    package: "10 TAB",
-    halfLife: "21 hours",
-    sideEffects: [
+    "name": "TOPIRAMATE 100mg Tab",
+    "active": "Topiramate",
+    "category": "Anticonvulsant",
+    "available": true,
+    "package": "10 TAB",
+    "halfLife": "21 hours",
+    "sideEffects": [
       "Paresthesia",
       "weight loss",
       "cognitive impairment",
       "fatigue",
       "nausea",
-      "taste alteration",
+      "taste alteration"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "carbonic anhydrase inhibitors (increased kidney stone risk)",
-      "oral contraceptives (reduced efficacy)",
+      "oral contraceptives (reduced efficacy)"
     ],
-    monitor: [
+    "monitor": [
       "Cognitive effects (word-finding difficulty)",
       "paresthesia",
       "weight loss",
-      "glaucoma symptoms (eye pain, vision changes)",
+      "glaucoma symptoms (eye pain, vision changes)"
     ],
-    importantInvestigations: [
-      "Monitor for cognitive slowing and word-finding difficulty. Encourage hydration.",
-    ],
+    "importantInvestigations": [
+      "Monitor for cognitive slowing and word-finding difficulty. Encourage hydration."
+    ]
   },
   {
-    name: "TRITTICO 100mg Tab.",
-    active: "Trazodone",
-    category: "SARI (Antidepressant)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "5-9 hours",
-    sideEffects: [
+    "name": "TRITTICO 100mg Tab.",
+    "active": "Trazodone",
+    "category": "SARI (Antidepressant)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "5-9 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "orthostatic hypotension",
       "dry mouth",
       "nausea",
-      "headache",
+      "headache"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "MAOIs (contraindicated)",
-      "CYP3A4 inhibitors (e.g., ketoconazole)",
+      "CYP3A4 inhibitors (e.g., ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "priapism (rare)",
-      "dizziness",
+      "dizziness"
     ],
-    importantInvestigations: [
-      "Risk of priapism (rare but serious). Often used off-label for insomnia at lower doses.",
-    ],
+    "importantInvestigations": [
+      "Risk of priapism (rare but serious). Often used off-label for insomnia at lower doses."
+    ]
   },
   {
-    name: "TRITTICO 50mg Tab.",
-    active: "Trazodone",
-    category: "SARI (Antidepressant)",
-    available: true,
-    package: "20 TAB",
-    halfLife: "5-9 hours",
-    sideEffects: [
+    "name": "TRITTICO 50 MG 20 TABS.",
+    "active": "Trazodone",
+    "category": "SARI (Antidepressant)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "5-9 hours",
+    "sideEffects": [
       "Sedation",
       "dizziness",
       "orthostatic hypotension",
       "dry mouth",
       "nausea",
-      "headache",
+      "headache"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "MAOIs (contraindicated)",
-      "CYP3A4 inhibitors (e.g., ketoconazole)",
+      "CYP3A4 inhibitors (e.g., ketoconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Sedation",
       "orthostatic hypotension",
       "priapism (rare)",
-      "dizziness",
+      "dizziness"
     ],
-    importantInvestigations: [
-      "Risk of priapism (rare but serious). Often used off-label for insomnia at lower doses.",
-    ],
+    "importantInvestigations": [
+      "Risk of priapism (rare but serious). Often used off-label for insomnia at lower doses."
+    ]
   },
   {
-    name: "STELLASIL 5mg Tab.",
-    active: "Trifluperazine",
-    category: "Typical Antipsychotic (First Generation, Phenothiazine)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "8 hours",
-    sideEffects: [
+    "name": "STELLASIL 5 MG 30 TAB.",
+    "active": "Trifluperazine",
+    "category": "Typical Antipsychotic (First Generation, Phenothiazine)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "8 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "sedation",
       "anticholinergic effects (dry mouth, blurred vision)",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "anticholinergics",
-      "levodopa (antagonizes effect)",
+      "levodopa (antagonizes effect)"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "akathisia",
       "sedation",
       "tardive dyskinesia",
-      "photosensitivity",
+      "photosensitivity"
     ],
-    importantInvestigations: [
-      "Higher potency typical antipsychotic. Monitor closely for EPS and akathisia.",
-    ],
+    "importantInvestigations": [
+      "Higher potency typical antipsychotic. Monitor closely for EPS and akathisia."
+    ]
   },
   {
-    name: "STELLASIL 1mg Tab.",
-    active: "Trifluperazine",
-    category: "Typical Antipsychotic (First Generation, Phenothiazine)",
-    available: true,
-    package: "30 TAB",
-    halfLife: "8 hours",
-    sideEffects: [
+    "name": "STELLASIL 1MG 30 TAB.",
+    "active": "Trifluperazine",
+    "category": "Typical Antipsychotic (First Generation, Phenothiazine)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "8 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "sedation",
       "anticholinergic effects (dry mouth, blurred vision)",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "anticholinergics",
-      "levodopa (antagonizes effect)",
+      "levodopa (antagonizes effect)"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "akathisia",
       "sedation",
       "tardive dyskinesia",
-      "photosensitivity",
+      "photosensitivity"
     ],
-    importantInvestigations: [
-      "Higher potency typical antipsychotic. Monitor closely for EPS and akathisia.",
-    ],
+    "importantInvestigations": [
+      "Higher potency typical antipsychotic. Monitor closely for EPS and akathisia."
+    ]
   },
   {
-    name: "DEPAKINE CHRONO 500mg Tab.",
-    active: "Valproic Acid",
-    category: "Anticonvulsant / Mood Stabilizer",
-    available: true,
-    package: "30 TAB",
-    halfLife: "9-16 hours",
-    sideEffects: [
+    "name": "DEPAKINE CHRONO 500mg Tab.",
+    "active": "Valproic Acid",
+    "category": "Anticonvulsant / Mood Stabilizer",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "9-16 hours",
+    "sideEffects": [
       "Nausea",
       "sedation",
       "tremor",
       "weight gain",
       "hair loss",
       "thrombocytopenia",
-      "hepatotoxicity",
+      "hepatotoxicity"
     ],
-    interactions: [
+    "interactions": [
       "Other CNS depressants",
       "lamotrigine (increases risk of SJS)",
-      "aspirin/warfarin (increased bleeding risk)",
+      "aspirin/warfarin (increased bleeding risk)"
     ],
-    monitor: [
+    "monitor": [
       "Tremor",
       "weight gain",
       "hair loss",
-      "encephalopathy signs (lethargy, confusion)",
+      "encephalopathy signs (lethargy, confusion)"
     ],
-    importantInvestigations: [
-      "Monitor CBC, LFTs, and valproic acid levels. High risk of neural tube defects in pregnancy.",
-    ],
+    "importantInvestigations": [
+      "Monitor CBC, LFTs, and valproic acid levels. High risk of neural tube defects in pregnancy."
+    ]
   },
   {
-    name: "EFEXOR XR 150mg Cap.",
-    active: "Venlafaxine",
-    category: "SNRI (Antidepressant)",
-    available: true,
-    package: "14 CAP",
-    halfLife: "11 hours",
-    sideEffects: [
+    "name": "EFEXOR XR 150MG 14 CAPS.",
+    "active": "Venlafaxine",
+    "category": "SNRI (Antidepressant)",
+    "available": true,
+    "package": "14 CAP",
+    "halfLife": "11 hours",
+    "sideEffects": [
       "Nausea",
       "headache",
       "insomnia",
       "hypertension",
       "sweating",
       "sexual dysfunction",
-      "dizziness",
+      "dizziness"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
-      "NSAIDs/aspirin (increased bleed risk)",
+      "NSAIDs/aspirin (increased bleed risk)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "withdrawal symptoms",
-      "serotonin syndrome",
+      "serotonin syndrome"
     ],
-    importantInvestigations: [
-      "Monitor blood pressure, especially at higher doses (>150mg/day). Can be difficult to discontinue.",
-    ],
+    "importantInvestigations": [
+      "Monitor blood pressure, especially at higher doses (>150mg/day). Can be difficult to discontinue."
+    ]
   },
   {
-    name: "EFEXOR XR 75mg Cap.",
-    active: "Venlafaxine",
-    category: "SNRI (Antidepressant)",
-    available: true,
-    package: "14 CAP",
-    halfLife: "11 hours",
-    sideEffects: [
+    "name": "EFEXOR XR 75MG 14 CAPS.",
+    "active": "Venlafaxine",
+    "category": "SNRI (Antidepressant)",
+    "available": true,
+    "package": "14 CAP",
+    "halfLife": "11 hours",
+    "sideEffects": [
       "Nausea",
       "headache",
       "insomnia",
       "hypertension",
       "sweating",
       "sexual dysfunction",
-      "dizziness",
+      "dizziness"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
-      "NSAIDs/aspirin (increased bleed risk)",
+      "NSAIDs/aspirin (increased bleed risk)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "withdrawal symptoms",
-      "serotonin syndrome",
+      "serotonin syndrome"
     ],
-    importantInvestigations: [
-      "Monitor blood pressure. Withdrawal syndrome common if stopped abruptly.",
-    ],
+    "importantInvestigations": [
+      "Monitor blood pressure. Withdrawal syndrome common if stopped abruptly."
+    ]
   },
   {
-    name: "VENLLAMASH 75mg Cap.",
-    active: "Venlafaxine",
-    category: "SNRI (Antidepressant)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "11 hours",
-    sideEffects: [
+    "name": "VENLLAMASH 75mg Cap.",
+    "active": "Venlafaxine",
+    "category": "SNRI (Antidepressant)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "11 hours",
+    "sideEffects": [
       "Nausea",
       "headache",
       "insomnia",
       "hypertension",
       "sweating",
       "sexual dysfunction",
-      "dizziness",
+      "dizziness"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
-      "NSAIDs/aspirin (increased bleed risk)",
+      "NSAIDs/aspirin (increased bleed risk)"
     ],
-    monitor: [
+    "monitor": [
       "Blood pressure",
       "mood changes",
       "suicidal ideation",
       "withdrawal symptoms",
-      "serotonin syndrome",
+      "serotonin syndrome"
     ],
-    importantInvestigations: [
-      "Monitor blood pressure, especially at higher doses. Withdrawal syndrome common.",
-    ],
+    "importantInvestigations": [
+      "Monitor blood pressure, especially at higher doses. Withdrawal syndrome common."
+    ]
   },
   {
-    name: "VILAZOVER 40mg Tab.",
-    active: "Vilazodone",
-    category: "SSRI & 5-HT1A Receptor Partial Agonist",
-    available: false,
-    package: "30 TAB",
-    halfLife: "25 hours",
-    sideEffects: ["Diarrhea", "nausea", "insomnia", "vomiting", "dizziness"],
-    interactions: [
+    "name": "VILAZOVER 40 MG 30 TABS.",
+    "active": "Vilazodone",
+    "category": "SSRI & 5-HT1A Receptor Partial Agonist",
+    "available": false,
+    "package": "30 TAB",
+    "halfLife": "25 hours",
+    "sideEffects": [
+      "Diarrhea",
+      "nausea",
+      "insomnia",
+      "vomiting",
+      "dizziness"
+    ],
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
-      "NSAIDs/aspirin (increased bleed risk)",
+      "NSAIDs/aspirin (increased bleed risk)"
     ],
-    monitor: [
+    "monitor": [
       "GI symptoms (diarrhea, nausea)",
       "mood changes",
       "sexual dysfunction",
-      "activation",
+      "activation"
     ],
-    importantInvestigations: [
-      "Must be taken with food to ensure adequate absorption.",
-    ],
+    "importantInvestigations": [
+      "Must be taken with food to ensure adequate absorption."
+    ]
   },
   {
-    name: "VILAPHORIA 40mg Tab",
-    active: "Vilazodone",
-    category: "SSRI & 5-HT1A Receptor Partial Agonist",
-    available: true,
-    package: "30 TAB",
-    halfLife: "25 hours",
-    sideEffects: ["Diarrhea", "nausea", "insomnia", "vomiting", "dizziness"],
-    interactions: [
+    "name": "VILAPHORIA 40 MG 30 F.C.TABS.",
+    "active": "Vilazodone",
+    "category": "SSRI & 5-HT1A Receptor Partial Agonist",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "25 hours",
+    "sideEffects": [
+      "Diarrhea",
+      "nausea",
+      "insomnia",
+      "vomiting",
+      "dizziness"
+    ],
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
-      "NSAIDs/aspirin (increased bleed risk)",
+      "NSAIDs/aspirin (increased bleed risk)"
     ],
-    monitor: [
+    "monitor": [
       "GI symptoms (diarrhea, nausea)",
       "mood changes",
       "sexual dysfunction",
-      "activation",
+      "activation"
     ],
-    importantInvestigations: [
-      "Must be taken with food to ensure adequate absorption.",
-    ],
+    "importantInvestigations": [
+      "Must be taken with food to ensure adequate absorption."
+    ]
   },
   {
-    name: "DEPRATIOX 10mg Tab.",
-    active: "Vortioxetine",
-    category: "Multimodal Antidepressant",
-    available: true,
-    package: "20 TAB",
-    halfLife: "66 hours",
-    sideEffects: [
+    "name": "DEPRATIOX 10 MG 20 F.C. TABS.",
+    "active": "Vortioxetine",
+    "category": "Multimodal Antidepressant",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "66 hours",
+    "sideEffects": [
       "Nausea",
       "constipation",
       "vomiting",
       "sexual dysfunction",
       "dizziness",
-      "flushing",
+      "flushing"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
-      "NSAIDs/aspirin (increased bleed risk)",
+      "NSAIDs/aspirin (increased bleed risk)"
     ],
-    monitor: [
+    "monitor": [
       "GI symptoms",
       "mood changes",
       "cognitive function",
-      "sexual dysfunction",
+      "sexual dysfunction"
     ],
-    importantInvestigations: [
-      "May have a lower incidence of sexual dysfunction compared to some SSRIs/SNRIs.",
-    ],
+    "importantInvestigations": [
+      "May have a lower incidence of sexual dysfunction compared to some SSRIs/SNRIs."
+    ]
   },
   {
-    name: "BRINTELLIX 10MG Tab.",
-    active: "Vortioxetine",
-    category: "Multimodal Antidepressant",
-    available: false,
-    package: "14 TAB",
-    halfLife: "66 hours",
-    sideEffects: [
+    "name": "BRINTELLIX 10 MG 14 F.C. TAB.",
+    "active": "Vortioxetine",
+    "category": "Multimodal Antidepressant",
+    "available": false,
+    "package": "14 TAB",
+    "halfLife": "66 hours",
+    "sideEffects": [
       "Nausea",
       "constipation",
       "vomiting",
       "sexual dysfunction",
       "dizziness",
-      "flushing",
+      "flushing"
     ],
-    interactions: [
+    "interactions": [
       "MAOIs (contraindicated)",
       "serotonergic drugs",
-      "NSAIDs/aspirin (increased bleed risk)",
+      "NSAIDs/aspirin (increased bleed risk)"
     ],
-    monitor: [
+    "monitor": [
       "GI symptoms",
       "mood changes",
       "cognitive function",
-      "sexual dysfunction",
+      "sexual dysfunction"
     ],
-    importantInvestigations: [
-      "May have a lower incidence of sexual dysfunction compared to some SSRIs/SNRIs.",
-    ],
+    "importantInvestigations": [
+      "May have a lower incidence of sexual dysfunction compared to some SSRIs/SNRIs."
+    ]
   },
   {
-    name: "HYPNOR 7.5mg Tab",
-    active: "Zopiclone",
-    category: "Non-Benzodiazepine (Z-Drug)",
-    available: false,
-    package: "10 TAB",
-    halfLife: "5 hours",
-    sideEffects: [
+    "name": "HYPNOR 7.5MG 10 TAB.",
+    "active": "Zopiclone",
+    "category": "Non-Benzodiazepine (Z-Drug)",
+    "available": false,
+    "package": "10 TAB",
+    "halfLife": "5 hours",
+    "sideEffects": [
       "Bitter metallic taste",
       "dry mouth",
       "drowsiness",
       "headache",
       "dizziness",
-      "rebound insomnia",
+      "rebound insomnia"
     ],
-    interactions: ["CNS depressants (alcohol, opioids, other sedatives)"],
-    monitor: ["Sedation", "confusion", "ataxia", "dependence", "withdrawal"],
-    importantInvestigations: [
-      "Risk of tolerance and dependence. Avoid alcohol. Can cause complex sleep behaviors.",
+    "interactions": [
+      "CNS depressants (alcohol, opioids, other sedatives)"
     ],
+    "monitor": [
+      "Sedation",
+      "confusion",
+      "ataxia",
+      "dependence",
+      "withdrawal"
+    ],
+    "importantInvestigations": [
+      "Risk of tolerance and dependence. Avoid alcohol. Can cause complex sleep behaviors."
+    ]
   },
   {
-    name: "GAPTIN 100mg Cap.",
-    active: "Gabapentin",
-    category:
-      "Anticonvulsant / Neuropathic pain agent (GABA analog, though not acting directly on GABA receptors)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "5–7 hours",
-    sideEffects: [
+    "name": "GAPTIN 100 MG 30 CAPS.",
+    "active": "Gabapentin",
+    "category": "Anticonvulsant / Neuropathic pain agent (GABA analog, though not acting directly on GABA receptors)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "5–7 hours",
+    "sideEffects": [
       "Dizziness",
       "Somnolence (drowsiness)",
       "Fatigue",
@@ -6090,37 +6309,36 @@ const medicationData = [
       "Peripheral edema",
       "Nystagmus",
       "Weight gain",
-      "Headache",
+      "Headache"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "CNS depression (drowsiness, dizziness, impaired coordination) – especially when initiating or increasing dose",
       "Mood changes (depression, anxiety, suicidal ideation) – per FDA black box warning for antiepileptics",
       "Signs of hypersensitivity (rash, fever, lymphadenopathy)",
       "Peripheral edema – monitor for swelling in extremities",
       "Respiratory depression – especially when combined with CNS depressants (opioids, benzodiazepines)",
       "Weight gain and appetite changes",
-      "Withdrawal symptoms (insomnia, nausea, headache, anxiety) – avoid abrupt discontinuation.",
+      "Withdrawal symptoms (insomnia, nausea, headache, anxiety) – avoid abrupt discontinuation."
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Renal function tests (serum creatinine, eGFR) – Gabapentin is renally excreted; dose adjustment needed in renal impairment",
       "Liver function tests (LFTs) – Rare hepatotoxicity; baseline and periodic monitoring in long-term use",
-      "Electrolytes – Occasionally monitored due to edema or fluid retention.",
-    ],
+      "Electrolytes – Occasionally monitored due to edema or fluid retention."
+    ]
   },
   {
-    name: "GAPTIN 300mg Cap.",
-    active: "Gabapentin",
-    category:
-      "Anticonvulsant / Neuropathic pain agent (GABA analog, though not acting directly on GABA receptors)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "5–7 hours",
-    sideEffects: [
+    "name": "GAPTIN 300 MG 30 CAPS.",
+    "active": "Gabapentin",
+    "category": "Anticonvulsant / Neuropathic pain agent (GABA analog, though not acting directly on GABA receptors)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "5–7 hours",
+    "sideEffects": [
       "Dizziness",
       "Somnolence (drowsiness)",
       "Fatigue",
@@ -6128,37 +6346,36 @@ const medicationData = [
       "Peripheral edema",
       "Nystagmus",
       "Weight gain",
-      "Headache",
+      "Headache"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "CNS depression (drowsiness, dizziness, impaired coordination) – especially when initiating or increasing dose",
       "Mood changes (depression, anxiety, suicidal ideation) – per FDA black box warning for antiepileptics",
       "Signs of hypersensitivity (rash, fever, lymphadenopathy)",
       "Peripheral edema – monitor for swelling in extremities",
       "Respiratory depression – especially when combined with CNS depressants (opioids, benzodiazepines)",
       "Weight gain and appetite changes",
-      "Withdrawal symptoms (insomnia, nausea, headache, anxiety) – avoid abrupt discontinuation.",
+      "Withdrawal symptoms (insomnia, nausea, headache, anxiety) – avoid abrupt discontinuation."
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Renal function tests (serum creatinine, eGFR) – Gabapentin is renally excreted; dose adjustment needed in renal impairment",
       "Liver function tests (LFTs) – Rare hepatotoxicity; baseline and periodic monitoring in long-term use",
-      "Electrolytes – Occasionally monitored due to edema or fluid retention.",
-    ],
+      "Electrolytes – Occasionally monitored due to edema or fluid retention."
+    ]
   },
   {
-    name: "GAPTIN 400mg Cap.",
-    active: "Gabapentin",
-    category:
-      "Anticonvulsant / Neuropathic pain agent (GABA analog, though not acting directly on GABA receptors)",
-    available: true,
-    package: "30 CAP",
-    halfLife: "5–7 hours",
-    sideEffects: [
+    "name": "GAPTIN 400 MG 30 CAPS.",
+    "active": "Gabapentin",
+    "category": "Anticonvulsant / Neuropathic pain agent (GABA analog, though not acting directly on GABA receptors)",
+    "available": true,
+    "package": "30 CAP",
+    "halfLife": "5–7 hours",
+    "sideEffects": [
       "Dizziness",
       "Somnolence (drowsiness)",
       "Fatigue",
@@ -6166,55 +6383,54 @@ const medicationData = [
       "Peripheral edema",
       "Nystagmus",
       "Weight gain",
-      "Headache",
+      "Headache"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "CYP3A4 inhibitors/inducers (e.g., ketoconazole, carbamazepine)",
-      "antihypertensives",
+      "antihypertensives"
     ],
-    monitor: [
+    "monitor": [
       "CNS depression (drowsiness, dizziness, impaired coordination) – especially when initiating or increasing dose",
       "Mood changes (depression, anxiety, suicidal ideation) – per FDA black box warning for antiepileptics",
       "Signs of hypersensitivity (rash, fever, lymphadenopathy)",
       "Peripheral edema – monitor for swelling in extremities",
       "Respiratory depression – especially when combined with CNS depressants (opioids, benzodiazepines)",
       "Weight gain and appetite changes",
-      "Withdrawal symptoms (insomnia, nausea, headache, anxiety) – avoid abrupt discontinuation.",
+      "Withdrawal symptoms (insomnia, nausea, headache, anxiety) – avoid abrupt discontinuation."
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "Renal function tests (serum creatinine, eGFR) – Gabapentin is renally excreted; dose adjustment needed in renal impairment",
       "Liver function tests (LFTs) – Rare hepatotoxicity; baseline and periodic monitoring in long-term use",
-      "Electrolytes – Occasionally monitored due to edema or fluid retention.",
-    ],
+      "Electrolytes – Occasionally monitored due to edema or fluid retention."
+    ]
   },
   {
-    name: "TEGRETOL CR 200mg Tab",
-    active: "CARBAMAZEPINE",
-    category: "First-Generation Antiepileptic Drug (AED)",
-    available: true,
-    package: "20 TAB",
-    halfLife:
-      "Initial: 25-65 hours, With repeated doses: 12-17 hours (due to auto-induction)",
-    sideEffects: [
+    "name": "TEGRETOL CR 200mg Tab",
+    "active": "CARBAMAZEPINE",
+    "category": "First-Generation Antiepileptic Drug (AED)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "Initial: 25-65 hours, With repeated doses: 12-17 hours (due to auto-induction)",
+    "sideEffects": [
       "Dizziness",
       "Drowsiness (somnolence)",
       "Nausea and Vomiting",
       "Diplopia (double vision)",
       "Blurred vision",
       "Ataxia (unsteady gait)",
-      "Headache",
+      "Headache"
     ],
-    interactions: [
+    "interactions": [
       "DOACs (apixaban, rivaroxaban)",
       "statins",
       "warfarin",
       "many antidepressants",
       "birth control pills (can cause failure)",
       "(auto-induction), meaning the dose often needs to be increased after the first few weeks of treatment.",
-      "Drugs that increase its levels: macrolide antibiotics (erythromycin), azole antifungals (fluconazole)",
+      "Drugs that increase its levels: macrolide antibiotics (erythromycin), azole antifungals (fluconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Reduction in trigeminal neuralgia pain episodes",
       "Mood stability in bipolar disorder",
       "Visual disturbances (blurred vision, double vision)",
@@ -6222,43 +6438,42 @@ const medicationData = [
       "Fever, sore throat, mouth ulcers (signs of agranulocytosis)",
       "Skin rash (potential sign of serious reaction like SJS/TEN)",
       "Easy bruising or bleeding (sign of aplastic anemia)",
-      "Jaundice (yellow skin/eyes), dark urine (sign of hepatotoxicity)",
+      "Jaundice (yellow skin/eyes), dark urine (sign of hepatotoxicity)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "CBC (for blood cell counts)",
       "Liver Function Tests (LFTs)",
       "Sodium Level (for hyponatremia)",
       "Carbamazepine Trough Level (therapeutic range 4-12 mcg/mL)",
-      "Pregnancy Test (teratogenic)",
-    ],
+      "Pregnancy Test (teratogenic)"
+    ]
   },
   {
-    name: "TEGRETOL CR 400mg Tab",
-    active: "CARBAMAZEPINE",
-    category: "First-Generation Antiepileptic Drug (AED)",
-    available: true,
-    package: "20 TAB",
-    halfLife:
-      "Initial: 25-65 hours, With repeated doses: 12-17 hours (due to auto-induction)",
-    sideEffects: [
+    "name": "TEGRETOL CR 400mg Tab",
+    "active": "CARBAMAZEPINE",
+    "category": "First-Generation Antiepileptic Drug (AED)",
+    "available": true,
+    "package": "20 TAB",
+    "halfLife": "Initial: 25-65 hours, With repeated doses: 12-17 hours (due to auto-induction)",
+    "sideEffects": [
       "Dizziness",
       "Drowsiness (somnolence)",
       "Nausea and Vomiting",
       "Diplopia (double vision)",
       "Blurred vision",
       "Ataxia (unsteady gait)",
-      "Headache",
+      "Headache"
     ],
-    interactions: [
+    "interactions": [
       "DOACs (apixaban, rivaroxaban)",
       "statins",
       "warfarin",
       "many antidepressants",
       "birth control pills (can cause failure)",
       "(auto-induction), meaning the dose often needs to be increased after the first few weeks of treatment.",
-      "Drugs that increase its levels: macrolide antibiotics (erythromycin), azole antifungals (fluconazole)",
+      "Drugs that increase its levels: macrolide antibiotics (erythromycin), azole antifungals (fluconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Reduction in trigeminal neuralgia pain episodes",
       "Mood stability in bipolar disorder",
       "Visual disturbances (blurred vision, double vision)",
@@ -6266,43 +6481,42 @@ const medicationData = [
       "Fever, sore throat, mouth ulcers (signs of agranulocytosis)",
       "Skin rash (potential sign of serious reaction like SJS/TEN)",
       "Easy bruising or bleeding (sign of aplastic anemia)",
-      "Jaundice (yellow skin/eyes), dark urine (sign of hepatotoxicity)",
+      "Jaundice (yellow skin/eyes), dark urine (sign of hepatotoxicity)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "CBC (for blood cell counts)",
       "Liver Function Tests (LFTs)",
       "Sodium Level (for hyponatremia)",
       "Carbamazepine Trough Level (therapeutic range 4-12 mcg/mL)",
-      "Pregnancy Test (teratogenic)",
-    ],
+      "Pregnancy Test (teratogenic)"
+    ]
   },
   {
-    name: "TEGRETOL 200mg Tab",
-    active: "CARBAMAZEPINE",
-    category: "First-Generation Antiepileptic Drug (AED)",
-    available: true,
-    package: "30 TAB",
-    halfLife:
-      "Initial: 25-65 hours, With repeated doses: 12-17 hours (due to auto-induction)",
-    sideEffects: [
+    "name": "TEGRETOL 200MG 30 TAB.",
+    "active": "CARBAMAZEPINE",
+    "category": "First-Generation Antiepileptic Drug (AED)",
+    "available": true,
+    "package": "30 TAB",
+    "halfLife": "Initial: 25-65 hours, With repeated doses: 12-17 hours (due to auto-induction)",
+    "sideEffects": [
       "Dizziness",
       "Drowsiness (somnolence)",
       "Nausea and Vomiting",
       "Diplopia (double vision)",
       "Blurred vision",
       "Ataxia (unsteady gait)",
-      "Headache",
+      "Headache"
     ],
-    interactions: [
+    "interactions": [
       "DOACs (apixaban, rivaroxaban)",
       "statins",
       "warfarin",
       "many antidepressants",
       "birth control pills (can cause failure)",
       "(auto-induction), meaning the dose often needs to be increased after the first few weeks of treatment.",
-      "Drugs that increase its levels: macrolide antibiotics (erythromycin), azole antifungals (fluconazole)",
+      "Drugs that increase its levels: macrolide antibiotics (erythromycin), azole antifungals (fluconazole)"
     ],
-    monitor: [
+    "monitor": [
       "Reduction in trigeminal neuralgia pain episodes",
       "Mood stability in bipolar disorder",
       "Visual disturbances (blurred vision, double vision)",
@@ -6310,106 +6524,105 @@ const medicationData = [
       "Fever, sore throat, mouth ulcers (signs of agranulocytosis)",
       "Skin rash (potential sign of serious reaction like SJS/TEN)",
       "Easy bruising or bleeding (sign of aplastic anemia)",
-      "Jaundice (yellow skin/eyes), dark urine (sign of hepatotoxicity)",
+      "Jaundice (yellow skin/eyes), dark urine (sign of hepatotoxicity)"
     ],
-    importantInvestigations: [
+    "importantInvestigations": [
       "CBC (for blood cell counts)",
       "Liver Function Tests (LFTs)",
       "Sodium Level (for hyponatremia)",
       "Carbamazepine Trough Level (therapeutic range 4-12 mcg/mL)",
-      "Pregnancy Test (teratogenic)",
-    ],
+      "Pregnancy Test (teratogenic)"
+    ]
   },
-    {
-    name: "ZUCLOPENTHIXOL DEPOT 200mg/ml Amp.",
-    active: "Zuclopenthixol Decanoate",
-    category: "Typical Antipsychotic (Depot)",
-    available: true,
-    package: "5 AMP",
-    halfLife: "~19 days",
-    sideEffects: [
+  {
+    "name": "ZUCLOPENTHIXOL DEPOT 200mg/ml Amp.",
+    "active": "Zuclopenthixol Decanoate",
+    "category": "Typical Antipsychotic (Depot)",
+    "available": true,
+    "package": "5 AMP",
+    "halfLife": "~19 days",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "sedation",
       "weight gain",
       "hyperprolactinemia",
-      "anticholinergic effects",
+      "anticholinergic effects"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "levodopa (antagonizes effect)",
-      "guanethidine",
+      "guanethidine"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "sedation",
       "akathisia",
       "injection site reactions",
-      "clinical stability",
+      "clinical stability"
     ],
-    importantInvestigations: [
-      "Deep IM injection. Long-acting formulation. Monitor for EPS and akathisia.",
-    ],
+    "importantInvestigations": [
+      "Deep IM injection. Long-acting formulation. Monitor for EPS and akathisia."
+    ]
   },
-
   {
-    name: "CLOPIXOL DEPOT 200mg/ml Amp.",
-    active: "Zuclopenthixol Decanoate",
-    category: "Typical Antipsychotic (Depot)",
-    available: false,
-    package: "10 AMP",
-    halfLife: "~19 days",
-    sideEffects: [
+    "name": "CLOPIXOL DEPOT 200mg/ml Amp.",
+    "active": "Zuclopenthixol Decanoate",
+    "category": "Typical Antipsychotic (Depot)",
+    "available": false,
+    "package": "10 AMP",
+    "halfLife": "~19 days",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "sedation",
       "weight gain",
       "hyperprolactinemia",
-      "anticholinergic effects",
+      "anticholinergic effects"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "levodopa (antagonizes effect)",
-      "guanethidine",
+      "guanethidine"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "sedation",
       "akathisia",
       "injection site reactions",
-      "clinical stability",
+      "clinical stability"
     ],
-    importantInvestigations: [
-      "Deep IM injection. Long-acting formulation. Monitor for EPS and akathisia.",
-    ],
+    "importantInvestigations": [
+      "Deep IM injection. Long-acting formulation. Monitor for EPS and akathisia."
+    ]
   },
   {
-    name: "CLOPIXOL ACUPHASE 100MG/ml Amp.",
-    active: "Zuclopenthixol Acetate",
-    category: "Typical Antipsychotic (Depot)",
-    available: false,
-    package: "10 AMP",
-    halfLife: "~20 hours",
-    sideEffects: [
+    "name": "CLOPIXOL ACUPHASE 100MG/ml Amp.",
+    "active": "Zuclopenthixol Acetate",
+    "category": "Typical Antipsychotic (Depot)",
+    "available": false,
+    "package": "10 AMP",
+    "halfLife": "~20 hours",
+    "sideEffects": [
       "Extrapyramidal symptoms",
       "sedation",
       "dizziness",
-      "orthostatic hypotension",
+      "orthostatic hypotension"
     ],
-    interactions: [
+    "interactions": [
       "CNS depressants",
       "levodopa (antagonizes effect)",
-      "guanethidine",
+      "guanethidine"
     ],
-    monitor: [
+    "monitor": [
       "EPS",
       "sedation",
       "akathisia",
       "injection site reactions",
-      "clinical stability",
+      "clinical stability"
     ],
-    importantInvestigations: [
-      "Used for rapid tranquilization in acute agitation. Short-acting depot formulation.",
-    ],
-  },
+    "importantInvestigations": [
+      "Used for rapid tranquilization in acute agitation. Short-acting depot formulation."
+    ]
+  }
 ];
 
 const dosingData = {
@@ -6715,7 +6928,46 @@ const dosingData = {
     notes:
       "Seizures, Trigeminal Neuralgia, Bipolar Disorder. Dosing is guided by serum levels. Requires slow titration.",
   },
+
+  "Chlordiazepoxide + Clidinium Bromide": {
+    dosing: "1-2 capsules (5 mg chlordiazepoxide/2.5 mg clidinium) 3-4 times daily before meals and at bedtime; max 8 capsules daily (40 mg/20 mg). Geriatric: start with no more than 1 capsule twice daily.",
+    notes: "Individualize. Risk of dependence; taper to discontinue. Anticholinergic effects.",
+  },
+  "Pramipexol": {
+    dosing: "Parkinson's: 1.5-4.5 mg per day in 3 divided doses. RLS: 0.125-0.75 mg once daily 2-3 hrs before bed.",
+    notes: "Titrate slowly over several weeks.",
+  },
+  "Trifluperazine": {
+    dosing: "Usual starting 2-5 mg twice daily; most patients 15-20 mg/day, some may require 40 mg/day or more.",
+    notes: "Schizophrenia. High-potency typical antipsychotic; monitor extrapyramidal effects/dystonia. Avoid abrupt discontinuation.",
+  },
+  "Zuclopenthixol Decanoate": {
+    dosing: "200-400 mg IM every 2-4 weeks (range 200-500 mg every 1-4 weeks; some up to 600 mg/week; max single 600 mg). Depot-naive: start 100 mg to assess tolerance.",
+    notes: "Schizophrenia. Deep IM injection; adjust to response.",
+  },
+  "Zuclopenthixol Acetate": {
+    dosing: "50-150 mg IM (1-3 mL of 50 mg/mL), repeated after 2-3 days; max 400 mg cumulative/2 weeks, max 4 injections, duration <=2 weeks. Elderly max 100 mg/injection; renal failure half dose; hepatic impairment half dose.",
+    notes: "Acute psychosis/agitation. Not for long-term maintenance; transition to oral or decanoate.",
+  },
 };
+
+// Dosing lookup that includes CSV-derived dosing entries as well.
+function getDosingInfoMerged(activeIngredient) {
+  const info =
+    dosingData[activeIngredient] ||
+    (typeof csvDosing !== "undefined" ? csvDosing[activeIngredient] : null);
+  if (!info) return "Dosing information not available.";
+  return `${info.dosing}\n\n${info.notes}`;
+}
+
+// Unique name: avoids any older scope/local binding shadowing the lookup.
+function getDosingInfoFromTopLevel(activeIngredient) {
+  const info =
+    dosingData[activeIngredient] ||
+    (typeof csvDosing !== "undefined" ? csvDosing[activeIngredient] : null);
+  if (!info) return "Dosing information not available.";
+  return `${info.dosing}\n\n${info.notes}`;
+}
 
 let medications = []; // Will store loaded medications
 
@@ -6772,8 +7024,8 @@ function showMedicationDetails(medName) {
     : "not-available-badge";
 
   // Populate dosing information
-  const dosingInfo = getDosingInfo(medication.active);
-  const dosingEl = document.getElementById("detail-dosing");
+    const dosingInfo = getDosingInfoFromTopLevel(medication.active);
+    const dosingEl = document.getElementById('detail-dosing');
   dosingEl.innerHTML = "";
 
   if (dosingInfo !== "Dosing information not available.") {

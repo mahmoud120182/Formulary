@@ -312,6 +312,7 @@ header {
 
 .medication-info {
     flex: 1;
+    min-width: 0;
 }
 
 .medication-name {
@@ -319,12 +320,51 @@ header {
     font-weight: 600;
     color: #2c3e50;
     margin-bottom: 5px;
+    overflow-wrap: anywhere;
 }
 
 .active-ingredient {
     font-size: 0.95rem;
     color: #7f8c8d;
     font-style: italic;
+}
+
+.medication-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.alternatives-btn {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(71, 118, 230, 0.1);
+    color: #4776e6;
+    font-size: 1.05rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.alternatives-btn:hover {
+    background: #4776e6;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.results-caption {
+    padding: 0 4px 15px;
+    font-size: 0.95rem;
+    color: #2c3e50;
+}
+
+.results-caption strong {
+    color: #4776e6;
 }
 
 .availability {

@@ -31,12 +31,12 @@
           <input
             type="text"
             id="search-input"
-            placeholder="medication name or active ingredient"
-          />
+            placeholder="medication name, active ingredient or category" />
         </div>
       </section>
 
       <section class="results-container">
+        <div id="results-caption" class="results-caption hidden"></div>
         <ul id="results-list" class="medication-list">
           <div class="no-results">
             <i class="fas fa-spinner fa-spin"></i>
@@ -122,6 +122,8 @@
 
     <!-- ===== Scripts (popup.js now builds the popup) ===== -->
     <script src="data.js"></script>
+    <script src="csv_data.js"></script>
+    <script src="clinical_data.js"></script>
     <script src="events.js"></script>
     <script src="search.js"></script>
     <script src="ui.js"></script>
