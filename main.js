@@ -7,24 +7,53 @@ window.onload = function() {
     loadMedicationData();
     initEventListeners();
     // Ensure the correct initial state
-    if (window.history.state === null) {
-        window.history.replaceState({}, document.title);
-    }
+        if (!window.history.state || window.history.state.view !== 'home') {
+                window.history.replaceState({view: 'home'}, document.title);
+            }
 
     //notifyClopixolAvailable();  // This calls the function from popup.js
 };
 
-// Attach the Excel clinical data to catalog rows by active ingredient.
-// Brand-specific fields (package, available) are deliberately not copied.
-function applyClinicalData(med) {
-    const key = (med.active || "").trim().toUpperCase();
-    const clinical = clinicalData[key];
-    return clinical ? Object.assign({}, med, clinical) : med;
+// Find the clinical record for an active string. Exact combination keys win;
+// if a combination has no own record, fall back to the first single-ingredient
+// component that does. This is a practical default, not a full combination
+// monograph.
+function clinicalBase(active) {
+    const key = (active || "").trim().toUpperCase();
+    if (clinicalData[key]) return clinicalData[key];
+    const parts = key.split(/\s*\+\s*|\s*\/\s*/).map(p => p.trim()).filter(Boolean);
+    for (const part of parts) {
+        if (clinicalData[part]) return clinicalData[part];
+    }
+    return {};
+}
+
+// Attach the active-ingredient clinical record to catalog rows.
+// Product-specific fields/overrides win over the active base.
+function withClinical(med) {
+    const base = clinicalBase(med.active);
+    const merged = Object.assign({}, base, med);
+    // Empty arrays/strings in CSV rows must not wipe out the active base.
+    const clinicalFields = ['halfLife','sideEffects','interactions','monitor','importantInvestigations'];
+    for (const f of clinicalFields) {
+        const v = med[f];
+        const empty = v === undefined || v === null || v === '' || (Array.isArray(v) && v.length === 0);
+        if (empty && base[f] !== undefined) merged[f] = base[f];
+    }
+    return merged;
 }
 
 // Function to load medication data
 function loadMedicationData() {
-    medications = medicationData.concat(csvDrugs.map(applyClinicalData));
+    medications = canonicalizeMedications(
+            medicationData.map(withClinical)
+                .concat(csvDrugs.map(withClinical))
+                .map(med => ({
+                ...med,
+                'sub category': med['sub category'] || med.category || ''
+            }))
+        );
+        SEARCH_INDEX = null;
     Object.assign(dosingData, csvDosing);
 
     // Update placeholder after loading
@@ -41,32 +70,43 @@ function loadMedicationData() {
     `;
 }
 
-// Function to go back to the search page
-function goBackToSearch() {
+// Show the main search page without adding a history entry
+function showHomePage() {
     document.querySelector('.search-section').classList.remove('hidden');
     document.querySelector('.results-container').classList.remove('hidden');
+    document.querySelector('.filter-row').classList.remove('hidden');
     document.getElementById('medication-detail').classList.add('hidden');
+}
 
-    // Update history state
-    window.history.pushState({}, document.title);
+// Function to go back to the search page
+function goBackToSearch() {
+    if (window.history.state && window.history.state.view === 'detail' && window.history.length > 1) {
+        window.history.back();
+    } else {
+        showHomePage();
+        window.history.replaceState({view: 'home'}, document.title);
+    }
 }
 
 // Function to show medication details
-function showMedicationDetails(medName) {
+function showMedicationDetails(medName, updateHistory = true) {
     const medication = medications.find(med => med.name === medName);
     if (!medication) return;
 
-    // Hide search section and search results, show detail page
+    // Hide search section, results and the route dropdown, show detail page
     document.querySelector('.search-section').classList.add('hidden');
     document.querySelector('.results-container').classList.add('hidden');
+    document.querySelector('.filter-row').classList.add('hidden');
     document.getElementById('medication-detail').classList.remove('hidden');
 
     // Populate detail page
     document.getElementById('detail-med-name').textContent = medication.name;
-    document.getElementById('detail-active').textContent = medication.active;
-    document.getElementById('detail-category').textContent = medication.category;
-    document.getElementById('detail-package').textContent = medication.package;
-    document.getElementById('detail-half-life').textContent = medication.halfLife;
+        document.getElementById('detail-active').textContent = medication.active;
+            document.getElementById('detail-category').textContent = medication.category;
+            document.getElementById('detail-package').textContent = medication.package;
+            document.getElementById('detail-company').textContent = medication.company || '—';
+            document.getElementById('detail-half-life').textContent = medication.halfLife;
+            document.getElementById('detail-roF').textContent = medication.roF || '—';
     
     const availabilityEl = document.getElementById('detail-availability');
     availabilityEl.textContent = medication.available ? 'Available' : 'Not Available';
@@ -132,5 +172,7 @@ function showMedicationDetails(medName) {
     });
 
     // Update history state
-    window.history.pushState({}, document.title);
-}
+        if (updateHistory) {
+            window.history.pushState({view: 'detail', medName}, document.title);
+        }
+    }

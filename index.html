@@ -9,31 +9,40 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="styles.css?v=50" />
   </head>
 
   <body>
     <header>
       <div class="logo">
-        <img src="1.svg" alt="Pharmacy Logo" />
+        <img src="logo.jpg" alt="" />
       </div>
       <div class="header-title">Formulary List</div>
       <div class="logo right">
-        <img src="2.png" alt="Medicine Logo" />
+        <img src="logo-right.jpg" alt="" />
       </div>
     </header>
 
     <div class="container">
       <section class="search-section">
         <h2 class="search-title">Medication Search</h2>
+        <p id="stock-stats" class="stock-stats" dir="rtl"></p>
         <div class="search-container">
           <i class="fas fa-search search-icon"></i>
           <input
             type="text"
             id="search-input"
-            placeholder="medication name, active ingredient or category" />
+            placeholder="Name, ingredient or category" />
         </div>
       </section>
+
+      <div class="filter-row">
+        <label class="chip"><input type="checkbox" id="available-only" /> <span>المتوفر فقط</span></label>
+        <select id="rof-filter" aria-label="Filter by route of administration">
+          <option value="all">All routes</option>
+        </select>
+      </div>
 
       <section class="results-container">
         <div id="results-caption" class="results-caption hidden"></div>
@@ -63,12 +72,20 @@
                 <span id="detail-active" class="info-value"></span>
               </div>
               <div class="info-item">
+                <span class="info-label">Route of Administration (ROA):</span>
+                <span id="detail-roF" class="info-value"></span>
+              </div>
+              <div class="info-item">
                 <span class="info-label">Category:</span>
                 <span id="detail-category" class="info-value"></span>
               </div>
               <div class="info-item">
                 <span class="info-label">Package:</span>
                 <span id="detail-package" class="info-value"></span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Company:</span>
+                <span id="detail-company" class="info-value"></span>
               </div>
               <div class="info-item">
                 <span class="info-label">Half-Life:</span>
@@ -89,7 +106,7 @@
 
           <div class="detail-card">
             <h3>
-              <i class="fas fa-exclamation-triangle" style="color: red"></i>
+              <i class="fas fa-exclamation-triangle" class="warn"></i>
               Side Effects
             </h3>
             <ul id="detail-side-effects" class="detail-list"></ul>
@@ -102,7 +119,7 @@
 
           <div class="detail-card">
             <h3>
-              <i class="fas fa-clipboard-check" style="color: red"></i> Monitor
+              <i class="fas fa-clipboard-check" class="warn"></i> Monitor
             </h3>
             <ul id="detail-monitor" class="detail-list"></ul>
           </div>
@@ -115,19 +132,20 @@
       </section>
     </div>
 
-    <footer>
+    <footer id="site-footer">
       <p>Special Thanks To Dr. Omar Adel</p>
       <p>Created By Dr. Mahmoud Hamdy</p>
     </footer>
 
     <!-- ===== Scripts (popup.js now builds the popup) ===== -->
-    <script src="data.js"></script>
-    <script src="csv_data.js"></script>
-    <script src="clinical_data.js"></script>
-    <script src="events.js"></script>
-    <script src="search.js"></script>
-    <script src="ui.js"></script>
-    <script src="popup.js"></script>
-    <script src="main.js"></script>
+    <script src="data.js?v=49"></script>
+    <script src="csv_data.js?v=49"></script>
+    <script src="clinical_data.js?v=49"></script>
+    <script src="events.js?v=49"></script>
+    <script src="search.js?v=49"></script>
+    <script src="ui.js?v=50"></script>
+    <script src="popup.js?v=49"></script>
+    <script src="canonical.js?v=49"></script>
+    <script src="main.js?v=49"></script>
   </body>
 </html>

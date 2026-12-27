@@ -21,7 +21,8 @@ const CATEGORY_GROUPS = {
     antiallergic: ["antihistamine", "antihistamines", "antiallergic", "allergy"],
     cardiovascular: ["cardiovascular", "cardiac", "cardio", "bloodpressure", "hypertension", "heart", "cholesterol", "dyslipid", "anticoagulant", "antiplatelet", "diuretic", "betablocker", "calciumchannel", "aceinhibitor"],
     gastrointestinal: ["gastrointestinal", "stomach", "gut", "intestinal", "antacid", "laxative", "antidiarrheal", "antiemetic", "protonpump", "ppi"],
-};
+        antipsor: ["psoriasis", "antipsoriatic", "psoriatic"]
+    };
 
 function normalizeCategory(value) {
     return String(value || "").toLowerCase().replace(/[\s-]+/g, "");
@@ -36,8 +37,10 @@ function ensureSearchIndex() {
         med,
         text: `${med.name || ""}\u0000${med.active || ""}`.toLowerCase(),
         catNorm: normalizeCategory(med.category),
-        catRaw: (med.category || "").toLowerCase(),
-        activeNorm: (med.active || "").toLowerCase()
+                catRaw: (med.category || "").toLowerCase(),
+                subNorm: normalizeCategory(med['sub category']),
+                subRaw: (med['sub category'] || "").toLowerCase(),
+                activeNorm: (med.active || "").toLowerCase()
     }));
     return SEARCH_INDEX;
 }
@@ -51,15 +54,24 @@ function categorySearchTerms(term) {
 }
 
 // Function to filter medications and find those with same active ingredient
-function filterMedications(searchTerm) {
+function filterMedications(searchTerm, rofFilter = "all") {
     // Leave the alternatives view when the user starts a new search
     hideResultsCaption();
 
     // Trim and clean search term
     const term = searchTerm.trim().toLowerCase();
+    const rof = (rofFilter || "all").trim().toLowerCase();
 
     if (term.length < 2) {
-        showInfoMessage('Type at least 2 characters to search');
+        if (rof === "all") {
+            showInfoMessage('Type at least 2 characters to search');
+            return;
+        }
+        // Allow a route-only search when the text box is empty or too short.
+        const rofMatches = medications.filter(
+            (med) => (med.roF || "").trim().toLowerCase() === rof
+        );
+        displayMedications(rofMatches);
         return;
     }
 
@@ -76,23 +88,36 @@ function filterMedications(searchTerm) {
     const index = ensureSearchIndex();
     const direct = new Map();
 
-    for (const q of tokens) {
-        const qLower = q.toLowerCase();
-        const qNorm = qLower.replace(/[\s-]+/g, "");
-        const catTerms = numeric ? [qLower] : categorySearchTerms(qNorm);
+    const tokenMatches = (entry, q) => {
+            const qLower = q.toLowerCase();
+            const qNorm = qLower.replace(/[\s-]+/g, "");
+            const catTerms = numeric ? [qLower] : categorySearchTerms(qNorm);
+            return entry.text.includes(qLower) || entry.subRaw.includes(qLower) ||
+                (numeric
+                    ? (entry.catRaw.includes(qLower) || entry.subRaw.includes(qLower))
+                    : catTerms.some((t) => entry.catNorm.includes(t) || entry.subNorm.includes(t)));
+        };
 
-        for (const entry of index) {
-            if (entry.text.includes(qLower)) {
-                direct.set(entry.med, true);
-                continue;
+        // Multi-word queries need every term to match so a category path or a
+            // brand + category pair doesn't drag in unrelated results; single terms
+            // stay permissive (and category groups still expand broad terms).
+            const requireAll = tokens.length > 1;
+
+        if (requireAll) {
+            for (const entry of index) {
+                if (tokens.every((q) => tokenMatches(entry, q))) {
+                    direct.set(entry.med, true);
+                }
             }
-            if (numeric) {
-                if (entry.catRaw.includes(qLower)) direct.set(entry.med, true);
-            } else if (catTerms.some((t) => entry.catNorm.includes(t))) {
-                direct.set(entry.med, true);
+        } else {
+            for (const q of tokens) {
+                for (const entry of index) {
+                    if (tokenMatches(entry, q)) {
+                        direct.set(entry.med, true);
+                    }
+                }
             }
         }
-    }
 
     const directMatches = [...direct.keys()];
     if (directMatches.length === 0) {
@@ -108,14 +133,29 @@ function filterMedications(searchTerm) {
         .filter((entry) => activeIngredients.has(entry.activeNorm))
         .map((entry) => entry.med);
 
-    // Remove duplicates (if any)
-    const uniqueMatches = allMatches.filter((med, idx, self) =>
-        idx === self.findIndex((m) =>
-            m.name === med.name &&
-            (m.active || "").trim().toLowerCase() === (med.active || "").trim().toLowerCase() &&
-            m.available === med.available
-        )
-    );
+    // Remove duplicate catalog rows. The CSV layer often repeats a product with
+        // an uppercase active and an empty package; when both exist, prefer the
+        // available/package-bearing row instead of showing an NA duplicate.
+        const rowKey = (m) => (m.name || "").trim().toLowerCase() + "\u0000" + (m.active || "").trim().toLowerCase();
+        const rowScore = (m) => (m.available ? 2 : 0) + ((m.package && String(m.package).trim()) ? 1 : 0);
+        const uniqueMatches = [];
+        const seenRows = new Map();
+        for (const med of allMatches) {
+            const key = rowKey(med);
+            const prev = seenRows.get(key);
+            if (!prev) {
+                seenRows.set(key, med);
+                uniqueMatches.push(med);
+            } else if (rowScore(med) > rowScore(prev)) {
+                const idx = uniqueMatches.indexOf(prev);
+                if (idx !== -1) uniqueMatches[idx] = med;
+                seenRows.set(key, med);
+            }
+        }
 
-    displayMedications(uniqueMatches);
-}
+        displayMedications(
+                rof === "all" ? uniqueMatches : uniqueMatches.filter(
+                    (med) => (med.roF || "").trim().toLowerCase() === rof
+                )
+            );
+        }

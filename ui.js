@@ -38,9 +38,49 @@ function showAlternatives(med) {
     displayMedications(alternatives);
 }
 
+let lastMeds = [];
+
+let statsShown = false;
+
+function updateStockStats() {
+    const el = document.getElementById('stock-stats');
+    if (statsShown || !el || typeof medications === 'undefined' || !medications.length) return;
+    statsShown = true;
+    const available = medications.filter(m => m.available).length;
+    el.innerHTML = '<div class="stat"><b>0</b>صنف</div><div class="stat ok"><b>0</b>متوفر</div>';
+    const nums = el.querySelectorAll('b');
+    const start = performance.now();
+    (function tick(now) {
+        const p = Math.max(0, Math.min((now - start) / 1200, 1));
+        const ease = 1 - Math.pow(1 - p, 3);
+        [medications.length, available].forEach((n, i) => {
+            nums[i].textContent = Math.round(n * ease).toLocaleString('en');
+        });
+        if (p < 1) requestAnimationFrame(tick);
+    })(start);
+}
+
+// A stable colour for each subcategory
+function hueFor(text) {
+    let h = 0;
+    for (const c of String(text || '')) h = (h * 31 + c.charCodeAt(0)) % 997;
+    return [255, 172, 338, 28, 210, 290][h % 6];
+}
+
+window.addEventListener('load', updateStockStats);
+document.addEventListener('change', (e) => {
+    if (e.target.id === 'available-only') displayMedications(lastMeds);
+});
+
 // Function to display medications
 function displayMedications(meds) {
+    lastMeds = meds;
+    updateStockStats();
+    const onlyAvailable = document.getElementById('available-only');
+    if (onlyAvailable && onlyAvailable.checked) meds = meds.filter(m => m.available);
     const resultsList = document.getElementById('results-list');
+    const footer = document.getElementById('site-footer');
+    if (footer) footer.classList.toggle('hidden', meds.length > 0);
     resultsList.innerHTML = '';
 
     if (meds.length === 0) {
@@ -67,16 +107,21 @@ function displayMedications(meds) {
         // DOM and tell the user how to narrow the search.
         const shown = ranked.slice(0, MAX_RESULTS);
 
-    shown.forEach(med => {
+    shown.forEach((med, i) => {
         const li = document.createElement('li');
         li.className = 'medication-item fade-in';
         li.dataset.name = med.name;
+        li.style.setProperty('--i', Math.min(i, 8));
+        li.style.setProperty('--h', hueFor(med['sub category'] || med.category));
 
         li.innerHTML = `
             <div class="medication-info">
                 <div class="medication-name">${med.name}</div>
-                <div class="active-ingredient">Active ingr.: ${med.active}</div>
-            </div>
+                                <div class="active-ingredient">Active ingr.: ${med.active}</div>
+                                                                <div class="medication-roF medication-company">Company: ${med.company || '—'}</div>
+                                                                                                                                ${med.category && med.category !== med['sub category'] ? `<div class="medication-category">Category: ${med.category}</div>` : ''}
+                                                                                                                                <div class="medication-subcategory">Subcategory: ${med['sub category'] || '—'}</div>
+                                                            </div>
             <div class="medication-actions">
                 <button type="button" class="alternatives-btn"
                     title="Show all products with the same active ingredient"
@@ -84,20 +129,22 @@ function displayMedications(meds) {
                     <i class="fas fa-code-fork"></i>
                 </button>
                 <div class="availability ${med.available ? 'available' : 'not-available'}">
-                    ${med.available ? 'OK' : 'NA'}
+                    ${med.available ? 'متوفر' : 'غير متوفر'}
                 </div>
             </div>
         `;
 
-        // Open the detail page when the availability badge is clicked
-        const availabilityBadge = li.querySelector('.availability');
-        availabilityBadge.addEventListener('click', () => {
-            showMedicationDetails(med.name);
+        // The whole card opens the detail page (mouse, touch or keyboard)
+        li.tabIndex = 0;
+        li.addEventListener('click', () => showMedicationDetails(med.name));
+        li.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && e.target === li) showMedicationDetails(med.name);
         });
 
         // Show all products with the same active ingredient
         const alternativesBtn = li.querySelector('.alternatives-btn');
-        alternativesBtn.addEventListener('click', () => {
+        alternativesBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
             showAlternatives(med);
         });
 
