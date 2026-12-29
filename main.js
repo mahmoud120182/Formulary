@@ -40,6 +40,12 @@ function withClinical(med) {
         const empty = v === undefined || v === null || v === '' || (Array.isArray(v) && v.length === 0);
         if (empty && base[f] !== undefined) merged[f] = base[f];
     }
+    // Keep the detail view safe even if a monograph was removed in the admin
+    // panel and the product itself has no clinical fields.
+    if (merged.halfLife === undefined || merged.halfLife === null) merged.halfLife = '';
+    for (const f of ['sideEffects','interactions','monitor','importantInvestigations']) {
+        if (!Array.isArray(merged[f])) merged[f] = [];
+    }
     return merged;
 }
 
