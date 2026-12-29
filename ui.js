@@ -181,3 +181,30 @@ function showInfoMessage(message, subMessage = '') {
         </div>
     `;
 }
+
+// Make the phone's Back button close the details page instead of leaving the site
+(function () {
+    const detail = document.getElementById('medication-detail');
+    const backButton = document.getElementById('back-button');
+    if (!detail || !backButton) return;
+    const isOpen = () => detail.offsetParent !== null;
+
+    // Add a history step whenever the details page opens
+    new MutationObserver(() => {
+        if (isOpen() && !(history.state && history.state.detail)) {
+            history.pushState({ detail: true }, '');
+        }
+    }).observe(detail, { attributes: true, attributeFilter: ['class', 'style'] });
+
+    // The on-page Back button goes through the same history step
+    document.addEventListener('click', (e) => {
+        if (e.target.closest('#back-button') && history.state && history.state.detail) {
+            e.stopPropagation();
+            history.back();
+        }
+    }, true);
+
+    window.addEventListener('popstate', () => {
+        if (isOpen()) backButton.click();
+    });
+})();
