@@ -2639,6 +2639,10 @@ const dosingData = {
   "Zuclopenthixol Acetate": {
     "dosing": "50-150 mg IM (1-3 mL of 50 mg/mL), repeated after 2-3 days; max 400 mg cumulative/2 weeks, max 4 injections, duration <=2 weeks. Elderly max 100 mg/injection; renal failure half dose; hepatic impairment half dose.",
     "notes": "Acute psychosis/agitation. Not for long-term maintenance; transition to oral or decanoate."
+  },
+  "aaaaaa": {
+    "dosing": "kjsbvkjbcvk bskhvbkfhvb",
+    "notes": ",v ,jsbvjbvjkf"
   }
 };
 
