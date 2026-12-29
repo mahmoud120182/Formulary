@@ -2341,333 +2341,305 @@ const medicationData = [
     "package": "10 AMP",
     "roF": "injection",
     "company": ""
+  },
+  {
+    "name": "aaaaaa",
+    "active": "aaaaaa",
+    "category": "",
+    "sub category": "aaaaaa",
+    "available": true,
+    "package": "aaaa",
+    "roF": "aaaaa",
+    "company": "aaaaaa",
+    "halfLife": "",
+    "sideEffects": [],
+    "interactions": [],
+    "monitor": [],
+    "importantInvestigations": []
   }
 ];
 
 const dosingData = {
-  Agomelatine: {
-    dosing: "25 mg once daily at bedtime.",
-    notes: "Major Depressive Disorder. Requires normal liver function tests.",
+  "Agomelatine": {
+    "dosing": "25 mg once daily at bedtime.",
+    "notes": "Major Depressive Disorder. Requires normal liver function tests."
   },
-  Alprazolam: {
-    dosing:
-      "Anxiety: 0.25–0.5 mg three times per day. Panic: Up to 1–10 mg per day in divided doses.",
-    notes: "Titrate slowly. Avoid abrupt discontinuation. Risk of dependence.",
+  "Alprazolam": {
+    "dosing": "Anxiety: 0.25–0.5 mg three times per day. Panic: Up to 1–10 mg per day in divided doses.",
+    "notes": "Titrate slowly. Avoid abrupt discontinuation. Risk of dependence."
   },
-  Amantadine: {
-    dosing:
-      "Parkinson's: 100 mg two times per day. Viral: 200 mg once daily or 100 mg two times per day.",
-    notes: "Dose adjustment required in renal impairment.",
+  "Amantadine": {
+    "dosing": "Parkinson's: 100 mg two times per day. Viral: 200 mg once daily or 100 mg two times per day.",
+    "notes": "Dose adjustment required in renal impairment."
   },
-  Amisulpride: {
-    dosing:
-      "Schizophrenia: 400–800 mg per day in 1-2 doses. Dysthymia: 50 mg per day.",
-    notes:
-      "Lower doses for negative symptoms, higher for positive psychotic symptoms.",
+  "Amisulpride": {
+    "dosing": "Schizophrenia: 400–800 mg per day in 1-2 doses. Dysthymia: 50 mg per day.",
+    "notes": "Lower doses for negative symptoms, higher for positive psychotic symptoms."
   },
-  Amitriptyline: {
-    dosing:
-      "Depression: 25–150 mg per day as a single dose at bedtime. Neuropathic pain: 10–100 mg per day.",
-    notes: "Start low to minimize side effects like dry mouth and sedation.",
+  "Amitriptyline": {
+    "dosing": "Depression: 25–150 mg per day as a single dose at bedtime. Neuropathic pain: 10–100 mg per day.",
+    "notes": "Start low to minimize side effects like dry mouth and sedation."
   },
-  Aripiprazole: {
-    dosing:
-      "Oral: 10–15 mg once daily. IM depot (Maintena): 300–400 mg monthly.",
-    notes: "Dose varies by indication (depression, bipolar, schizophrenia).",
+  "Aripiprazole": {
+    "dosing": "Oral: 10–15 mg once daily. IM depot (Maintena): 300–400 mg monthly.",
+    "notes": "Dose varies by indication (depression, bipolar, schizophrenia)."
   },
-  Armodafinil: {
-    dosing: "150–250 mg once daily in the morning.",
-    notes: "Narcolepsy, Obstructive Sleep Apnea, Shift Work Sleep Disorder.",
+  "Armodafinil": {
+    "dosing": "150–250 mg once daily in the morning.",
+    "notes": "Narcolepsy, Obstructive Sleep Apnea, Shift Work Sleep Disorder."
   },
-  Asenapine: {
-    dosing: "5–10 mg sublingually two times per day.",
-    notes:
-      "Administer under the tongue only. Do not eat or drink for 10 minutes after dose.",
+  "Asenapine": {
+    "dosing": "5–10 mg sublingually two times per day.",
+    "notes": "Administer under the tongue only. Do not eat or drink for 10 minutes after dose."
   },
-  Atomoxetine: {
-    dosing:
-      "40–100 mg per day as a single daily dose or divided two times per day.",
-    notes: "ADHD. Start at 40 mg, increase after a minimum of 3 days.",
+  "Atomoxetine": {
+    "dosing": "40–100 mg per day as a single daily dose or divided two times per day.",
+    "notes": "ADHD. Start at 40 mg, increase after a minimum of 3 days."
   },
-  Benztropine: {
-    dosing: "1–4 mg by mouth daily or two times per day.",
-    notes: "For drug-induced movement side effects (EPS).",
+  "Benztropine": {
+    "dosing": "1–4 mg by mouth daily or two times per day.",
+    "notes": "For drug-induced movement side effects (EPS)."
   },
-  Biperidene: {
-    dosing:
-      "2 mg by mouth three times per day or four times per day. Maximum 16 mg per day.",
-    notes: "For Parkinsonism and drug-induced movement side effects.",
+  "Biperidene": {
+    "dosing": "2 mg by mouth three times per day or four times per day. Maximum 16 mg per day.",
+    "notes": "For Parkinsonism and drug-induced movement side effects."
   },
-  Brexpiprazole: {
-    dosing: "1–4 mg once daily.",
-    notes:
-      "Major Depressive Disorder (adjunct), Schizophrenia. Start at 0.5-1 mg.",
+  "Brexpiprazole": {
+    "dosing": "1–4 mg once daily.",
+    "notes": "Major Depressive Disorder (adjunct), Schizophrenia. Start at 0.5-1 mg."
   },
-  Bupropion: {
-    dosing:
-      "Sustained-Release: 150 mg two times per day. Extended-Release: 150–300 mg once daily.",
-    notes:
-      "Depression, Smoking Cessation. Avoid high doses due to seizure risk.",
+  "Bupropion": {
+    "dosing": "Sustained-Release: 150 mg two times per day. Extended-Release: 150–300 mg once daily.",
+    "notes": "Depression, Smoking Cessation. Avoid high doses due to seizure risk."
   },
-  Buspirone: {
-  dosing:
-    "Initial: 7.5 mg two times per day. May increase by 5 mg/day every 2–3 days as needed. Usual dosage: 20–30 mg/day in divided doses. Maximum: 60 mg/day.",
-  notes:
-    "Anxiety disorders. Take consistently either with food or without food. Not effective for immediate relief of acute anxiety.",
-},
-  Cabergoline: {
-    dosing:
-      "Hyperprolactinemia: Starting dose of 0.25 mg two times per week. Increase by 0.25 mg twice weekly every 4 weeks based on serum prolactin levels (max 1 mg two times per week).",
-    notes:
-      "Take with food to minimize nausea. Requires close monitoring for cardiac valvulopathy and impulse control disorders during long-term therapy.",
+  "Buspirone": {
+    "dosing": "Initial: 7.5 mg two times per day. May increase by 5 mg/day every 2–3 days as needed. Usual dosage: 20–30 mg/day in divided doses. Maximum: 60 mg/day.",
+    "notes": "Anxiety disorders. Take consistently either with food or without food. Not effective for immediate relief of acute anxiety."
+  },
+  "Cabergoline": {
+    "dosing": "Hyperprolactinemia: Starting dose of 0.25 mg two times per week. Increase by 0.25 mg twice weekly every 4 weeks based on serum prolactin levels (max 1 mg two times per week).",
+    "notes": "Take with food to minimize nausea. Requires close monitoring for cardiac valvulopathy and impulse control disorders during long-term therapy."
   },
   "Carbidopa/Levodopa": {
-    dosing:
-      "1 tablet three times per day or four times per day. Start with 25/100 mg.",
-    notes: "Titrated very slowly to effect. Dosing is highly individualized.",
+    "dosing": "1 tablet three times per day or four times per day. Start with 25/100 mg.",
+    "notes": "Titrated very slowly to effect. Dosing is highly individualized."
   },
-  Cariprazine: {
-    dosing: "1.5–6 mg once daily.",
-    notes: "Schizophrenia, Bipolar Depression. Start at 1.5 mg.",
+  "Cariprazine": {
+    "dosing": "1.5–6 mg once daily.",
+    "notes": "Schizophrenia, Bipolar Depression. Start at 1.5 mg."
   },
-  Chlordiazepoxide: {
-    dosing:
-      "Mild anxiety: 5–10 mg three or four times per day. Severe anxiety: 20–25 mg three or four times per day.",
-    notes: "Risk of dependence. Taper to discontinue.",
+  "Chlordiazepoxide": {
+    "dosing": "Mild anxiety: 5–10 mg three or four times per day. Severe anxiety: 20–25 mg three or four times per day.",
+    "notes": "Risk of dependence. Taper to discontinue."
   },
-  Chlorpromazine: {
-    dosing: "Psychosis: 30–800 mg per day in divided doses.",
-    notes: "A low-potency typical antipsychotic.",
+  "Chlorpromazine": {
+    "dosing": "Psychosis: 30–800 mg per day in divided doses.",
+    "notes": "A low-potency typical antipsychotic."
   },
-  Citalopram: {
-    dosing: "20–40 mg once daily. Maximum 40 mg per day.",
-    notes: "Depression. Doses over 40 mg not recommended due to heart risk.",
+  "Citalopram": {
+    "dosing": "20–40 mg once daily. Maximum 40 mg per day.",
+    "notes": "Depression. Doses over 40 mg not recommended due to heart risk."
   },
-  Clomipramine: {
-    dosing:
-      "25 mg daily, gradually increased to 100–250 mg per day in divided doses.",
-    notes: "OCD, Depression.",
+  "Clomipramine": {
+    "dosing": "25 mg daily, gradually increased to 100–250 mg per day in divided doses.",
+    "notes": "OCD, Depression."
   },
-  Clonazepam: {
-    dosing: "Seizures: 0.5–20 mg per day. Panic: 0.25–4 mg per day.",
-    notes: "Titrate gradually. Risk of dependence.",
+  "Clonazepam": {
+    "dosing": "Seizures: 0.5–20 mg per day. Panic: 0.25–4 mg per day.",
+    "notes": "Titrate gradually. Risk of dependence."
   },
-  Clozapine: {
-    dosing: "12.5–900 mg per day in divided doses.",
-    notes:
-      "Treatment-Resistant Schizophrenia. Requires strict blood monitoring. Titrate slowly.",
+  "Clozapine": {
+    "dosing": "12.5–900 mg per day in divided doses.",
+    "notes": "Treatment-Resistant Schizophrenia. Requires strict blood monitoring. Titrate slowly."
   },
-  Desvenlafaxine: {
-    dosing: "50 mg once daily.",
-    notes: "Major Depressive Disorder. Can be increased to 100 mg per day.",
+  "Desvenlafaxine": {
+    "dosing": "50 mg once daily.",
+    "notes": "Major Depressive Disorder. Can be increased to 100 mg per day."
   },
-  Divalproex: {
-    dosing:
-      "Start 250–500 mg two times per day. Titrate to 1000–3000 mg per day.",
-    notes: "Mood stabilization, seizures. Dose adjusted by serum levels.",
+  "Divalproex": {
+    "dosing": "Start 250–500 mg two times per day. Titrate to 1000–3000 mg per day.",
+    "notes": "Mood stabilization, seizures. Dose adjusted by serum levels."
   },
-  Donepezil: {
-    dosing: "5–10 mg once daily at bedtime.",
-    notes:
-      "Alzheimer's Disease. Start at 5 mg for 4-6 weeks, then increase to 10 mg.",
+  "Donepezil": {
+    "dosing": "5–10 mg once daily at bedtime.",
+    "notes": "Alzheimer's Disease. Start at 5 mg for 4-6 weeks, then increase to 10 mg."
   },
-  Duloxetine: {
-    dosing: "20–60 mg once daily.",
-    notes: "Depression, Neuropathic Pain, Generalized Anxiety Disorder.",
+  "Duloxetine": {
+    "dosing": "20–60 mg once daily.",
+    "notes": "Depression, Neuropathic Pain, Generalized Anxiety Disorder."
   },
-  Escitalopram: {
-    dosing: "10–20 mg once daily.",
-    notes: "Major Depressive Disorder, Generalized Anxiety Disorder.",
+  "Escitalopram": {
+    "dosing": "10–20 mg once daily.",
+    "notes": "Major Depressive Disorder, Generalized Anxiety Disorder."
   },
-  Flumazenil: {
-    dosing:
-      "Varies by indication, administered IV. **Reversal of Sedation (Adult):** Initial dose 0.2 mg over 15 seconds. May repeat 0.2 mg at 60-second intervals up to a maximum total dose of 1 mg. **Suspected Overdose (Adult):** Initial dose 0.2 mg over 30 seconds. If no response after 30 seconds, administer 0.3 mg. If no response, subsequent doses of 0.5 mg at 1-minute intervals up to a maximum total cumulative dose of 3 mg.",
-    notes:
-      "Benzodiazepine Antagonist. Used to reverse sedation from benzodiazepines. Its short half-life (40-80 min) often leads to **resedation**, requiring repeat dosing or a continuous IV infusion. Use is **contraindicated** in patients with suspected serious tricyclic antidepressant overdose, or in those relying on benzodiazepines to control a life-threatening condition (e.g., status epilepticus) due to the risk of precipitating seizures.",
+  "Flumazenil": {
+    "dosing": "Varies by indication, administered IV. **Reversal of Sedation (Adult):** Initial dose 0.2 mg over 15 seconds. May repeat 0.2 mg at 60-second intervals up to a maximum total dose of 1 mg. **Suspected Overdose (Adult):** Initial dose 0.2 mg over 30 seconds. If no response after 30 seconds, administer 0.3 mg. If no response, subsequent doses of 0.5 mg at 1-minute intervals up to a maximum total cumulative dose of 3 mg.",
+    "notes": "Benzodiazepine Antagonist. Used to reverse sedation from benzodiazepines. Its short half-life (40-80 min) often leads to **resedation**, requiring repeat dosing or a continuous IV infusion. Use is **contraindicated** in patients with suspected serious tricyclic antidepressant overdose, or in those relying on benzodiazepines to control a life-threatening condition (e.g., status epilepticus) due to the risk of precipitating seizures."
   },
-  Fluoxetine: {
-    dosing: "20–80 mg once daily in the morning.",
-    notes: "Depression, OCD, Bulimia. Long half-life.",
+  "Fluoxetine": {
+    "dosing": "20–80 mg once daily in the morning.",
+    "notes": "Depression, OCD, Bulimia. Long half-life."
   },
-  Flupentixol: {
-    dosing:
-      "Oral: 3–9 mg two times per day. Depot IM: 20–40 mg every 2-4 weeks.",
-    notes: "Schizophrenia.",
+  "Flupentixol": {
+    "dosing": "Oral: 3–9 mg two times per day. Depot IM: 20–40 mg every 2-4 weeks.",
+    "notes": "Schizophrenia."
   },
-  Fluvoxamine: {
-    dosing:
-      "50–300 mg per day. Start 50 mg at bedtime, increase by 50 mg every 4-7 days.",
-    notes: "OCD, Social Anxiety Disorder, Depression.",
+  "Fluvoxamine": {
+    "dosing": "50–300 mg per day. Start 50 mg at bedtime, increase by 50 mg every 4-7 days.",
+    "notes": "OCD, Social Anxiety Disorder, Depression."
   },
-  Gabapentin: {
-    dosing:
-      "300–3600 mg per day in 3 divided doses. Start 300 mg three times per day.",
-    notes: "Neuropathic Pain, Seizures. Dose requires renal adjustment.",
+  "Gabapentin": {
+    "dosing": "300–3600 mg per day in 3 divided doses. Start 300 mg three times per day.",
+    "notes": "Neuropathic Pain, Seizures. Dose requires renal adjustment."
   },
-  Haloperidol: {
-    dosing:
-      "Oral: 1–15 mg per day in 2-3 divided doses. IM (acute): 2–5 mg. Depot: 50-200 mg monthly.",
-    notes: "Psychosis, agitation. A high-potency typical antipsychotic.",
+  "Haloperidol": {
+    "dosing": "Oral: 1–15 mg per day in 2-3 divided doses. IM (acute): 2–5 mg. Depot: 50-200 mg monthly.",
+    "notes": "Psychosis, agitation. A high-potency typical antipsychotic."
   },
-  Lamotrigine: {
-    dosing: "Bipolar: 50–200 mg per day. Epilepsy: 100–500 mg per day.",
-    notes: "Must be titrated very slowly to minimize risk of serious rash.",
+  "Lamotrigine": {
+    "dosing": "Bipolar: 50–200 mg per day. Epilepsy: 100–500 mg per day.",
+    "notes": "Must be titrated very slowly to minimize risk of serious rash."
   },
-  Lithium: {
-    dosing: "600–1800 mg per day in divided doses.",
-    notes: "Bipolar Disorder. Dosing is guided by serum levels.",
+  "Lithium": {
+    "dosing": "600–1800 mg per day in divided doses.",
+    "notes": "Bipolar Disorder. Dosing is guided by serum levels."
   },
-  Lurasidone: {
-    dosing: "20–80 mg once daily with food (at least 350 calories).",
-    notes: "Schizophrenia, Bipolar Depression.",
+  "Lurasidone": {
+    "dosing": "20–80 mg once daily with food (at least 350 calories).",
+    "notes": "Schizophrenia, Bipolar Depression."
   },
-  Melatonin: {
-    dosing: "1–10 mg 30-60 minutes before bedtime.",
-    notes: "Insomnia. Dosing is not standardized.",
+  "Melatonin": {
+    "dosing": "1–10 mg 30-60 minutes before bedtime.",
+    "notes": "Insomnia. Dosing is not standardized."
   },
-  Memantine: {
-    dosing:
-      "Start 5 mg daily, titrate to 10 mg two times per day. Titrate weekly.",
-    notes: "Alzheimer's Disease.",
+  "Memantine": {
+    "dosing": "Start 5 mg daily, titrate to 10 mg two times per day. Titrate weekly.",
+    "notes": "Alzheimer's Disease."
   },
-  Midazolam: {
-    dosing: "Dose is highly individualized based on route and procedure.",
-    notes: "Preoperative sedation, status epilepticus. For clinical use only.",
+  "Midazolam": {
+    "dosing": "Dose is highly individualized based on route and procedure.",
+    "notes": "Preoperative sedation, status epilepticus. For clinical use only."
   },
-  Mirtazapine: {
-    dosing: "15–45 mg once daily at bedtime.",
-    notes: "Depression. Lower doses are more sedating.",
+  "Mirtazapine": {
+    "dosing": "15–45 mg once daily at bedtime.",
+    "notes": "Depression. Lower doses are more sedating."
   },
-  Modafinil: {
-    dosing: "100–400 mg once daily in the morning.",
-    notes: "Narcolepsy, Shift Work Disorder.",
+  "Modafinil": {
+    "dosing": "100–400 mg once daily in the morning.",
+    "notes": "Narcolepsy, Shift Work Disorder."
   },
-  Naltrexone: {
-    dosing:
-      "Alcohol Use Disorder: 50 mg once daily. Opioid Use Disorder: 50 mg daily or 100 mg on Monday/Wednesday/Friday.",
-    notes: "Patient must be opioid-free for 7-10 days prior to initiation.",
+  "Naltrexone": {
+    "dosing": "Alcohol Use Disorder: 50 mg once daily. Opioid Use Disorder: 50 mg daily or 100 mg on Monday/Wednesday/Friday.",
+    "notes": "Patient must be opioid-free for 7-10 days prior to initiation."
   },
-  Olanzapine: {
-    dosing: "5–20 mg once daily.",
-    notes: "Schizophrenia, Bipolar Disorder.",
+  "Olanzapine": {
+    "dosing": "5–20 mg once daily.",
+    "notes": "Schizophrenia, Bipolar Disorder."
   },
-  Oxcarbazepine: {
-    dosing: "600–2400 mg per day in 2 divided doses.",
-    notes:
-      "Seizures. Start at 300 mg two times per day. Monitor sodium levels.",
+  "Oxcarbazepine": {
+    "dosing": "600–2400 mg per day in 2 divided doses.",
+    "notes": "Seizures. Start at 300 mg two times per day. Monitor sodium levels."
   },
-  Paliperidone: {
-    dosing: "Oral: 3–12 mg once daily. IM (Sustenna): 39–234 mg monthly.",
-    notes: "Schizophrenia.",
+  "Paliperidone": {
+    "dosing": "Oral: 3–12 mg once daily. IM (Sustenna): 39–234 mg monthly.",
+    "notes": "Schizophrenia."
   },
-  Paroxetine: {
-    dosing: "20–50 mg once daily, usually in the morning.",
-    notes: "Depression, Anxiety Disorders.",
+  "Paroxetine": {
+    "dosing": "20–50 mg once daily, usually in the morning.",
+    "notes": "Depression, Anxiety Disorders."
   },
-  Phenytoin: {
-    dosing:
-      "Loading dose: 15-20 mg/kg. Maintenance: 300-400 mg per day in 1-3 divided doses.",
-    notes: "Seizures. Dosing is guided by serum levels.",
+  "Phenytoin": {
+    "dosing": "Loading dose: 15-20 mg/kg. Maintenance: 300-400 mg per day in 1-3 divided doses.",
+    "notes": "Seizures. Dosing is guided by serum levels."
   },
-  Pimozide: {
-    dosing:
-      "Initial: 1-2 mg per day. Maximum: 10 mg per day (rarely up to 20 mg for refractory Tourette's).",
-    notes:
-      "Tourette's syndrome, refractory psychosis. ECG monitoring required due to QTc prolongation risk.",
+  "Pimozide": {
+    "dosing": "Initial: 1-2 mg per day. Maximum: 10 mg per day (rarely up to 20 mg for refractory Tourette's).",
+    "notes": "Tourette's syndrome, refractory psychosis. ECG monitoring required due to QTc prolongation risk."
   },
-
-  Piracetam: {
-    dosing: "1200–4800 mg per day in 2-3 divided doses.",
-    notes: "Myoclonus (used off-label for cognition).",
+  "Piracetam": {
+    "dosing": "1200–4800 mg per day in 2-3 divided doses.",
+    "notes": "Myoclonus (used off-label for cognition)."
   },
-  Pramipexole: {
-    dosing:
-      "Parkinson's: 1.5–4.5 mg per day in 3 divided doses. RLS: 0.125–0.75 mg once daily 2-3 hrs before bed.",
-    notes: "Titrate slowly over several weeks.",
+  "Pramipexole": {
+    "dosing": "Parkinson's: 1.5–4.5 mg per day in 3 divided doses. RLS: 0.125–0.75 mg once daily 2-3 hrs before bed.",
+    "notes": "Titrate slowly over several weeks."
   },
-  Quetiapine: {
-    dosing:
-      "Schizophrenia: 150–750 mg per day. Bipolar Depression: 300 mg daily. Depression (adjunct): 150-300 mg daily.",
-    notes: "Dosing varies widely by indication.",
+  "Quetiapine": {
+    "dosing": "Schizophrenia: 150–750 mg per day. Bipolar Depression: 300 mg daily. Depression (adjunct): 150-300 mg daily.",
+    "notes": "Dosing varies widely by indication."
   },
-  Risperidone: {
-    dosing: "2–8 mg per day in 1-2 doses.",
-    notes: "Schizophrenia. IM (Consta): 25-50 mg every 2 weeks.",
+  "Risperidone": {
+    "dosing": "2–8 mg per day in 1-2 doses.",
+    "notes": "Schizophrenia. IM (Consta): 25-50 mg every 2 weeks."
   },
-  Sertraline: {
-    dosing: "50–200 mg once daily.",
-    notes: "Depression, OCD, Panic Disorder. Start at 25-50 mg.",
+  "Sertraline": {
+    "dosing": "50–200 mg once daily.",
+    "notes": "Depression, OCD, Panic Disorder. Start at 25-50 mg."
   },
-  Sulpiride: {
-    dosing: "200–800 mg per day in 2 divided doses.",
-    notes: "Schizophrenia (not available in the US).",
+  "Sulpiride": {
+    "dosing": "200–800 mg per day in 2 divided doses.",
+    "notes": "Schizophrenia (not available in the US)."
   },
-  Topiramate: {
-    dosing:
-      "Migraine: 50–100 mg per day in 2 doses. Epilepsy: 200–400 mg per day in 2 doses.",
-    notes: "Titrate slowly.",
+  "Topiramate": {
+    "dosing": "Migraine: 50–100 mg per day in 2 doses. Epilepsy: 200–400 mg per day in 2 doses.",
+    "notes": "Titrate slowly."
   },
-  Trazodone: {
-    dosing:
-      "Depression: 150–400 mg per day in divided doses. Insomnia: 25–100 mg at bedtime.",
-    notes: "Sedation is common.",
+  "Trazodone": {
+    "dosing": "Depression: 150–400 mg per day in divided doses. Insomnia: 25–100 mg at bedtime.",
+    "notes": "Sedation is common."
   },
-  Trifluoperazine: {
-    dosing: "2–20 mg per day in divided doses.",
-    notes: "Schizophrenia. A high-potency typical antipsychotic.",
+  "Trifluoperazine": {
+    "dosing": "2–20 mg per day in divided doses.",
+    "notes": "Schizophrenia. A high-potency typical antipsychotic."
   },
   "Valproic Acid": {
-    dosing:
-      "Start 250–500 mg two times per day. Titrate to 1000–3000 mg per day.",
-    notes: "Mood stabilization, seizures. Dose adjusted by serum levels.",
+    "dosing": "Start 250–500 mg two times per day. Titrate to 1000–3000 mg per day.",
+    "notes": "Mood stabilization, seizures. Dose adjusted by serum levels."
   },
-  Venlafaxine: {
-    dosing: "Extended-Release: 75–225 mg once daily.",
-    notes: "Depression, Anxiety. Start at 37.5-75 mg.",
+  "Venlafaxine": {
+    "dosing": "Extended-Release: 75–225 mg once daily.",
+    "notes": "Depression, Anxiety. Start at 37.5-75 mg."
   },
-  Vilazodone: {
-    dosing: "40 mg once daily with food.",
-    notes:
-      "Major Depressive Disorder. Start at 10 mg for 7 days, then 20 mg for 7 days, then 40 mg.",
+  "Vilazodone": {
+    "dosing": "40 mg once daily with food.",
+    "notes": "Major Depressive Disorder. Start at 10 mg for 7 days, then 20 mg for 7 days, then 40 mg."
   },
-  Vortioxetine: {
-    dosing: "5–20 mg once daily.",
-    notes: "Major Depressive Disorder. Start at 10 mg.",
+  "Vortioxetine": {
+    "dosing": "5–20 mg once daily.",
+    "notes": "Major Depressive Disorder. Start at 10 mg."
   },
-  Zopiclone: {
-    dosing: "3.75–7.5 mg immediately before bedtime.",
-    notes: "Insomnia. Short-term use recommended.",
+  "Zopiclone": {
+    "dosing": "3.75–7.5 mg immediately before bedtime.",
+    "notes": "Insomnia. Short-term use recommended."
   },
-  Zuclopenthixol: {
-    dosing: "Oral: 20–50 mg per day. Depot IM: 200–500 mg every 2-4 weeks.",
-    notes: "Schizophrenia.",
+  "Zuclopenthixol": {
+    "dosing": "Oral: 20–50 mg per day. Depot IM: 200–500 mg every 2-4 weeks.",
+    "notes": "Schizophrenia."
   },
-  Carbamazepine: {
-    dosing: "200–1200 mg per day in 2-4 divided doses.",
-    notes:
-      "Seizures, Trigeminal Neuralgia, Bipolar Disorder. Dosing is guided by serum levels. Requires slow titration.",
+  "Carbamazepine": {
+    "dosing": "200–1200 mg per day in 2-4 divided doses.",
+    "notes": "Seizures, Trigeminal Neuralgia, Bipolar Disorder. Dosing is guided by serum levels. Requires slow titration."
   },
-
   "Chlordiazepoxide + Clidinium Bromide": {
-    dosing: "1-2 capsules (5 mg chlordiazepoxide/2.5 mg clidinium) 3-4 times daily before meals and at bedtime; max 8 capsules daily (40 mg/20 mg). Geriatric: start with no more than 1 capsule twice daily.",
-    notes: "Individualize. Risk of dependence; taper to discontinue. Anticholinergic effects.",
+    "dosing": "1-2 capsules (5 mg chlordiazepoxide/2.5 mg clidinium) 3-4 times daily before meals and at bedtime; max 8 capsules daily (40 mg/20 mg). Geriatric: start with no more than 1 capsule twice daily.",
+    "notes": "Individualize. Risk of dependence; taper to discontinue. Anticholinergic effects."
   },
   "Pramipexol": {
-    dosing: "Parkinson's: 1.5-4.5 mg per day in 3 divided doses. RLS: 0.125-0.75 mg once daily 2-3 hrs before bed.",
-    notes: "Titrate slowly over several weeks.",
+    "dosing": "Parkinson's: 1.5-4.5 mg per day in 3 divided doses. RLS: 0.125-0.75 mg once daily 2-3 hrs before bed.",
+    "notes": "Titrate slowly over several weeks."
   },
   "Trifluperazine": {
-    dosing: "Usual starting 2-5 mg twice daily; most patients 15-20 mg/day, some may require 40 mg/day or more.",
-    notes: "Schizophrenia. High-potency typical antipsychotic; monitor extrapyramidal effects/dystonia. Avoid abrupt discontinuation.",
+    "dosing": "Usual starting 2-5 mg twice daily; most patients 15-20 mg/day, some may require 40 mg/day or more.",
+    "notes": "Schizophrenia. High-potency typical antipsychotic; monitor extrapyramidal effects/dystonia. Avoid abrupt discontinuation."
   },
   "Zuclopenthixol Decanoate": {
-    dosing: "200-400 mg IM every 2-4 weeks (range 200-500 mg every 1-4 weeks; some up to 600 mg/week; max single 600 mg). Depot-naive: start 100 mg to assess tolerance.",
-    notes: "Schizophrenia. Deep IM injection; adjust to response.",
+    "dosing": "200-400 mg IM every 2-4 weeks (range 200-500 mg every 1-4 weeks; some up to 600 mg/week; max single 600 mg). Depot-naive: start 100 mg to assess tolerance.",
+    "notes": "Schizophrenia. Deep IM injection; adjust to response."
   },
   "Zuclopenthixol Acetate": {
-    dosing: "50-150 mg IM (1-3 mL of 50 mg/mL), repeated after 2-3 days; max 400 mg cumulative/2 weeks, max 4 injections, duration <=2 weeks. Elderly max 100 mg/injection; renal failure half dose; hepatic impairment half dose.",
-    notes: "Acute psychosis/agitation. Not for long-term maintenance; transition to oral or decanoate.",
-  },
+    "dosing": "50-150 mg IM (1-3 mL of 50 mg/mL), repeated after 2-3 days; max 400 mg cumulative/2 weeks, max 4 injections, duration <=2 weeks. Elderly max 100 mg/injection; renal failure half dose; hepatic impairment half dose.",
+    "notes": "Acute psychosis/agitation. Not for long-term maintenance; transition to oral or decanoate."
+  }
 };
 
 // Dosing lookup that includes CSV-derived dosing entries as well.
