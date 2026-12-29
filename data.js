@@ -2333,6 +2333,21 @@ const medicationData = [
     "package": "10 AMP",
     "roF": "injection",
     "company": ""
+  },
+  {
+    "name": "Aaaa",
+    "active": "Aaaa",
+    "category": "",
+    "sub category": "",
+    "available": false,
+    "package": "",
+    "roF": "",
+    "company": "",
+    "halfLife": "",
+    "sideEffects": [],
+    "interactions": [],
+    "monitor": [],
+    "importantInvestigations": []
   }
 ];
 
