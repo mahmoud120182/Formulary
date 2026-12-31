@@ -159,9 +159,14 @@ function initEventListeners() {
 
     window.addEventListener('popstate', () => {
         const state = window.history.state || {view: 'home'};
+        const ic = document.getElementById('interactions-checker');
         if (state.view === 'detail' && state.medName) {
+            if (ic) ic.classList.add('hidden');
             showMedicationDetails(state.medName, false);
+        } else if (state.view === 'interactions') {
+            if (typeof openInteractionsPage === 'function') openInteractionsPage(false);
         } else {
+            if (ic) ic.classList.add('hidden');
             showHomePage();
         }
     });

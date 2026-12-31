@@ -7,13 +7,17 @@
     <meta name="description" content="Pharmacy formulary - search medications, dosing, safety, pregnancy and lactation information." />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" href="styles.css?v=56" />
+    <link rel="stylesheet" href="styles.css?v=58" />
+    <link rel="stylesheet" href="interactions.css?v=3" />
   </head>
   <body>
     <header>
       <div class="logo"><img src="logo.jpg" alt="Logo" /></div>
       <div class="header-title">Formulary List</div>
       <div class="header-actions">
+        <button id="interactions-nav-btn" class="icon-btn" type="button" aria-label="Interactions checker" title="Interactions checker">
+          <i class="fas fa-flask-vial"></i>
+        </button>
         <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
           <i class="fas fa-moon"></i>
         </button>
@@ -30,28 +34,17 @@
             <i class="fas fa-xmark"></i>
           </button>
         </div>
-        <div class="search-toolbar">
-          <button id="advanced-search-toggle" class="chip chip-btn" type="button" aria-expanded="false" aria-controls="advanced-search-panel">
-            <i class="fas fa-sliders" aria-hidden="true"></i> Advanced search
-          </button>
-          <button id="clear-filters" class="chip chip-btn hidden" type="button"><i class="fas fa-rotate-left" aria-hidden="true"></i> Clear filters</button>
-        </div>
-        <div id="advanced-search-panel" class="advanced-search hidden">
-          <p class="advanced-title">Search by</p>
-          <div class="filter-flags">
-            <label class="chip flag-chip"><input type="checkbox" class="scope-flag" value="name" /> <span>Name</span></label>
-            <label class="chip flag-chip"><input type="checkbox" class="scope-flag" value="active" /> <span>Active ingredient</span></label>
-            <label class="chip flag-chip"><input type="checkbox" class="scope-flag" value="indication" /> <span>Indication</span></label>
-            <label class="chip flag-chip"><input type="checkbox" class="scope-flag" value="company" /> <span>Company</span></label>
+        <div class="filters-panel">
+          <div class="filters-panel-head">
+            <span class="advanced-title" style="margin:0">Filters</span>
+            <button id="clear-filters" class="chip chip-btn hidden" type="button"><i class="fas fa-rotate-left" aria-hidden="true"></i> Clear filters</button>
           </div>
-          <p class="advanced-title">Filters</p>
           <div class="filter-flags">
             <label class="chip flag-chip"><input type="checkbox" id="available-only" /> <span>Available only</span></label>
             <select id="rof-filter" aria-label="Filter by route of administration">
               <option value="all">All routes</option>
             </select>
           </div>
-          <p class="advanced-note">Default: no filter (searches all fields).</p>
         </div>
       </section>
       <div id="active-filters" class="active-filters hidden" aria-live="polite"></div>
@@ -69,6 +62,47 @@
         </ul>
       </section>
 
+
+      <section id="interactions-checker" class="interactions-checker hidden">
+        <div class="detail-sticky-bar">
+          <button id="interactions-back" class="back-button" type="button">
+            <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to home
+          </button>
+        </div>
+        <div class="ic-header">
+          <p class="detail-eyebrow">Safety tool</p>
+          <h2 class="detail-title">Interactions checker</h2>
+          <p class="ic-sub">Add medications, then check interactions for severity, details, and periodic labs/monitoring.</p>
+        </div>
+
+        <div class="detail-card">
+          <h3><i class="fas fa-magnifying-glass"></i> Add medications</h3>
+          <div class="ic-search-wrap">
+            <i class="fas fa-search search-icon" aria-hidden="true"></i>
+            <input type="text" id="ic-search-input" class="ic-input" placeholder="Search medication name or active ingredient..." autocomplete="off" spellcheck="false" />
+          </div>
+          <div id="ic-suggestions" class="ic-suggestions hidden"></div>
+          <div class="ic-selected-block">
+            <div class="ic-selected-head">
+              <span class="ic-label">Selected medications</span>
+              <button id="ic-clear" class="ghost-btn" type="button">Clear all</button>
+            </div>
+            <div id="ic-selected" class="ic-selected-list">
+              <p class="muted-empty">No medications selected yet.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="ic-results" class="ic-results">
+          <div class="detail-card">
+            <div class="empty-state compact">
+              <div class="empty-icon"><i class="fas fa-flask-vial"></i></div>
+              <p class="empty-title">Add at least 2 medications</p>
+              <p class="empty-sub">Interaction results and periodic labs will appear here.</p>
+            </div>
+          </div>
+        </div>
+      </section>
       <section id="medication-detail" class="medication-detail hidden">
         <div class="detail-header">
           <div class="detail-sticky-bar">
@@ -156,12 +190,18 @@
     <script src="clinical_data.js?v=55"></script>
     <script src="ui.js?v=55"></script>
     <script src="search.js?v=59"></script>
-    <script src="events.js?v=56"></script>
+    <script src="events.js?v=57"></script>
     <script src="popup.js?v=52"></script>
     <script src="canonical.js?v=52"></script>
-    <script src="main.js?v=62"></script>
+    <script src="interactions_data.js?v=3"></script>
+    <script src="interactions.js?v=4"></script>
+    <script src="main.js?v=64"></script>
   </body>
 </html>
+
+
+
+
 
 
 

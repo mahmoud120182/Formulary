@@ -6,6 +6,7 @@
 window.onload = function() {
     loadMedicationData();
     initEventListeners();
+    if (typeof initInteractionsChecker === 'function') initInteractionsChecker();
     // Ensure the correct initial state
         if (!window.history.state || window.history.state.view !== 'home') {
                 window.history.replaceState({view: 'home'}, document.title);
@@ -82,10 +83,12 @@ function showHomePage() {
     const results = document.querySelector('.results-container');
     const filterRow = document.querySelector('.filter-row');
     const detail = document.getElementById('medication-detail');
+    const ic = document.getElementById('interactions-checker');
     if (searchSection) searchSection.classList.remove('hidden');
     if (results) results.classList.remove('hidden');
     if (filterRow) filterRow.classList.remove('hidden');
     if (detail) detail.classList.add('hidden');
+    if (ic) ic.classList.add('hidden');
     const sug = document.getElementById('search-suggestions');
     if (sug) sug.classList.add('hidden');
     const af = document.getElementById('active-filters');

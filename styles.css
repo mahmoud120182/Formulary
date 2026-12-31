@@ -272,3 +272,8 @@ html[data-theme="dark"] .flag-chip:has(input:checked){background:#1D3A37;color:#
 .detail-sticky-bar{position:sticky;top:68px;z-index:25;background:var(--bg);padding:8px 0 10px}
 .detail-sticky-bar .back-button{margin:0}
 html[data-theme="dark"] .detail-sticky-bar{background:var(--bg)}
+
+/* filters panel (no advanced search) */
+.filters-panel{margin-top:12px;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);text-align:left}
+.filters-panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+html[data-theme="dark"] .filters-panel{background:rgba(0,0,0,.18)}
