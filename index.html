@@ -1,156 +1,173 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pharmacy Formulary List (الأدوية المتوفرة بالصيدلية)</title>
-    <meta name="description" content="Created By Dr. Mahmoud Hamdy." />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
+    <title>Pharmacy Formulary</title>
+    <meta name="description" content="Pharmacy formulary - search medications, dosing, safety, pregnancy and lactation information." />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" href="styles.css?v=51" />
+    <link rel="stylesheet" href="styles.css?v=56" />
   </head>
-
   <body>
     <header>
-      <div class="logo">
-        <img src="logo.jpg" alt="" />
-      </div>
+      <div class="logo"><img src="logo.jpg" alt="Logo" /></div>
       <div class="header-title">Formulary List</div>
-      <div class="logo right">
-        <img src="logo-right.jpg" alt="" />
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <div class="logo right"><img src="logo-right.jpg" alt="Logo" /></div>
       </div>
     </header>
 
     <div class="container">
-      <section class="search-section">
-        <h2 class="search-title">Medication Search</h2>
-        <p id="stock-stats" class="stock-stats" dir="rtl"></p>
+      <section class="search-section search-section-compact">
         <div class="search-container">
-          <i class="fas fa-search search-icon"></i>
-          <input
-            type="text"
-            id="search-input"
-            placeholder="Name, ingredient or category" />
+          <i class="fas fa-search search-icon" aria-hidden="true"></i>
+          <input type="text" id="search-input" placeholder="Search medications..." autocomplete="off" spellcheck="false" />
+          <button id="search-clear" class="search-clear hidden" type="button" aria-label="Clear search" title="Clear search">
+            <i class="fas fa-xmark"></i>
+          </button>
+        </div>
+        <div class="search-toolbar">
+          <button id="advanced-search-toggle" class="chip chip-btn" type="button" aria-expanded="false" aria-controls="advanced-search-panel">
+            <i class="fas fa-sliders" aria-hidden="true"></i> Advanced search
+          </button>
+          <button id="clear-filters" class="chip chip-btn hidden" type="button"><i class="fas fa-rotate-left" aria-hidden="true"></i> Clear filters</button>
+        </div>
+        <div id="advanced-search-panel" class="advanced-search hidden">
+          <p class="advanced-title">Search by</p>
+          <div class="filter-flags">
+            <label class="chip flag-chip"><input type="checkbox" class="scope-flag" value="name" /> <span>Name</span></label>
+            <label class="chip flag-chip"><input type="checkbox" class="scope-flag" value="active" /> <span>Active ingredient</span></label>
+            <label class="chip flag-chip"><input type="checkbox" class="scope-flag" value="indication" /> <span>Indication</span></label>
+            <label class="chip flag-chip"><input type="checkbox" class="scope-flag" value="company" /> <span>Company</span></label>
+          </div>
+          <p class="advanced-title">Filters</p>
+          <div class="filter-flags">
+            <label class="chip flag-chip"><input type="checkbox" id="available-only" /> <span>Available only</span></label>
+            <select id="rof-filter" aria-label="Filter by route of administration">
+              <option value="all">All routes</option>
+            </select>
+          </div>
+          <p class="advanced-note">Default: no filter (searches all fields).</p>
         </div>
       </section>
-
-      <div class="filter-row">
-        <label class="chip"><input type="checkbox" id="available-only" /> <span>المتوفر فقط</span></label>
-        <select id="rof-filter" aria-label="Filter by route of administration">
-          <option value="all">All routes</option>
-        </select>
-      </div>
+      <div id="active-filters" class="active-filters hidden" aria-live="polite"></div>
 
       <section class="results-container">
         <div id="results-caption" class="results-caption hidden"></div>
         <ul id="results-list" class="medication-list">
-          <div class="no-results">
-            <i class="fas fa-spinner fa-spin"></i>
-            <p>Loading medications...</p>
-          </div>
+          <li class="no-results">
+            <div class="empty-state">
+              <div class="empty-icon"><i class="fas fa-spinner fa-spin"></i></div>
+              <p class="empty-title">Loading medications...</p>
+              <p class="empty-sub">Preparing the formulary list.</p>
+            </div>
+          </li>
         </ul>
       </section>
 
-      <!-- Medication Detail Page (initially hidden) -->
       <section id="medication-detail" class="medication-detail hidden">
         <div class="detail-header">
-          <button id="back-button" class="back-button">
-            <i class="fas fa-arrow-left"></i> Back
-          </button>
+          <div class="detail-sticky-bar">
+            <button id="back-button" class="back-button" type="button">
+              <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to results
+            </button>
+          </div>
+          <p class="detail-eyebrow">Medication details</p>
           <h2 id="detail-med-name" class="detail-title"></h2>
+          <p id="detail-active-sub" class="detail-active-sub"></p>
+          <div id="detail-badges" class="detail-badges"></div>
         </div>
 
         <div class="detail-content">
           <div class="detail-card">
-            <h3><i class="fas fa-pills"></i> Medication Information</h3>
+            <h3><i class="fas fa-circle-info"></i> Overview</h3>
             <div class="info-grid">
-              <div class="info-item">
-                <span class="info-label">Active Ingredient:</span>
-                <span id="detail-active" class="info-value"></span>
+              <div class="info-item"><span class="info-label">Active ingredient</span><span id="detail-active" class="info-value"></span></div>
+              <div class="info-item"><span class="info-label">Route (ROA)</span><span id="detail-roF" class="info-value"></span></div>
+              <div class="info-item"><span class="info-label">Category</span><span id="detail-category" class="info-value"></span></div>
+              <div class="info-item"><span class="info-label">Subcategory</span><span id="detail-subcategory" class="info-value"></span></div>
+              <div class="info-item"><span class="info-label">Package</span><span id="detail-package" class="info-value"></span></div>
+              <div class="info-item"><span class="info-label">Company</span><span id="detail-company" class="info-value"></span></div>
+              <div class="info-item"><span class="info-label">Half-life</span><span id="detail-half-life" class="info-value"></span></div>
+              <div class="info-item"><span class="info-label">Availability</span><span id="detail-availability" class="info-value"></span></div>
+            </div>
+          </div>
+
+          <div class="detail-card">
+            <h3><i class="fas fa-prescription"></i> Recommended dosing</h3>
+            <div id="detail-dosing" class="dosing-info"></div>
+          </div>
+
+          <div class="detail-card detail-card-safety">
+            <h3><i class="fas fa-shield-heart"></i> Safety</h3>
+            <div class="safety-sections">
+              <div class="safety-block">
+                <h4><i class="fas fa-triangle-exclamation warn" aria-hidden="true"></i> Side effects</h4>
+                <ul id="detail-side-effects" class="detail-list"></ul>
               </div>
-              <div class="info-item">
-                <span class="info-label">Route of Administration (ROA):</span>
-                <span id="detail-roF" class="info-value"></span>
-              </div>
-              <div class="info-item">
-                <span class="info-label">Category:</span>
-                <span id="detail-category" class="info-value"></span>
-              </div>
-              <div class="info-item">
-                <span class="info-label">Package:</span>
-                <span id="detail-package" class="info-value"></span>
-              </div>
-              <div class="info-item">
-                <span class="info-label">Company:</span>
-                <span id="detail-company" class="info-value"></span>
-              </div>
-              <div class="info-item">
-                <span class="info-label">Half-Life:</span>
-                <span id="detail-half-life" class="info-value"></span>
-              </div>
-              <div class="info-item">
-                <span class="info-label">Availability:</span>
-                <span id="detail-availability" class="info-value"></span>
+              <div class="safety-block">
+                <h4><i class="fas fa-handshake" aria-hidden="true"></i> Interactions</h4>
+                <ul id="detail-interactions" class="detail-list"></ul>
               </div>
             </div>
           </div>
 
-          <!-- New Recommended Dosing Section -->
           <div class="detail-card">
-            <h3><i class="fas fa-prescription"></i> Recommended Dosing</h3>
-            <p id="detail-dosing" class="dosing-info"></p>
+            <h3><i class="fas fa-person-pregnant"></i> Pregnancy &amp; Lactation</h3>
+            <div class="pnl-grid">
+              <div class="pnl-panel">
+                <div class="pnl-panel-title">Pregnancy</div>
+                <div id="detail-pregnancy" class="info-value"></div>
+              </div>
+              <div class="pnl-panel">
+                <div class="pnl-panel-title">Lactation</div>
+                <div id="detail-lactation" class="info-value"></div>
+              </div>
+            </div>
           </div>
 
           <div class="detail-card">
-            <h3>
-              <i class="fas fa-exclamation-triangle" class="warn"></i>
-              Side Effects
-            </h3>
-            <ul id="detail-side-effects" class="detail-list"></ul>
-          </div>
-
-          <div class="detail-card">
-            <h3><i class="fas fa-handshake"></i> Interactions</h3>
-            <ul id="detail-interactions" class="detail-list"></ul>
-          </div>
-
-          <div class="detail-card">
-            <h3>
-              <i class="fas fa-clipboard-check" class="warn"></i> Monitor
-            </h3>
-            <ul id="detail-monitor" class="detail-list"></ul>
-          </div>
-
-          <div class="detail-card">
-            <h3><i class="fas fa-flask"></i> Important Investigations</h3>
-            <ul id="detail-investigations" class="detail-list"></ul>
+            <h3><i class="fas fa-stethoscope"></i> Monitoring</h3>
+            <div class="safety-sections">
+              <div class="safety-block">
+                <h4><i class="fas fa-clipboard-check" aria-hidden="true"></i> Monitor</h4>
+                <ul id="detail-monitor" class="detail-list"></ul>
+              </div>
+              <div class="safety-block">
+                <h4><i class="fas fa-flask" aria-hidden="true"></i> Important investigations</h4>
+                <ul id="detail-investigations" class="detail-list"></ul>
+              </div>
+            </div>
           </div>
         </div>
       </section>
     </div>
 
     <footer id="site-footer">
-      <p>Special Thanks To Dr. Omar Adel</p>
-      <p>Created By Dr. Mahmoud Hamdy</p>
-      <p style="margin-top: 6px">
-        <a href="admin/" style="color: #6c3bff; text-decoration: none; font-weight: 600"
-          >لوحة التحكم</a
-        >
-      </p>
+      <p>Special thanks to Dr. Omar Adel</p>
+      <p>Created by Dr. Mahmoud Hamdy</p>
     </footer>
 
-    <!-- ===== Scripts (popup.js now builds the popup) ===== -->
-    <script src="data.js?v=49"></script>
-    <script src="csv_data.js?v=49"></script>
-    <script src="clinical_data.js?v=49"></script>
-    <script src="events.js?v=49"></script>
-    <script src="search.js?v=49"></script>
-    <script src="ui.js?v=51"></script>
-    <script src="popup.js?v=49"></script>
-    <script src="canonical.js?v=49"></script>
-    <script src="main.js?v=49"></script>
+    <script src="csv_data.js?v=58"></script>
+    <script src="clinical_data.js?v=55"></script>
+    <script src="ui.js?v=55"></script>
+    <script src="search.js?v=59"></script>
+    <script src="events.js?v=56"></script>
+    <script src="popup.js?v=52"></script>
+    <script src="canonical.js?v=52"></script>
+    <script src="main.js?v=62"></script>
   </body>
 </html>
+
+
+
+
+
+
+
+
+

@@ -1,100 +1,170 @@
 // Event handling functions
 
-// Prevent leading spaces in search input
 function preventLeadingSpace(e) {
-    const searchInput = document.getElementById('search-input');
-    if (e.key === ' ' && searchInput.selectionStart === 0) {
-        e.preventDefault();
-    }
+    // allow spaces (including the "two spaces" shortcut)
 }
 
-// Handle mobile keyboard appearance
 function handleMobileKeyboard() {
     const searchInput = document.getElementById('search-input');
     const container = document.querySelector('.container');
-
-    if (window.innerWidth < 768) {
+    if (window.innerWidth < 768 && searchInput && container) {
         searchInput.addEventListener('focus', () => {
             container.classList.add('keyboard-active');
             window.scrollTo(0, 0);
         });
-
         searchInput.addEventListener('blur', () => {
             container.classList.remove('keyboard-active');
         });
     }
 }
 
-// Initialize event listeners
+function applyTheme(theme) {
+    const t = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+    const btn = document.getElementById('theme-toggle');
+    if (btn) {
+        btn.innerHTML = t === 'dark' ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+        btn.setAttribute('aria-label', t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+        btn.title = t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+    }
+}
+
+function initTheme() {
+    let saved = null;
+    try { saved = localStorage.getItem('formulary-theme'); } catch (e) {}
+    if (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) saved = 'dark';
+    applyTheme(saved || 'light');
+    const btn = document.getElementById('theme-toggle');
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            const next = current === 'dark' ? 'light' : 'dark';
+            applyTheme(next);
+            try { localStorage.setItem('formulary-theme', next); } catch (e) {}
+        });
+    }
+}
+
 function initEventListeners() {
     const searchInput = document.getElementById('search-input');
     const rofFilter = document.getElementById('rof-filter');
+    const clearBtn = document.getElementById('search-clear');
+    const clearFiltersBtn = document.getElementById('clear-filters');
+    const availableOnly = document.getElementById('available-only');
 
-    // Populate the ROF filter from the catalog, with "All routes" as default.
+    initTheme();
+
+    const advToggle = document.getElementById('advanced-search-toggle');
+    const advPanel = document.getElementById('advanced-search-panel');
+    if (advToggle && advPanel) {
+        advToggle.addEventListener('click', () => {
+            const open = advPanel.classList.toggle('hidden');
+            const isOpen = !open;
+            advToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            advToggle.classList.toggle('active', isOpen);
+        });
+    }
+    document.querySelectorAll('.scope-flag').forEach(cb => {
+        cb.addEventListener('change', () => {
+            renderActiveFilters();
+            filterMedications(searchInput.value, rofFilter ? rofFilter.value : "all");
+        });
+    });
+
     if (rofFilter) {
         rofFilter.innerHTML = '<option value="all">All routes</option>';
         const rofPriority = ["oral", "injection", "topical"];
-                const rofValues = [...new Set(
-                    medications.map((med) => (med.roF || "").trim()).filter(Boolean)
-                )].sort((a, b) => {
-                    const ai = rofPriority.indexOf(a.toLowerCase());
-                    const bi = rofPriority.indexOf(b.toLowerCase());
-                    if (a.toLowerCase() === "unknown") return 1;
-                    if (b.toLowerCase() === "unknown") return -1;
-                    if (ai !== -1 || bi !== -1) {
-                        if (ai === -1) return 1;
-                        if (bi === -1) return -1;
-                        return ai - bi;
-                    }
-                    return a.localeCompare(b);
-                });
+        const rofValues = [...new Set(medications.map((med) => (med.roF || "").trim()).filter(Boolean))].sort((a, b) => {
+            const ai = rofPriority.indexOf(a.toLowerCase());
+            const bi = rofPriority.indexOf(b.toLowerCase());
+            if (a.toLowerCase() === "unknown") return 1;
+            if (b.toLowerCase() === "unknown") return -1;
+            if (ai !== -1 || bi !== -1) {
+                if (ai === -1) return 1;
+                if (bi === -1) return -1;
+                return ai - bi;
+            }
+            return a.localeCompare(b);
+        });
         rofValues.forEach((value) => {
             const option = document.createElement("option");
             option.value = value.toLowerCase();
-            option.textContent = value.toLowerCase() === "unknown" ? "other" : value;
+            option.textContent = value.toLowerCase() === "unknown" ? "Other" : value;
             rofFilter.appendChild(option);
         });
         rofFilter.value = "all";
         rofFilter.addEventListener("change", () => {
+            renderActiveFilters();
             filterMedications(searchInput.value, rofFilter.value);
         });
     }
 
-        // Debounce typing so the catalog is searched once the user pauses,
-        // not on every keystroke.
-        let searchDebounce;
-        searchInput.addEventListener('input', () => {
-            clearTimeout(searchDebounce);
-            searchDebounce = setTimeout(
-                () => filterMedications(searchInput.value, rofFilter ? rofFilter.value : "all"),
-                120
-            );
+    let searchDebounce;
+    searchInput.addEventListener('input', () => {
+        if (clearBtn) clearBtn.classList.toggle('hidden', !searchInput.value);
+        hideSuggestions();
+        clearTimeout(searchDebounce);
+        searchDebounce = setTimeout(() => {
+            filterMedications(searchInput.value, rofFilter ? rofFilter.value : "all");
+        }, 120);
+    });
+
+    searchInput.addEventListener('focus', () => {
+        if (searchInput.value) {
+            searchInput.select();
+        }
+    });
+    searchInput.addEventListener('click', () => {
+        if (searchInput.value) {
+            searchInput.select();
+        }
+    });
+    searchInput.addEventListener('keydown', (e) => {
+        preventLeadingSpace(e);
+        if (e.key === 'Escape') {
+            hideSuggestions();
+            searchInput.blur();
+        }
+    });
+
+    if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            clearBtn.classList.add('hidden');
+            hideSuggestions();
+            renderActiveFilters();
+            filterMedications('', rofFilter ? rofFilter.value : 'all');
+            searchInput.focus();
         });
+    }
 
-        // Selecting the current text makes the next keystroke start a new query
-            // instead of appending to the previous category search.
-            searchInput.addEventListener('focus', () => {
-                searchInput.select();
-            });
+    if (availableOnly) {
+        availableOnly.addEventListener('change', () => {
+            renderActiveFilters();
+            filterMedications(searchInput.value, rofFilter ? rofFilter.value : 'all');
+        });
+    }
 
-            // Also on click: the input may already be focused after a search,
-            // and clicking it then typing would otherwise append to the old term.
-            searchInput.addEventListener('click', () => {
-                if (searchInput.value) searchInput.select();
-            });
+    if (clearFiltersBtn) {
+        clearFiltersBtn.addEventListener('click', clearAllFilters);
+    }
 
-    searchInput.addEventListener('keydown', preventLeadingSpace);
+    document.addEventListener('click', (e) => {
+        const box = document.getElementById('search-suggestions');
+        const wrap = document.querySelector('.search-container');
+        if (box && wrap && !wrap.contains(e.target)) hideSuggestions();
+    });
 
-    // Add back button event listener
     document.getElementById('back-button').addEventListener('click', goBackToSearch);
 
-    // Handle browser/mobile back button
-        window.addEventListener('popstate', () => {
-            const state = window.history.state || {view: 'home'};
-            if (state.view === 'detail' && state.medName) {
-                showMedicationDetails(state.medName, false);
-            } else {
-                showHomePage();
-            }
-        });
+    window.addEventListener('popstate', () => {
+        const state = window.history.state || {view: 'home'};
+        if (state.view === 'detail' && state.medName) {
+            showMedicationDetails(state.medName, false);
+        } else {
+            showHomePage();
+        }
+    });
+
+    handleMobileKeyboard();
 }
